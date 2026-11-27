@@ -1,0 +1,19 @@
+title,year,overlap,band,citedBy
+RRT-connect: An efficient approach to single-query path planning,2000,0.5158,core,3555
+Sampling-based algorithms for optimal motion planning,2011,0.5158,core,5314
+Rapidly-Exploring Random Trees: Progress and Prospects,2001,0.5153,core,1146
+On the complexity of kinodynamic planning,1988,0.5136,core,186
+Long-Horizon Multi-Robot Rearrangement Planning for Construction Assembly,2022,0.1896,adjacent,104
+Closed-Chain Manipulation of Large Objects by Multi-Arm Robotic Systems,2017,0.1621,adjacent,67
+A General Task and Motion Planning Framework For Multiple Manipulators,2021,0.158,adjacent,30
+Automated industrial robot path planning for spray painting process: A review,2008,0.0574,adjacent,105
+Task and Motion Planning Is PSPACE-Complete,2020,0.0458,adjacent,6
+Development of multi-arm robots for automobile assembly,2002,0.0199,adjacent,24
+MuJoCo: A physics engine for model-based control,2012,0.0096,adjacent,4625
+On the Partition of Numbers,1896,0.0,borrowed,182
+Graph Attention Networks,2017,0.0,borrowed,12103
+The Nelder-Mead Simplex Procedure for Function Minimization,1975,0.0,borrowed,461
+"Fast oriented bounding box optimization on the rotation group SO (3,ℝ)",2011,0.0,borrowed,62
+On the Continuity of Rotation Representations in Neural Networks,2019,0.0,borrowed,1256
+Google Vizier,2017,0.0,borrowed,573
+Multi-robot spot-welding cells for car-body assembly: Design and motion planning,2016,0.0,borrowed,92

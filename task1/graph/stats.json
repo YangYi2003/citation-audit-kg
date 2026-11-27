@@ -1,0 +1,16 @@
+{
+ "works": 19,
+ "topics": 29,
+ "topicAssignments": 57,
+ "citations": 23,
+ "triples": 664,
+ "distinct_cited": 18,
+ "core": 6,
+ "adjacent": 10,
+ "borrowed": 7,
+ "outside_corpus_refs": 479,
+ "retracted_works": 0,
+ "no_abstract": 2,
+ "graph_sha1": "7a08d9c8867b3a41",
+ "built_by": "02_graph.py v1.0"
+}

@@ -1,0 +1,5 @@
+﻿# one OpenAlex work id per line; '#' starts a comment.
+# RoboBallet (Science Robotics 2025) - the seed we have a full snapshot for.
+https://openalex.org/W4413967980
+# add more seeds here, then run:  python run.py --fetch
+# https://openalex.org/W...

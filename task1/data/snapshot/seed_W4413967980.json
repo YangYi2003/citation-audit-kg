@@ -1,0 +1,708 @@
+{
+ "id": "https://openalex.org/W4413967980",
+ "doi": "https://doi.org/10.1126/scirobotics.ads1204",
+ "display_name": "RoboBallet: Planning for multirobot reaching with graph neural networks and reinforcement learning",
+ "publication_year": 2025,
+ "type": "article",
+ "cited_by_count": 21,
+ "is_retracted": false,
+ "topics": [
+  {
+   "id": "https://openalex.org/T10586",
+   "display_name": "Robotic Path Planning Algorithms",
+   "score": 0.5160999894142151,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1707",
+    "display_name": "Computer Vision and Pattern Recognition"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10462",
+   "display_name": "Reinforcement Learning in Robotics",
+   "score": 0.2443999946117401,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10653",
+   "display_name": "Robot Manipulation and Learning",
+   "score": 0.2093999981880188,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2207",
+    "display_name": "Control and Systems Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "primary_location": {
+  "id": "doi:10.1126/scirobotics.ads1204",
+  "doi": "https://doi.org/10.1126/scirobotics.ads1204",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1126/scirobotics.ads1204",
+  "pdf_url": "https://www.science.org/doi/pdf/10.1126/scirobotics.ads1204?download=true",
+  "source": {
+   "id": "https://openalex.org/S4210213233",
+   "display_name": "Science Robotics",
+   "issn_l": "2470-9476",
+   "issn": [
+    "2470-9476"
+   ],
+   "is_oa": false,
+   "is_in_doaj": false,
+   "is_core": true,
+   "listed_in": [
+    "cwts-core",
+    "dongbi-a",
+    "doyens",
+    "jufo-3",
+    "ki-jl-2",
+    "medline",
+    "norway-1",
+    "poland-20",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310315823",
+   "host_organization_name": "American Association for the Advancement of Science",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310315823"
+   ],
+   "host_organization_lineage_names": [
+    "American Association for the Advancement of Science"
+   ],
+   "type": "journal"
+  },
+  "license": null,
+  "license_id": null,
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Science Robotics",
+  "raw_type": "journal-article"
+ },
+ "referenced_works": [
+  "https://openalex.org/W1481356306",
+  "https://openalex.org/W1855996840",
+  "https://openalex.org/W1968027100",
+  "https://openalex.org/W1982346568",
+  "https://openalex.org/W2075299521",
+  "https://openalex.org/W2111734814",
+  "https://openalex.org/W2115578760",
+  "https://openalex.org/W2141664020",
+  "https://openalex.org/W2158782408",
+  "https://openalex.org/W2516854963",
+  "https://openalex.org/W2585588704",
+  "https://openalex.org/W2732547613",
+  "https://openalex.org/W2766453196",
+  "https://openalex.org/W2949924544",
+  "https://openalex.org/W2998587882",
+  "https://openalex.org/W3104753760",
+  "https://openalex.org/W3169676024",
+  "https://openalex.org/W4200398046"
+ ],
+ "abstract_inverted_index": {
+  "Modern": [
+   0
+  ],
+  "robotic": [
+   1
+  ],
+  "manufacturing": [
+   2
+  ],
+  "requires": [
+   3
+  ],
+  "collision-free": [
+   4
+  ],
+  "coordination": [
+   5
+  ],
+  "of": [
+   6,
+   141,
+   155,
+   162,
+   201,
+   218
+  ],
+  "multiple": [
+   7,
+   156
+  ],
+  "robots": [
+   8,
+   91
+  ],
+  "to": [
+   9,
+   57,
+   77,
+   152,
+   182,
+   225,
+   238
+  ],
+  "complete": [
+   10
+  ],
+  "numerous": [
+   11
+  ],
+  "tasks": [
+   12,
+   19,
+   95
+  ],
+  "in": [
+   13,
+   23,
+   49,
+   62,
+   85,
+   96,
+   107,
+   176,
+   207
+  ],
+  "shared,": [
+   14
+  ],
+  "obstacle-rich": [
+   15,
+   87
+  ],
+  "workspaces.": [
+   16
+  ],
+  "Although": [
+   17
+  ],
+  "individual": [
+   18
+  ],
+  "may": [
+   20
+  ],
+  "be": [
+   21
+  ],
+  "simple": [
+   22
+  ],
+  "isolation,": [
+   24
+  ],
+  "automated": [
+   25,
+   79
+  ],
+  "joint": [
+   26
+  ],
+  "task": [
+   27,
+   80,
+   106,
+   134,
+   163,
+   174,
+   192,
+   240
+  ],
+  "allocation,": [
+   28,
+   164
+  ],
+  "scheduling,": [
+   29,
+   165
+  ],
+  "and": [
+   30,
+   55,
+   81,
+   133,
+   143,
+   166,
+   191,
+   216,
+   231
+  ],
+  "motion": [
+   31,
+   82,
+   167
+  ],
+  "planning": [
+   32,
+   230
+  ],
+  "under": [
+   33
+  ],
+  "spatiotemporal": [
+   34
+  ],
+  "constraints": [
+   35
+  ],
+  "remain": [
+   36
+  ],
+  "computationally": [
+   37
+  ],
+  "intractable": [
+   38
+  ],
+  "for": [
+   39
+  ],
+  "classical": [
+   40
+  ],
+  "methods": [
+   41
+  ],
+  "at": [
+   42
+  ],
+  "real-world": [
+   43
+  ],
+  "scales.": [
+   44
+  ],
+  "Existing": [
+   45
+  ],
+  "multiarm": [
+   46
+  ],
+  "systems": [
+   47
+  ],
+  "deployed": [
+   48
+  ],
+  "industry": [
+   50
+  ],
+  "rely": [
+   51
+  ],
+  "on": [
+   52,
+   113,
+   123,
+   170
+  ],
+  "human": [
+   53
+  ],
+  "intuition": [
+   54
+  ],
+  "experience": [
+   56
+  ],
+  "design": [
+   58
+  ],
+  "feasible": [
+   59
+  ],
+  "trajectories": [
+   60,
+   154
+  ],
+  "manually": [
+   61
+  ],
+  "a": [
+   63,
+   72,
+   97,
+   114,
+   138,
+   144
+  ],
+  "labor-intensive": [
+   64
+  ],
+  "process.": [
+   65
+  ],
+  "To": [
+   66
+  ],
+  "address": [
+   67
+  ],
+  "this": [
+   68
+  ],
+  "challenge,": [
+   69
+  ],
+  "we": [
+   70
+  ],
+  "propose": [
+   71
+  ],
+  "reinforcement": [
+   73
+  ],
+  "learning": [
+   74
+  ],
+  "(RL)": [
+   75
+  ],
+  "framework": [
+   76
+  ],
+  "achieve": [
+   78
+  ],
+  "planning,": [
+   83
+  ],
+  "tested": [
+   84
+  ],
+  "an": [
+   86
+  ],
+  "environment": [
+   88
+  ],
+  "with": [
+   89,
+   127,
+   185
+  ],
+  "eight": [
+   90
+  ],
+  "performing": [
+   92
+  ],
+  "40": [
+   93
+  ],
+  "reaching": [
+   94
+  ],
+  "shared": [
+   98
+  ],
+  "workspace,": [
+   99
+  ],
+  "where": [
+   100,
+   235
+  ],
+  "any": [
+   101,
+   105,
+   108
+  ],
+  "robot": [
+   102,
+   131,
+   187
+  ],
+  "can": [
+   103
+  ],
+  "perform": [
+   104
+  ],
+  "order.": [
+   109
+  ],
+  "Our": [
+   110
+  ],
+  "approach": [
+   111
+  ],
+  "builds": [
+   112
+  ],
+  "graph": [
+   115,
+   139,
+   145
+  ],
+  "neural": [
+   116,
+   147
+  ],
+  "network": [
+   117,
+   148
+  ],
+  "(GNN)": [
+   118
+  ],
+  "policy": [
+   119,
+   146,
+   179
+  ],
+  "trained": [
+   120,
+   149
+  ],
+  "via": [
+   121
+  ],
+  "RL": [
+   122,
+   151
+  ],
+  "procedurally": [
+   124
+  ],
+  "generated": [
+   125,
+   173
+  ],
+  "environments": [
+   126
+  ],
+  "diverse": [
+   128
+  ],
+  "obstacle": [
+   129,
+   189
+  ],
+  "layouts,": [
+   130
+  ],
+  "configurations,": [
+   132
+  ],
+  "distributions.": [
+   135
+  ],
+  "It": [
+   136
+  ],
+  "uses": [
+   137
+  ],
+  "representation": [
+   140
+  ],
+  "scenes": [
+   142
+  ],
+  "through": [
+   150
+  ],
+  "generate": [
+   153
+  ],
+  "robots,": [
+   157
+  ],
+  "jointly": [
+   158
+  ],
+  "solving": [
+   159
+  ],
+  "the": [
+   160,
+   198,
+   223
+  ],
+  "subproblems": [
+   161
+  ],
+  "planning.": [
+   168
+  ],
+  "Trained": [
+   169
+  ],
+  "large": [
+   171
+  ],
+  "randomly": [
+   172
+  ],
+  "sets": [
+   175,
+   241
+  ],
+  "simulation,": [
+   177
+  ],
+  "our": [
+   178,
+   202,
+   219
+  ],
+  "generalizes": [
+   180
+  ],
+  "zero-shot": [
+   181
+  ],
+  "unseen": [
+   183
+  ],
+  "settings": [
+   184
+  ],
+  "varying": [
+   186
+  ],
+  "placements,": [
+   188
+  ],
+  "geometries,": [
+   190
+  ],
+  "poses.": [
+   193
+  ],
+  "We": [
+   194
+  ],
+  "further": [
+   195
+  ],
+  "demonstrate": [
+   196
+  ],
+  "that": [
+   197
+  ],
+  "high-speed": [
+   199
+  ],
+  "capability": [
+   200
+  ],
+  "solution": [
+   203,
+   212
+  ],
+  "enables": [
+   204
+  ],
+  "its": [
+   205
+  ],
+  "use": [
+   206
+  ],
+  "workcell": [
+   208
+  ],
+  "layout": [
+   209
+  ],
+  "optimization,": [
+   210
+  ],
+  "improving": [
+   211
+  ],
+  "times.": [
+   213
+  ],
+  "The": [
+   214
+  ],
+  "speed": [
+   215
+  ],
+  "scalability": [
+   217
+  ],
+  "planner": [
+   220
+  ],
+  "also": [
+   221
+  ],
+  "open": [
+   222
+  ],
+  "door": [
+   224
+  ],
+  "capabilities": [
+   226
+  ],
+  "such": [
+   227
+  ],
+  "as": [
+   228
+  ],
+  "fault-tolerant": [
+   229
+  ],
+  "online": [
+   232
+  ],
+  "perception-based": [
+   233
+  ],
+  "replanning,": [
+   234
+  ],
+  "rapid": [
+   236
+  ],
+  "adaptation": [
+   237
+  ],
+  "dynamic": [
+   239
+  ],
+  "is": [
+   242
+  ],
+  "required.": [
+   243
+  ]
+ }
+}

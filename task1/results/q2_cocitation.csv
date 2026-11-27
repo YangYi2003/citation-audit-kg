@@ -1,0 +1,3 @@
+title,timesCited,citedInRing,citedByInRing
+RRT-connect: An efficient approach to single-query path planning,3555,5,Closed-Chain Manipulation of Large Objects by Multi-Arm Robotic Systems ; Sampling-based algorithms for optimal motion planning ; RoboBallet: Planning for multirobot reaching with graph neural networks and reinforcement learning ; A General Task and Motion Planning Framework For Multiple Manipulators ; Long-Horizon Multi-Robot Rearrangement Planning for Construction Assembly
+A General Task and Motion Planning Framework For Multiple Manipulators,30,2,RoboBallet: Planning for multirobot reaching with graph neural networks and reinforcement learning ; Long-Horizon Multi-Robot Rearrangement Planning for Construction Assembly

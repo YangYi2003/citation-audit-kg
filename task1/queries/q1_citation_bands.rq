@@ -1,0 +1,18 @@
+# Q1 - the seed's citation list, with the distance we computed and the band it falls in.
+# One hop: Citation -> Work. Answers A1: which references sit outside the seed's own topic set.
+PREFIX mapeg: <https://example.org/mapeg/>
+PREFIX cito:  <http://purl.org/spar/cito/>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?title ?year ?overlap ?band ?citedBy WHERE {
+  ?c a cito:Citation ;
+     cito:hasCitingEntity <{{SEED}}> ;
+     cito:hasCitedEntity  ?ref ;
+     mapeg:topicOverlap   ?overlap ;
+     mapeg:band           ?band .
+  ?ref skos:prefLabel ?title .
+  OPTIONAL { ?ref mapeg:year ?year }
+  OPTIONAL { ?ref mapeg:citedBy ?citedBy }
+}
+ORDER BY DESC(?overlap)
+

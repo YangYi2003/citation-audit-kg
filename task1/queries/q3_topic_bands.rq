@@ -1,0 +1,18 @@
+# Q3 - which topics are reached only by "borrowed" citations, and which by "core" ones.
+# Three hops: Citation -> cited Work -> its TopicAssignment -> Topic.
+# A topic that appears only at distance 0 is machinery being imported, not the field.
+PREFIX mapeg: <https://example.org/mapeg/>
+PREFIX cito:  <http://purl.org/spar/cito/>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?topicLabel ?band (COUNT(DISTINCT ?c) AS ?citations)
+WHERE {
+  ?c a cito:Citation ;
+     cito:hasCitedEntity ?work ;
+     mapeg:band           ?band .
+  ?work mapeg:hasTopicAssignment ?assign .
+  ?assign mapeg:topic ?topic .
+  ?topic skos:prefLabel ?topicLabel .
+}
+GROUP BY ?topicLabel ?band
+ORDER BY ?topicLabel DESC(?citations)

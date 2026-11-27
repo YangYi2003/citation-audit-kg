@@ -1,0 +1,22 @@
+# vendored dependency, only needed by the offline copy of this folder
+task1/pylibs/
+pylibs/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# scratch output
+*.log
+_run*.log
+.pytest_cache/
+
+# os
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# editors
+.vscode/
+.idea/

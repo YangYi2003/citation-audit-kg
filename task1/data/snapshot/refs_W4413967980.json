@@ -1,0 +1,7843 @@
+{
+ "meta": {
+  "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+  "count": 18,
+  "db_response_time_ms": 18,
+  "page": 1,
+  "per_page": 50,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get works where openalex id is (W1481356306 or W1855996840 or W1968027100 or W1982346568 or W2075299521 or W2111734814 or W2115578760 or W2141664020 or W2158782408 or W2516854963 or W2585588704 or W2732547613 or W2766453196 or W2949924544 or W2998587882 or W3104753760 or W3169676024 or W4200398046)",
+   "x_new_oql": "get works where openalex id is (W1481356306 or W1855996840 or W1968027100 or W1982346568 or W2075299521 or W2111734814 or W2115578760 or W2141664020 or W2158782408 or W2516854963 or W2585588704 or W2732547613 or W2766453196 or W2949924544 or W2998587882 or W3104753760 or W3169676024 or W4200398046)",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "join": "or",
+      "filters": [
+       {
+        "column_id": "ids.openalex",
+        "value": "W1481356306"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W1855996840"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W1968027100"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W1982346568"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W2075299521"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W2111734814"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W2115578760"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W2141664020"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W2158782408"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W2516854963"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W2585588704"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W2732547613"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W2766453196"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W2949924544"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W2998587882"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W3104753760"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W3169676024"
+       },
+       {
+        "column_id": "ids.openalex",
+        "value": "W4200398046"
+       }
+      ]
+     }
+    ]
+   },
+   "url": "/works?filter=ids.openalex:W1481356306|W1855996840|W1968027100|W1982346568|W2075299521|W2111734814|W2115578760|W2141664020|W2158782408|W2516854963|W2585588704|W2732547613|W2766453196|W2949924544|W2998587882|W3104753760|W3169676024|W4200398046&per_page=50",
+   "order": "most cited (age-adjusted) first",
+   "order_default": true
+  },
+  "cost_usd": 0.0001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W1481356306",
+   "doi": "https://doi.org/10.1177/0278364911406761",
+   "display_name": "Sampling-based algorithms for optimal motion planning",
+   "publication_year": 2011,
+   "type": "article",
+   "cited_by_count": 5314,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T10586",
+     "display_name": "Robotic Path Planning Algorithms",
+     "score": 0.9994999766349792,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10462",
+     "display_name": "Reinforcement Learning in Robotics",
+     "score": 9.999999747378752e-05,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10996",
+     "display_name": "Computational Geometry and Mesh Generation",
+     "score": 9.999999747378752e-05,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1704",
+      "display_name": "Computer Graphics and Computer-Aided Design"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1177/0278364911406761",
+    "doi": "https://doi.org/10.1177/0278364911406761",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1177/0278364911406761",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S73484101",
+     "display_name": "The International Journal of Robotics Research",
+     "issn_l": "0278-3649",
+     "issn": [
+      "0278-3649",
+      "1741-3176"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-b",
+      "jufo-3",
+      "norway-1",
+      "poland-200",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320017",
+     "host_organization_name": "SAGE Publishing",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320017"
+     ],
+     "host_organization_lineage_names": [
+      "SAGE Publishing"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "The International Journal of Robotics Research",
+    "raw_type": "journal-article"
+   },
+   "referenced_works": [
+    "https://openalex.org/W101508493",
+    "https://openalex.org/W157296195",
+    "https://openalex.org/W198091129",
+    "https://openalex.org/W390146837",
+    "https://openalex.org/W587813246",
+    "https://openalex.org/W630423399",
+    "https://openalex.org/W1424654272",
+    "https://openalex.org/W1531225991",
+    "https://openalex.org/W1608481154",
+    "https://openalex.org/W1821149804",
+    "https://openalex.org/W1918250237",
+    "https://openalex.org/W1967533244",
+    "https://openalex.org/W1970117927",
+    "https://openalex.org/W1973546417",
+    "https://openalex.org/W1978301848",
+    "https://openalex.org/W1981040965",
+    "https://openalex.org/W1985480430",
+    "https://openalex.org/W1989274820",
+    "https://openalex.org/W1997190953",
+    "https://openalex.org/W2000359213",
+    "https://openalex.org/W2003835006",
+    "https://openalex.org/W2027693953",
+    "https://openalex.org/W2028945152",
+    "https://openalex.org/W2033013465",
+    "https://openalex.org/W2033613927",
+    "https://openalex.org/W2034801091",
+    "https://openalex.org/W2036016432",
+    "https://openalex.org/W2037907469",
+    "https://openalex.org/W2042649304",
+    "https://openalex.org/W2051645187",
+    "https://openalex.org/W2053833381",
+    "https://openalex.org/W2056986231",
+    "https://openalex.org/W2058240764",
+    "https://openalex.org/W2063416615",
+    "https://openalex.org/W2065795466",
+    "https://openalex.org/W2072596762",
+    "https://openalex.org/W2077586119",
+    "https://openalex.org/W2088521668",
+    "https://openalex.org/W2095757353",
+    "https://openalex.org/W2103120971",
+    "https://openalex.org/W2105248582",
+    "https://openalex.org/W2110144538",
+    "https://openalex.org/W2113029345",
+    "https://openalex.org/W2114171536",
+    "https://openalex.org/W2115257338",
+    "https://openalex.org/W2128990851",
+    "https://openalex.org/W2134547952",
+    "https://openalex.org/W2134741043",
+    "https://openalex.org/W2137775453",
+    "https://openalex.org/W2141664020",
+    "https://openalex.org/W2163178194",
+    "https://openalex.org/W2165216595",
+    "https://openalex.org/W2170220350",
+    "https://openalex.org/W2220451813",
+    "https://openalex.org/W2259909496",
+    "https://openalex.org/W2328647628",
+    "https://openalex.org/W2427881153",
+    "https://openalex.org/W2951895211",
+    "https://openalex.org/W4236470048",
+    "https://openalex.org/W4246226690",
+    "https://openalex.org/W4246505497",
+    "https://openalex.org/W4249774010",
+    "https://openalex.org/W4299506498",
+    "https://openalex.org/W4300580367",
+    "https://openalex.org/W4388297583"
+   ],
+   "abstract_inverted_index": {
+    "During": [
+     0
+    ],
+    "the": [
+     1,
+     42,
+     46,
+     49,
+     60,
+     77,
+     81,
+     84,
+     92,
+     114,
+     117,
+     136,
+     139,
+     157,
+     160,
+     167,
+     174,
+     178,
+     213
+    ],
+    "last": [
+     2
+    ],
+    "decade,": [
+     3
+    ],
+    "sampling-based": [
+     4,
+     89,
+     123,
+     208
+    ],
+    "path": [
+     5,
+     209
+    ],
+    "planning": [
+     6,
+     210
+    ],
+    "algorithms,": [
+     7,
+     54,
+     106,
+     143
+    ],
+    "such": [
+     8,
+     31,
+     53,
+     155
+    ],
+    "as": [
+     9,
+     32,
+     56,
+     91
+    ],
+    "probabilistic": [
+     10,
+     33
+    ],
+    "roadmaps": [
+     11
+    ],
+    "(PRM)": [
+     12
+    ],
+    "and": [
+     13,
+     27,
+     146,
+     212
+    ],
+    "rapidly": [
+     14
+    ],
+    "exploring": [
+     15
+    ],
+    "random": [
+     16,
+     216
+    ],
+    "trees": [
+     17
+    ],
+    "(RRT),": [
+     18
+    ],
+    "have": [
+     19
+    ],
+    "been": [
+     20,
+     39
+    ],
+    "shown": [
+     21,
+     172
+    ],
+    "to": [
+     22,
+     41,
+     70,
+     128,
+     166
+    ],
+    "work": [
+     23
+    ],
+    "well": [
+     24
+    ],
+    "in": [
+     25,
+     199
+    ],
+    "practice": [
+     26
+    ],
+    "possess": [
+     28
+    ],
+    "theoretical": [
+     29
+    ],
+    "guarantees": [
+     30
+    ],
+    "completeness.": [
+     34
+    ],
+    "However,": [
+     35
+    ],
+    "little": [
+     36
+    ],
+    "effort": [
+     37
+    ],
+    "has": [
+     38
+    ],
+    "devoted": [
+     40
+    ],
+    "formal": [
+     43
+    ],
+    "analysis": [
+     44,
+     198
+    ],
+    "of": [
+     45,
+     48,
+     59,
+     62,
+     66,
+     80,
+     83,
+     94,
+     99,
+     116,
+     135,
+     141,
+     159,
+     177,
+     186,
+     188,
+     215
+    ],
+    "quality": [
+     47
+    ],
+    "solution": [
+     50,
+     85,
+     118,
+     162
+    ],
+    "returned": [
+     51,
+     86,
+     119,
+     161
+    ],
+    "by": [
+     52,
+     74,
+     87,
+     120
+    ],
+    "e.g.": [
+     55,
+     107
+    ],
+    "a": [
+     57,
+     129,
+     183
+    ],
+    "function": [
+     58
+    ],
+    "number": [
+     61,
+     93,
+     98
+    ],
+    "samples.": [
+     63
+    ],
+    "The": [
+     64,
+     132,
+     197
+    ],
+    "purpose": [
+     65
+    ],
+    "this": [
+     67,
+     72,
+     200
+    ],
+    "paper": [
+     68,
+     137,
+     201
+    ],
+    "is": [
+     69,
+     138,
+     171,
+     181
+    ],
+    "fill": [
+     71
+    ],
+    "gap,": [
+     73
+    ],
+    "rigorously": [
+     75
+    ],
+    "analyzing": [
+     76
+    ],
+    "asymptotic": [
+     78
+    ],
+    "behavior": [
+     79
+    ],
+    "cost": [
+     82,
+     115,
+     158
+    ],
+    "stochastic": [
+     88,
+     207
+    ],
+    "algorithms": [
+     90,
+     124,
+     180,
+     211
+    ],
+    "samples": [
+     95
+    ],
+    "increases.": [
+     96
+    ],
+    "A": [
+     97
+    ],
+    "negative": [
+     100
+    ],
+    "results": [
+     101
+    ],
+    "are": [
+     102,
+     150
+    ],
+    "provided,": [
+     103
+    ],
+    "characterizing": [
+     104
+    ],
+    "existing": [
+     105
+    ],
+    "showing": [
+     108
+    ],
+    "that,": [
+     109
+    ],
+    "under": [
+     110
+    ],
+    "mild": [
+     111
+    ],
+    "technical": [
+     112
+    ],
+    "conditions,": [
+     113
+    ],
+    "broadly": [
+     121
+    ],
+    "used": [
+     122
+    ],
+    "converges": [
+     125,
+     163
+    ],
+    "almost": [
+     126,
+     164
+    ],
+    "surely": [
+     127,
+     165
+    ],
+    "non-optimal": [
+     130
+    ],
+    "value.": [
+     131
+    ],
+    "main": [
+     133
+    ],
+    "contribution": [
+     134
+    ],
+    "introduction": [
+     140
+    ],
+    "new": [
+     142,
+     179
+    ],
+    "namely,": [
+     144
+    ],
+    "PRM*": [
+     145
+    ],
+    "RRT*": [
+     147
+    ],
+    ",": [
+     148
+    ],
+    "which": [
+     149
+    ],
+    "provably": [
+     151
+    ],
+    "asymptotically": [
+     152,
+     194
+    ],
+    "optimal,": [
+     153
+    ],
+    "i.e.": [
+     154
+    ],
+    "that": [
+     156,
+     173,
+     187
+    ],
+    "optimum.": [
+     168
+    ],
+    "Moreover,": [
+     169
+    ],
+    "it": [
+     170
+    ],
+    "computational": [
+     175
+    ],
+    "complexity": [
+     176
+    ],
+    "within": [
+     182
+    ],
+    "constant": [
+     184
+    ],
+    "factor": [
+     185
+    ],
+    "their": [
+     189
+    ],
+    "probabilistically": [
+     190
+    ],
+    "complete": [
+     191
+    ],
+    "(but": [
+     192
+    ],
+    "not": [
+     193
+    ],
+    "optimal)": [
+     195
+    ],
+    "counterparts.": [
+     196
+    ],
+    "hinges": [
+     202
+    ],
+    "on": [
+     203
+    ],
+    "novel": [
+     204
+    ],
+    "connections": [
+     205
+    ],
+    "between": [
+     206
+    ],
+    "theory": [
+     214
+    ],
+    "geometric": [
+     217
+    ],
+    "graphs.": [
+     218
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W2158782408",
+   "doi": "https://doi.org/10.1109/iros.2012.6386109",
+   "display_name": "MuJoCo: A physics engine for model-based control",
+   "publication_year": 2012,
+   "type": "conference-paper",
+   "cited_by_count": 4625,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T11394",
+     "display_name": "Dynamics and Control of Mechanical Systems",
+     "score": 0.673799991607666,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10879",
+     "display_name": "Robotic Locomotion and Control",
+     "score": 0.15479999780654907,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2204",
+      "display_name": "Biomedical Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10462",
+     "display_name": "Reinforcement Learning in Robotics",
+     "score": 0.03920000046491623,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1109/iros.2012.6386109",
+    "doi": "https://doi.org/10.1109/iros.2012.6386109",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/iros.2012.6386109",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4393918188",
+     "display_name": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+     "issn_l": "2153-0858",
+     "issn": [
+      "2153-0858"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2012 IEEE/RSJ International Conference on Intelligent Robots and Systems",
+    "raw_type": "proceedings-article"
+   },
+   "referenced_works": [
+    "https://openalex.org/W154144259",
+    "https://openalex.org/W618254468",
+    "https://openalex.org/W639693478",
+    "https://openalex.org/W1966784014",
+    "https://openalex.org/W1985640101",
+    "https://openalex.org/W1992116952",
+    "https://openalex.org/W2004116378",
+    "https://openalex.org/W2012582546",
+    "https://openalex.org/W2016496228",
+    "https://openalex.org/W2085897137",
+    "https://openalex.org/W2087617385",
+    "https://openalex.org/W2102883217",
+    "https://openalex.org/W2117085697",
+    "https://openalex.org/W2295899596",
+    "https://openalex.org/W4238829399"
+   ],
+   "abstract_inverted_index": {
+    "We": [
+     0,
+     162
+    ],
+    "describe": [
+     1
+    ],
+    "a": [
+     2,
+     50,
+     148,
+     152,
+     169
+    ],
+    "new": [
+     3,
+     28
+    ],
+    "physics": [
+     4
+    ],
+    "engine": [
+     5,
+     77,
+     167
+    ],
+    "tailored": [
+     6
+    ],
+    "to": [
+     7
+    ],
+    "model-based": [
+     8
+    ],
+    "control.": [
+     9
+    ],
+    "Multi-joint": [
+     10
+    ],
+    "dynamics": [
+     11,
+     128,
+     141
+    ],
+    "are": [
+     12,
+     24,
+     46,
+     87,
+     145
+    ],
+    "represented": [
+     13
+    ],
+    "in": [
+     14,
+     90,
+     121,
+     137,
+     168
+    ],
+    "generalized": [
+     15
+    ],
+    "coordinates": [
+     16
+    ],
+    "and": [
+     17,
+     82,
+     95,
+     120,
+     124,
+     135,
+     158
+    ],
+    "computed": [
+     18,
+     25
+    ],
+    "via": [
+     19,
+     26
+    ],
+    "recursive": [
+     20
+    ],
+    "algorithms.": [
+     21
+    ],
+    "Contact": [
+     22
+    ],
+    "responses": [
+     23
+    ],
+    "efficient": [
+     27
+    ],
+    "algorithms": [
+     29
+    ],
+    "we": [
+     30
+    ],
+    "have": [
+     31,
+     163
+    ],
+    "developed,": [
+     32
+    ],
+    "based": [
+     33
+    ],
+    "on": [
+     34,
+     147
+    ],
+    "the": [
+     35,
+     41,
+     64,
+     91,
+     127,
+     166
+    ],
+    "modern": [
+     36
+    ],
+    "velocity-stepping": [
+     37
+    ],
+    "approach": [
+     38
+    ],
+    "which": [
+     39
+    ],
+    "avoids": [
+     40
+    ],
+    "difficulties": [
+     42
+    ],
+    "with": [
+     43,
+     155
+    ],
+    "spring-dampers.": [
+     44
+    ],
+    "Models": [
+     45
+    ],
+    "specified": [
+     47
+    ],
+    "using": [
+     48
+    ],
+    "either": [
+     49
+    ],
+    "high-level": [
+     51
+    ],
+    "C++": [
+     52
+    ],
+    "API": [
+     53
+    ],
+    "or": [
+     54,
+     113
+    ],
+    "an": [
+     55,
+     68
+    ],
+    "intuitive": [
+     56
+    ],
+    "XML": [
+     57
+    ],
+    "file": [
+     58
+    ],
+    "format.": [
+     59
+    ],
+    "A": [
+     60
+    ],
+    "built-in": [
+     61
+    ],
+    "compiler": [
+     62
+    ],
+    "transforms": [
+     63
+    ],
+    "user": [
+     65
+    ],
+    "model": [
+     66,
+     99
+    ],
+    "into": [
+     67
+    ],
+    "optimized": [
+     69
+    ],
+    "data": [
+     70
+    ],
+    "structure": [
+     71
+    ],
+    "used": [
+     72,
+     165
+    ],
+    "for": [
+     73,
+     132,
+     151
+    ],
+    "runtime": [
+     74
+    ],
+    "computation.": [
+     75
+    ],
+    "The": [
+     76,
+     85,
+     98
+    ],
+    "can": [
+     78,
+     100,
+     129
+    ],
+    "compute": [
+     79
+    ],
+    "both": [
+     80
+    ],
+    "forward": [
+     81
+    ],
+    "inverse": [
+     83
+    ],
+    "dynamics.": [
+     84
+    ],
+    "latter": [
+     86
+    ],
+    "well-defined": [
+     88
+    ],
+    "even": [
+     89
+    ],
+    "presence": [
+     92
+    ],
+    "of": [
+     93,
+     171
+    ],
+    "contacts": [
+     94
+    ],
+    "equality": [
+     96
+    ],
+    "constraints.": [
+     97
+    ],
+    "include": [
+     101
+    ],
+    "tendon": [
+     102
+    ],
+    "wrapping": [
+     103
+    ],
+    "as": [
+     104,
+     106
+    ],
+    "well": [
+     105
+    ],
+    "actuator": [
+     107
+    ],
+    "activation": [
+     108
+    ],
+    "states": [
+     109,
+     134
+    ],
+    "(e.g.": [
+     110
+    ],
+    "pneumatic": [
+     111
+    ],
+    "cylinders": [
+     112
+    ],
+    "muscles).": [
+     114
+    ],
+    "To": [
+     115
+    ],
+    "facilitate": [
+     116
+    ],
+    "optimal": [
+     117
+    ],
+    "control": [
+     118,
+     172
+    ],
+    "applications": [
+     119
+    ],
+    "particular": [
+     122
+    ],
+    "sampling": [
+     123
+    ],
+    "finite": [
+     125
+    ],
+    "differencing,": [
+     126
+    ],
+    "be": [
+     130,
+     177
+    ],
+    "evaluated": [
+     131
+    ],
+    "different": [
+     133
+    ],
+    "controls": [
+     136
+    ],
+    "parallel.": [
+     138
+    ],
+    "Around": [
+     139
+    ],
+    "400,000": [
+     140
+    ],
+    "evaluations": [
+     142
+    ],
+    "per": [
+     143
+    ],
+    "second": [
+     144
+    ],
+    "possible": [
+     146
+    ],
+    "12-core": [
+     149
+    ],
+    "machine,": [
+     150
+    ],
+    "3D": [
+     153
+    ],
+    "homanoid": [
+     154
+    ],
+    "18": [
+     156
+    ],
+    "dofs": [
+     157
+    ],
+    "6": [
+     159
+    ],
+    "active": [
+     160
+    ],
+    "contacts.": [
+     161
+    ],
+    "already": [
+     164
+    ],
+    "number": [
+     170
+    ],
+    "applications.": [
+     173
+    ],
+    "It": [
+     174
+    ],
+    "will": [
+     175
+    ],
+    "soon": [
+     176
+    ],
+    "made": [
+     178
+    ],
+    "publicly": [
+     179
+    ],
+    "available.": [
+     180
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W2141664020",
+   "doi": "https://doi.org/10.1109/robot.2000.844730",
+   "display_name": "RRT-connect: An efficient approach to single-query path planning",
+   "publication_year": 2000,
+   "type": "conference-paper",
+   "cited_by_count": 3555,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T10586",
+     "display_name": "Robotic Path Planning Algorithms",
+     "score": 0.9994999766349792,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10462",
+     "display_name": "Reinforcement Learning in Robotics",
+     "score": 9.999999747378752e-05,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10906",
+     "display_name": "AI-based Problem Solving and Planning",
+     "score": 0.0,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1109/robot.2000.844730",
+    "doi": "https://doi.org/10.1109/robot.2000.844730",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/robot.2000.844730",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210217939",
+     "display_name": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+     "issn_l": "1050-4729",
+     "issn": [
+      "1050-4729",
+      "2577-087X"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings 2000 ICRA. Millennium Conference. IEEE International Conference on Robotics and Automation. Symposia Proceedings (Cat. No.00CH37065)",
+    "raw_type": "proceedings-article"
+   },
+   "referenced_works": [
+    "https://openalex.org/W20717186",
+    "https://openalex.org/W131069610",
+    "https://openalex.org/W1516027685",
+    "https://openalex.org/W1537285207",
+    "https://openalex.org/W1617800291",
+    "https://openalex.org/W1763528081",
+    "https://openalex.org/W1965244358",
+    "https://openalex.org/W1999250663",
+    "https://openalex.org/W2002665784",
+    "https://openalex.org/W2022020194",
+    "https://openalex.org/W2042106485",
+    "https://openalex.org/W2045471590",
+    "https://openalex.org/W2107535513",
+    "https://openalex.org/W2110057603",
+    "https://openalex.org/W2110982396",
+    "https://openalex.org/W2128990851",
+    "https://openalex.org/W2129209579",
+    "https://openalex.org/W2134741043",
+    "https://openalex.org/W2145114880",
+    "https://openalex.org/W2146467128",
+    "https://openalex.org/W2147717514",
+    "https://openalex.org/W2151402824",
+    "https://openalex.org/W2151931936",
+    "https://openalex.org/W2156706225",
+    "https://openalex.org/W2163228497",
+    "https://openalex.org/W2169351022",
+    "https://openalex.org/W2171266831",
+    "https://openalex.org/W2427881153"
+   ],
+   "abstract_inverted_index": {
+    "A": [
+     0
+    ],
+    "simple": [
+     1,
+     55
+    ],
+    "and": [
+     2,
+     33,
+     44,
+     82,
+     109,
+     111
+    ],
+    "efficient": [
+     3
+    ],
+    "randomized": [
+     4
+    ],
+    "algorithm": [
+     5,
+     86
+    ],
+    "is": [
+     6,
+     128
+    ],
+    "presented": [
+     7
+    ],
+    "for": [
+     8,
+     64,
+     74,
+     104,
+     115
+    ],
+    "solving": [
+     9
+    ],
+    "single-query": [
+     10
+    ],
+    "path": [
+     11,
+     95
+    ],
+    "planning": [
+     12,
+     96
+    ],
+    "problems": [
+     13
+    ],
+    "in": [
+     14,
+     107,
+     120
+    ],
+    "high-dimensional": [
+     15
+    ],
+    "configuration": [
+     16
+    ],
+    "spaces.": [
+     17
+    ],
+    "The": [
+     18,
+     37
+    ],
+    "method": [
+     19
+    ],
+    "works": [
+     20
+    ],
+    "by": [
+     21
+    ],
+    "incrementally": [
+     22
+    ],
+    "building": [
+     23
+    ],
+    "two": [
+     24
+    ],
+    "rapidly-exploring": [
+     25
+    ],
+    "random": [
+     26
+    ],
+    "trees": [
+     27,
+     38
+    ],
+    "(RRTs)": [
+     28
+    ],
+    "rooted": [
+     29
+    ],
+    "at": [
+     30
+    ],
+    "the": [
+     31,
+     34,
+     51,
+     75,
+     85
+    ],
+    "start": [
+     32
+    ],
+    "goal": [
+     35
+    ],
+    "configurations.": [
+     36
+    ],
+    "each": [
+     39,
+     48
+    ],
+    "explore": [
+     40
+    ],
+    "space": [
+     41
+    ],
+    "around": [
+     42
+    ],
+    "them": [
+     43
+    ],
+    "also": [
+     45,
+     129
+    ],
+    "advance": [
+     46
+    ],
+    "towards": [
+     47
+    ],
+    "other": [
+     49
+    ],
+    "through,": [
+     50
+    ],
+    "use": [
+     52
+    ],
+    "of": [
+     53,
+     79,
+     94
+    ],
+    "a": [
+     54,
+     65,
+     70,
+     92,
+     116,
+     121
+    ],
+    "greedy": [
+     56
+    ],
+    "heuristic.": [
+     57
+    ],
+    "Although": [
+     58
+    ],
+    "originally": [
+     59
+    ],
+    "designed": [
+     60
+    ],
+    "to": [
+     61,
+     91
+    ],
+    "plan": [
+     62
+    ],
+    "motions": [
+     63,
+     103,
+     114
+    ],
+    "human": [
+     66
+    ],
+    "arm": [
+     67,
+     119
+    ],
+    "(modeled": [
+     68
+    ],
+    "as": [
+     69
+    ],
+    "7-DOF": [
+     71
+    ],
+    "kinematic": [
+     72
+    ],
+    "chain)": [
+     73
+    ],
+    "automatic": [
+     76
+    ],
+    "graphic": [
+     77
+    ],
+    "animation": [
+     78
+    ],
+    "collision-free": [
+     80,
+     102,
+     112
+    ],
+    "grasping": [
+     81
+    ],
+    "manipulation": [
+     83,
+     113
+    ],
+    "tasks,": [
+     84
+    ],
+    "has": [
+     87
+    ],
+    "been": [
+     88
+    ],
+    "successfully": [
+     89
+    ],
+    "applied": [
+     90
+    ],
+    "variety": [
+     93
+    ],
+    "problems.": [
+     97
+    ],
+    "Computed": [
+     98
+    ],
+    "examples": [
+     99
+    ],
+    "include": [
+     100
+    ],
+    "generating": [
+     101
+    ],
+    "rigid": [
+     105
+    ],
+    "objects": [
+     106
+    ],
+    "2D": [
+     108
+    ],
+    "3D,": [
+     110
+    ],
+    "6-DOF": [
+     117
+    ],
+    "PUMA": [
+     118
+    ],
+    "3D": [
+     122
+    ],
+    "workspace.": [
+     123
+    ],
+    "Some": [
+     124
+    ],
+    "basic": [
+     125
+    ],
+    "theoretical": [
+     126
+    ],
+    "analysis": [
+     127
+    ],
+    "presented.": [
+     130
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W2949924544",
+   "doi": "https://doi.org/10.1109/cvpr.2019.00589",
+   "display_name": "On the Continuity of Rotation Representations in Neural Networks",
+   "publication_year": 2019,
+   "type": "conference-paper",
+   "cited_by_count": 1256,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T10719",
+     "display_name": "3D Shape Modeling and Analysis",
+     "score": 0.3937999904155731,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2206",
+      "display_name": "Computational Mechanics"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10320",
+     "display_name": "Neural Networks and Applications",
+     "score": 0.19509999454021454,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12037",
+     "display_name": "Algebraic and Geometric Analysis",
+     "score": 0.10409999638795853,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2604",
+      "display_name": "Applied Mathematics"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/26",
+      "display_name": "Mathematics"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1109/cvpr.2019.00589",
+    "doi": "https://doi.org/10.1109/cvpr.2019.00589",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/cvpr.2019.00589",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210176548",
+     "display_name": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+     "issn_l": "1063-6919",
+     "issn": [
+      "1063-6919",
+      "2332-564X",
+      "2575-7075"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "raw_type": "proceedings-article"
+   },
+   "referenced_works": [
+    "https://openalex.org/W191117672",
+    "https://openalex.org/W1552850027",
+    "https://openalex.org/W1977259876",
+    "https://openalex.org/W1988115241",
+    "https://openalex.org/W1991883237",
+    "https://openalex.org/W2017050618",
+    "https://openalex.org/W2114395398",
+    "https://openalex.org/W2119344328",
+    "https://openalex.org/W2166116275",
+    "https://openalex.org/W2168392933",
+    "https://openalex.org/W2200124539",
+    "https://openalex.org/W2282226486",
+    "https://openalex.org/W2333857658",
+    "https://openalex.org/W2522527348",
+    "https://openalex.org/W2560609797",
+    "https://openalex.org/W2561074213",
+    "https://openalex.org/W2605111497",
+    "https://openalex.org/W2773735557",
+    "https://openalex.org/W2789145755",
+    "https://openalex.org/W2797849678",
+    "https://openalex.org/W2817444259",
+    "https://openalex.org/W2885242432",
+    "https://openalex.org/W2919115771",
+    "https://openalex.org/W2923153064",
+    "https://openalex.org/W2963188159",
+    "https://openalex.org/W2963995996",
+    "https://openalex.org/W3173672103",
+    "https://openalex.org/W4205158545",
+    "https://openalex.org/W4394671432",
+    "https://openalex.org/W6687484953",
+    "https://openalex.org/W6748617018",
+    "https://openalex.org/W6763422710"
+   ],
+   "abstract_inverted_index": {
+    "In": [
+     0,
+     28
+    ],
+    "neural": [
+     1,
+     46,
+     109
+    ],
+    "networks,": [
+     2
+    ],
+    "it": [
+     3
+    ],
+    "is": [
+     4,
+     151
+    ],
+    "often": [
+     5
+    ],
+    "desirable": [
+     6
+    ],
+    "to": [
+     7,
+     51,
+     111,
+     161
+    ],
+    "work": [
+     8
+    ],
+    "with": [
+     9,
+     23
+    ],
+    "various": [
+     10
+    ],
+    "representations": [
+     11,
+     67,
+     81,
+     97,
+     121,
+     136,
+     183
+    ],
+    "of": [
+     12,
+     35,
+     89,
+     141
+    ],
+    "the": [
+     13,
+     85,
+     116,
+     138,
+     142,
+     166
+    ],
+    "same": [
+     14
+    ],
+    "space.": [
+     15
+    ],
+    "For": [
+     16
+    ],
+    "example,": [
+     17
+    ],
+    "3D": [
+     18,
+     78,
+     117,
+     205,
+     214
+    ],
+    "rotations": [
+     19,
+     118
+    ],
+    "can": [
+     20,
+     40
+    ],
+    "be": [
+     21,
+     41
+    ],
+    "represented": [
+     22
+    ],
+    "quaternions": [
+     24,
+     100
+    ],
+    "or": [
+     25,
+     91
+    ],
+    "Euler": [
+     26,
+     102
+    ],
+    "angles.": [
+     27
+    ],
+    "this": [
+     29,
+     50
+    ],
+    "paper,": [
+     30
+    ],
+    "we": [
+     31,
+     154
+    ],
+    "advance": [
+     32
+    ],
+    "a": [
+     33,
+     36,
+     196,
+     201
+    ],
+    "definition": [
+     34
+    ],
+    "continuous": [
+     37,
+     64,
+     120,
+     135,
+     181
+    ],
+    "representation,": [
+     38
+    ],
+    "which": [
+     39,
+     126,
+     177
+    ],
+    "helpful": [
+     42
+    ],
+    "for": [
+     43,
+     68,
+     77,
+     108,
+     130,
+     137,
+     187,
+     204,
+     213
+    ],
+    "training": [
+     44
+    ],
+    "deep": [
+     45
+    ],
+    "networks.": [
+     47
+    ],
+    "We": [
+     48,
+     59,
+     74,
+     113,
+     132,
+     172
+    ],
+    "relate": [
+     49
+    ],
+    "topological": [
+     52
+    ],
+    "concepts": [
+     53
+    ],
+    "such": [
+     54,
+     98,
+     164
+    ],
+    "as": [
+     55,
+     99,
+     165
+    ],
+    "homeomorphism": [
+     56
+    ],
+    "and": [
+     57,
+     65,
+     71,
+     101,
+     106,
+     124,
+     169,
+     193,
+     208
+    ],
+    "embedding.": [
+     58
+    ],
+    "then": [
+     60
+    ],
+    "investigate": [
+     61
+    ],
+    "what": [
+     62
+    ],
+    "are": [
+     63,
+     82,
+     104,
+     127
+    ],
+    "discontinuous": [
+     66,
+     83,
+     105,
+     185
+    ],
+    "2D,": [
+     69
+    ],
+    "3D,": [
+     70
+    ],
+    "n-dimensional": [
+     72,
+     143
+    ],
+    "rotations.": [
+     73
+    ],
+    "demonstrate": [
+     75
+    ],
+    "that": [
+     76,
+     115,
+     157,
+     179
+    ],
+    "rotations,": [
+     79,
+     153
+    ],
+    "all": [
+     80
+    ],
+    "in": [
+     84,
+     122,
+     191
+    ],
+    "real": [
+     86
+    ],
+    "Euclidean": [
+     87
+    ],
+    "spaces": [
+     88
+    ],
+    "four": [
+     90
+    ],
+    "fewer": [
+     92
+    ],
+    "dimensions.": [
+     93
+    ],
+    "Thus,": [
+     94
+    ],
+    "widely": [
+     95
+    ],
+    "used": [
+     96
+    ],
+    "angles": [
+     103
+    ],
+    "difficult": [
+     107
+    ],
+    "networks": [
+     110
+    ],
+    "learn.": [
+     112
+    ],
+    "show": [
+     114,
+     156,
+     178
+    ],
+    "have": [
+     119
+    ],
+    "5D": [
+     123
+    ],
+    "6D,": [
+     125
+    ],
+    "more": [
+     128
+    ],
+    "suitable": [
+     129
+    ],
+    "learning.": [
+     131
+    ],
+    "also": [
+     133,
+     155
+    ],
+    "present": [
+     134,
+     174
+    ],
+    "general": [
+     139
+    ],
+    "case": [
+     140
+    ],
+    "rotation": [
+     144,
+     182,
+     202
+    ],
+    "group": [
+     145,
+     168
+    ],
+    "SO(n).": [
+     146
+    ],
+    "While": [
+     147
+    ],
+    "our": [
+     148,
+     158,
+     180
+    ],
+    "main": [
+     149
+    ],
+    "focus": [
+     150
+    ],
+    "on": [
+     152
+    ],
+    "constructions": [
+     159
+    ],
+    "apply": [
+     160
+    ],
+    "other": [
+     162
+    ],
+    "groups": [
+     163
+    ],
+    "orthogonal": [
+     167
+    ],
+    "similarity": [
+     170
+    ],
+    "transforms.": [
+     171
+    ],
+    "finally": [
+     173
+    ],
+    "empirical": [
+     175
+    ],
+    "results,": [
+     176
+    ],
+    "outperform": [
+     184
+    ],
+    "ones": [
+     186
+    ],
+    "several": [
+     188
+    ],
+    "practical": [
+     189
+    ],
+    "problems": [
+     190
+    ],
+    "graphics": [
+     192
+    ],
+    "vision,": [
+     194
+    ],
+    "including": [
+     195
+    ],
+    "simple": [
+     197
+    ],
+    "autoencoder": [
+     198
+    ],
+    "sanity": [
+     199
+    ],
+    "test,": [
+     200
+    ],
+    "estimator": [
+     203
+    ],
+    "point": [
+     206
+    ],
+    "clouds,": [
+     207
+    ],
+    "an": [
+     209
+    ],
+    "inverse": [
+     210
+    ],
+    "kinematics": [
+     211
+    ],
+    "solver": [
+     212
+    ],
+    "human": [
+     215
+    ],
+    "poses.": [
+     216
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W3104753760",
+   "doi": "https://doi.org/10.1201/9781439864135-43",
+   "display_name": "Rapidly-Exploring Random Trees: Progress and Prospects",
+   "publication_year": 2001,
+   "type": "book-chapter",
+   "cited_by_count": 1146,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T10586",
+     "display_name": "Robotic Path Planning Algorithms",
+     "score": 0.9984999895095825,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10462",
+     "display_name": "Reinforcement Learning in Robotics",
+     "score": 0.00039999998989515007,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10906",
+     "display_name": "AI-based Problem Solving and Planning",
+     "score": 9.999999747378752e-05,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1201/9781439864135-43",
+    "doi": "https://doi.org/10.1201/9781439864135-43",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1201/9781439864135-43",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4306462788",
+     "display_name": "A K Peters/CRC Press eBooks",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310320449",
+     "host_organization_name": "Informa",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320449"
+     ],
+     "host_organization_lineage_names": [
+      "Informa"
+     ],
+     "type": "ebook platform"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Algorithmic and Computational Robotics",
+    "raw_type": "book-chapter"
+   },
+   "referenced_works": [],
+   "abstract_inverted_index": {
+    "We": [
+     0
+    ],
+    "present": [
+     1
+    ],
+    "our": [
+     2,
+     23
+    ],
+    "current": [
+     3
+    ],
+    "progress": [
+     4
+    ],
+    "on": [
+     5,
+     15,
+     84
+    ],
+    "the": [
+     6,
+     26,
+     39
+    ],
+    "design": [
+     7
+    ],
+    "and": [
+     8,
+     36,
+     88,
+     103,
+     114,
+     125
+    ],
+    "analysis": [
+     9
+    ],
+    "of": [
+     10,
+     29,
+     75,
+     119,
+     127
+    ],
+    "path": [
+     11
+    ],
+    "planning": [
+     12,
+     55,
+     95
+    ],
+    "algorithms": [
+     13
+    ],
+    "based": [
+     14,
+     83
+    ],
+    "Rapidlyexploring": [
+     16
+    ],
+    "Random": [
+     17
+    ],
+    "Trees": [
+     18
+    ],
+    "(RRTs).": [
+     19
+    ],
+    "The": [
+     20
+    ],
+    "basis": [
+     21
+    ],
+    "for": [
+     22,
+     64,
+     94,
+     101
+    ],
+    "methods": [
+     24
+    ],
+    "is": [
+     25
+    ],
+    "incremental": [
+     27
+    ],
+    "construction": [
+     28
+    ],
+    "search": [
+     30
+    ],
+    "trees": [
+     31
+    ],
+    "that": [
+     32,
+     44,
+     67,
+     97
+    ],
+    "attempt": [
+     33
+    ],
+    "to": [
+     34,
+     47,
+     116
+    ],
+    "rapidly": [
+     35
+    ],
+    "uniformly": [
+     37
+    ],
+    "explore": [
+     38
+    ],
+    "state": [
+     40
+    ],
+    "space,": [
+     41
+    ],
+    "offering": [
+     42
+    ],
+    "benefits": [
+     43
+    ],
+    "are": [
+     45,
+     61,
+     78,
+     86,
+     92,
+     130
+    ],
+    "similar": [
+     46
+    ],
+    "those": [
+     48
+    ],
+    "ob\u00ad": [
+     49
+    ],
+    "tained": [
+     50
+    ],
+    "by": [
+     51
+    ],
+    "other": [
+     52
+    ],
+    "successful": [
+     53
+    ],
+    "randomized": [
+     54
+    ],
+    "meth\u00ad": [
+     56
+    ],
+    "ods.": [
+     57
+    ],
+    "In": [
+     58
+    ],
+    "addition,": [
+     59
+    ],
+    "RRTs": [
+     60,
+     85
+    ],
+    "particularly": [
+     62
+    ],
+    "suited": [
+     63
+    ],
+    "prob\u00ad": [
+     65
+    ],
+    "lems": [
+     66
+    ],
+    "involve": [
+     68,
+     98
+    ],
+    "differential": [
+     69
+    ],
+    "constraints.": [
+     70
+    ],
+    "Basic": [
+     71
+    ],
+    "the\u00ad": [
+     72
+    ],
+    "oretical": [
+     73
+    ],
+    "properties": [
+     74
+    ],
+    "RRT-based": [
+     76
+    ],
+    "planners": [
+     77,
+     82
+    ],
+    "estab\u00ad": [
+     79
+    ],
+    "lished.": [
+     80
+    ],
+    "Several": [
+     81
+    ],
+    "discussed": [
+     87
+    ],
+    "compared.": [
+     89
+    ],
+    "Experimental": [
+     90
+    ],
+    "results": [
+     91
+    ],
+    "presented": [
+     93
+    ],
+    "problems": [
+     96
+    ],
+    "holonomic": [
+     99
+    ],
+    "constraints": [
+     100
+    ],
+    "rigid": [
+     102
+    ],
+    "articulated": [
+     104
+    ],
+    "bodies,": [
+     105
+    ],
+    "manipulation,": [
+     106
+    ],
+    "nonholonomic": [
+     107
+    ],
+    "constraints,": [
+     108,
+     110,
+     113
+    ],
+    "kinodynamic": [
+     109
+    ],
+    "kinematic": [
+     111
+    ],
+    "closure": [
+     112
+    ],
+    "up": [
+     115
+    ],
+    "twelve": [
+     117
+    ],
+    "degrees": [
+     118
+    ],
+    "free\u00ad": [
+     120
+    ],
+    "dom.": [
+     121
+    ],
+    "Key": [
+     122
+    ],
+    "open": [
+     123
+    ],
+    "issues": [
+     124
+    ],
+    "areas": [
+     126
+    ],
+    "future": [
+     128
+    ],
+    "research": [
+     129
+    ],
+    "also": [
+     131
+    ],
+    "discussed.": [
+     132
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W2732547613",
+   "doi": "https://doi.org/10.1145/3097983.3098043",
+   "display_name": "Google Vizier",
+   "publication_year": 2017,
+   "type": "conference-paper",
+   "cited_by_count": 573,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T12535",
+     "display_name": "Machine Learning and Data Classification",
+     "score": 0.8481000065803528,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12101",
+     "display_name": "Advanced Bandit Algorithms Research",
+     "score": 0.07169999927282333,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1803",
+      "display_name": "Management Science and Operations Research"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/18",
+      "display_name": "Decision Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10101",
+     "display_name": "Cloud Computing and Resource Management",
+     "score": 0.0284000001847744,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1710",
+      "display_name": "Information Systems"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1145/3097983.3098043",
+    "doi": "https://doi.org/10.1145/3097983.3098043",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1145/3097983.3098043",
+    "pdf_url": "http://dl.acm.org/ft_gateway.cfm?id=3098043&type=pdf",
+    "source": {
+     "id": "https://openalex.org/S4363608767",
+     "display_name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": "cc-by-nc-nd",
+    "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining",
+    "raw_type": "proceedings-article"
+   },
+   "referenced_works": [
+    "https://openalex.org/W60686164",
+    "https://openalex.org/W76331760",
+    "https://openalex.org/W122178443",
+    "https://openalex.org/W181733065",
+    "https://openalex.org/W202805564",
+    "https://openalex.org/W1491420040",
+    "https://openalex.org/W1499983649",
+    "https://openalex.org/W1569788011",
+    "https://openalex.org/W1591801644",
+    "https://openalex.org/W1701825639",
+    "https://openalex.org/W1798702550",
+    "https://openalex.org/W2106411961",
+    "https://openalex.org/W2112036188",
+    "https://openalex.org/W2131241448",
+    "https://openalex.org/W2135415614",
+    "https://openalex.org/W2146409231",
+    "https://openalex.org/W2160960847",
+    "https://openalex.org/W2170341113",
+    "https://openalex.org/W2171074980",
+    "https://openalex.org/W2192203593",
+    "https://openalex.org/W2194775991",
+    "https://openalex.org/W2221590122",
+    "https://openalex.org/W2266822037",
+    "https://openalex.org/W2490159962",
+    "https://openalex.org/W2556372419",
+    "https://openalex.org/W2556522401",
+    "https://openalex.org/W2557270725",
+    "https://openalex.org/W2951665052",
+    "https://openalex.org/W2964135722",
+    "https://openalex.org/W4232896127"
+   ],
+   "abstract_inverted_index": {
+    "Any": [
+     0
+    ],
+    "sufficiently": [
+     1
+    ],
+    "complex": [
+     2
+    ],
+    "system": [
+     3
+    ],
+    "acts": [
+     4
+    ],
+    "as": [
+     5,
+     26,
+     96
+    ],
+    "a": [
+     6,
+     39
+    ],
+    "black": [
+     7
+    ],
+    "box": [
+     8
+    ],
+    "when": [
+     9
+    ],
+    "it": [
+     10
+    ],
+    "becomes": [
+     11
+    ],
+    "easier": [
+     12
+    ],
+    "to": [
+     13,
+     17,
+     61,
+     77
+    ],
+    "experiment": [
+     14
+    ],
+    "with": [
+     15
+    ],
+    "than": [
+     16
+    ],
+    "understand.": [
+     18
+    ],
+    "Hence,": [
+     19
+    ],
+    "black-box": [
+     20,
+     44
+    ],
+    "optimization": [
+     21,
+     45
+    ],
+    "has": [
+     22,
+     47
+    ],
+    "become": [
+     23,
+     29,
+     48
+    ],
+    "increasingly": [
+     24
+    ],
+    "important": [
+     25
+    ],
+    "systems": [
+     27
+    ],
+    "have": [
+     28
+    ],
+    "more": [
+     30
+    ],
+    "complex.": [
+     31
+    ],
+    "In": [
+     32
+    ],
+    "this": [
+     33
+    ],
+    "paper": [
+     34
+    ],
+    "we": [
+     35
+    ],
+    "describe": [
+     36
+    ],
+    "Google": [
+     37,
+     57
+    ],
+    "Vizier,": [
+     38
+    ],
+    "Google-internal": [
+     40
+    ],
+    "service": [
+     41,
+     105
+    ],
+    "for": [
+     42
+    ],
+    "performing": [
+     43
+    ],
+    "that": [
+     46,
+     103
+    ],
+    "the": [
+     49,
+     104
+    ],
+    "de": [
+     50
+    ],
+    "facto": [
+     51
+    ],
+    "parameter": [
+     52
+    ],
+    "tuning": [
+     53
+    ],
+    "engine": [
+     54
+    ],
+    "at": [
+     55
+    ],
+    "Google.": [
+     56
+    ],
+    "Vizier": [
+     58
+    ],
+    "is": [
+     59
+    ],
+    "used": [
+     60
+    ],
+    "optimize": [
+     62
+    ],
+    "many": [
+     63
+    ],
+    "of": [
+     64
+    ],
+    "our": [
+     65,
+     86
+    ],
+    "machine": [
+     66
+    ],
+    "learning": [
+     67,
+     98
+    ],
+    "models": [
+     68
+    ],
+    "and": [
+     69,
+     72,
+     92,
+     99
+    ],
+    "other": [
+     70
+    ],
+    "systems,": [
+     71
+    ],
+    "also": [
+     73
+    ],
+    "provides": [
+     74
+    ],
+    "core": [
+     75
+    ],
+    "capabilities": [
+     76
+    ],
+    "Google's": [
+     78
+    ],
+    "Cloud": [
+     79
+    ],
+    "Machine": [
+     80
+    ],
+    "Learning": [
+     81
+    ],
+    "HyperTune": [
+     82
+    ],
+    "subsystem.": [
+     83
+    ],
+    "We": [
+     84
+    ],
+    "discuss": [
+     85
+    ],
+    "requirements,": [
+     87
+    ],
+    "infrastructure": [
+     88
+    ],
+    "design,": [
+     89
+    ],
+    "underlying": [
+     90
+    ],
+    "algorithms,": [
+     91
+    ],
+    "advanced": [
+     93
+    ],
+    "features": [
+     94
+    ],
+    "such": [
+     95
+    ],
+    "transfer": [
+     97
+    ],
+    "automated": [
+     100
+    ],
+    "early": [
+     101
+    ],
+    "stopping": [
+     102
+    ],
+    "provides.": [
+     106
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W2075299521",
+   "doi": "https://doi.org/10.1080/00401706.1975.10489269",
+   "display_name": "The Nelder-Mead Simplex Procedure for Function Minimization",
+   "publication_year": 1975,
+   "type": "article",
+   "cited_by_count": 461,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T10963",
+     "display_name": "Advanced Optimization Algorithms Research",
+     "score": 0.975600004196167,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2612",
+      "display_name": "Numerical Analysis"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/26",
+      "display_name": "Mathematics"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10100",
+     "display_name": "Metaheuristic Optimization Algorithms Research",
+     "score": 0.013500000350177288,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11798",
+     "display_name": "Optimal Experimental Design Methods",
+     "score": 0.001500000013038516,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1803",
+      "display_name": "Management Science and Operations Research"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/18",
+      "display_name": "Decision Sciences"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/2",
+      "display_name": "Social Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1080/00401706.1975.10489269",
+    "doi": "https://doi.org/10.1080/00401706.1975.10489269",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1080/00401706.1975.10489269",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S985303",
+     "display_name": "Technometrics",
+     "issn_l": "0040-1706",
+     "issn": [
+      "0040-1706",
+      "1537-2723"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "abdc-a",
+      "anvur-class-a",
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-c",
+      "doyens",
+      "jufo-2",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320547",
+     "host_organization_name": "Taylor & Francis",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320547",
+      "https://openalex.org/P4310320449"
+     ],
+     "host_organization_lineage_names": [
+      "Taylor & Francis",
+      "Informa"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Technometrics",
+    "raw_type": "journal-article"
+   },
+   "referenced_works": [
+    "https://openalex.org/W201734345",
+    "https://openalex.org/W1987275894",
+    "https://openalex.org/W1989153002",
+    "https://openalex.org/W1996848259",
+    "https://openalex.org/W2005765430",
+    "https://openalex.org/W2008036199",
+    "https://openalex.org/W2012361529",
+    "https://openalex.org/W2019381147",
+    "https://openalex.org/W2027928479",
+    "https://openalex.org/W2041103360",
+    "https://openalex.org/W2041438133",
+    "https://openalex.org/W2081150024",
+    "https://openalex.org/W2091720922",
+    "https://openalex.org/W2093519274",
+    "https://openalex.org/W2140691217",
+    "https://openalex.org/W2171074980",
+    "https://openalex.org/W2795799476"
+   ],
+   "abstract_inverted_index": {
+    "The": [
+     0,
+     14,
+     33,
+     54
+    ],
+    "Nelder-Mead": [
+     1
+    ],
+    "simplex": [
+     2
+    ],
+    "method": [
+     3,
+     10,
+     58
+    ],
+    "for": [
+     4
+    ],
+    "function": [
+     5,
+     16
+    ],
+    "minimization": [
+     6
+    ],
+    "is": [
+     7,
+     17,
+     27,
+     35,
+     59
+    ],
+    "a": [
+     8,
+     23
+    ],
+    "\u201cdirect\u201d": [
+     9
+    ],
+    "requiring": [
+     11
+    ],
+    "no": [
+     12
+    ],
+    "derivatives.": [
+     13
+    ],
+    "objective": [
+     15
+    ],
+    "evaluated": [
+     18
+    ],
+    "at": [
+     19
+    ],
+    "the": [
+     20,
+     30,
+     38,
+     48,
+     51,
+     57,
+     70
+    ],
+    "vertices": [
+     21
+    ],
+    "of": [
+     22,
+     50,
+     56,
+     74
+    ],
+    "simplex,": [
+     24
+    ],
+    "and": [
+     25
+    ],
+    "movement": [
+     26
+    ],
+    "away": [
+     28
+    ],
+    "from": [
+     29
+    ],
+    "poorest": [
+     31
+    ],
+    "value.": [
+     32
+    ],
+    "process": [
+     34
+    ],
+    "adaptive,": [
+     36
+    ],
+    "causing": [
+     37
+    ],
+    "simplexes": [
+     39
+    ],
+    "to": [
+     40,
+     44,
+     47,
+     64
+    ],
+    "be": [
+     41
+    ],
+    "continually": [
+     42
+    ],
+    "revised": [
+     43
+    ],
+    "best": [
+     45
+    ],
+    "conform": [
+     46
+    ],
+    "nature": [
+     49
+    ],
+    "response": [
+     52
+    ],
+    "surface.": [
+     53
+    ],
+    "generality": [
+     55
+    ],
+    "illust'rated": [
+     60
+    ],
+    "by": [
+     61
+    ],
+    "using": [
+     62
+    ],
+    "it.": [
+     63
+    ],
+    "solve": [
+     65
+    ],
+    "six": [
+     66
+    ],
+    "problems": [
+     67
+    ],
+    "appearing": [
+     68
+    ],
+    "in": [
+     69
+    ],
+    "May": [
+     71
+    ],
+    "1973": [
+     72
+    ],
+    "issue": [
+     73
+    ],
+    "Technometrics.": [
+     75
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W1982346568",
+   "doi": "https://doi.org/10.1112/plms/s1-28.1.486",
+   "display_name": "On the Partition of Numbers",
+   "publication_year": 1896,
+   "type": "article",
+   "cited_by_count": 182,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T10948",
+     "display_name": "Advanced Combinatorial Mathematics",
+     "score": 0.5288000106811523,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2607",
+      "display_name": "Discrete Mathematics and Combinatorics"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/26",
+      "display_name": "Mathematics"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11428",
+     "display_name": "Advanced Mathematical Identities",
+     "score": 0.43700000643730164,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2602",
+      "display_name": "Algebra and Number Theory"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/26",
+      "display_name": "Mathematics"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11166",
+     "display_name": "Analytic Number Theory Research",
+     "score": 0.027000000700354576,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2602",
+      "display_name": "Algebra and Number Theory"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/26",
+      "display_name": "Mathematics"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1112/plms/s1-28.1.486",
+    "doi": "https://doi.org/10.1112/plms/s1-28.1.486",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1112/plms/s1-28.1.486",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S2898222998",
+     "display_name": "Proceedings of the London Mathematical Society",
+     "issn_l": "0024-6115",
+     "issn": [
+      "0024-6115",
+      "1460-244X"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-c",
+      "jufo-3",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320595",
+     "host_organization_name": "Wiley",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320595"
+     ],
+     "host_organization_lineage_names": [
+      "Wiley"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the London Mathematical Society",
+    "raw_type": "journal-article"
+   },
+   "referenced_works": [],
+   "abstract_inverted_index": null
+  },
+  {
+   "id": "https://openalex.org/W3169676024",
+   "doi": "https://doi.org/10.1109/tro.2022.3198020",
+   "display_name": "Long-Horizon Multi-Robot Rearrangement Planning for Construction Assembly",
+   "publication_year": 2022,
+   "type": "article",
+   "cited_by_count": 104,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T10653",
+     "display_name": "Robot Manipulation and Learning",
+     "score": 0.5849999785423279,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10586",
+     "display_name": "Robotic Path Planning Algorithms",
+     "score": 0.36739999055862427,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10906",
+     "display_name": "AI-based Problem Solving and Planning",
+     "score": 0.023000000044703484,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1109/tro.2022.3198020",
+    "doi": "https://doi.org/10.1109/tro.2022.3198020",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/tro.2022.3198020",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S144620930",
+     "display_name": "IEEE Transactions on Robotics",
+     "issn_l": "1552-3098",
+     "issn": [
+      "1552-3098",
+      "1546-1904",
+      "1941-0468"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "ccf-b",
+      "cwts-core",
+      "dongbi-a",
+      "jufo-3",
+      "norway-2",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IEEE Transactions on Robotics",
+    "raw_type": "journal-article"
+   },
+   "referenced_works": [
+    "https://openalex.org/W77797718",
+    "https://openalex.org/W125001008",
+    "https://openalex.org/W606724991",
+    "https://openalex.org/W1424654272",
+    "https://openalex.org/W1840337046",
+    "https://openalex.org/W1890415610",
+    "https://openalex.org/W1965551774",
+    "https://openalex.org/W1989604857",
+    "https://openalex.org/W1994442991",
+    "https://openalex.org/W2004815408",
+    "https://openalex.org/W2025813574",
+    "https://openalex.org/W2036016432",
+    "https://openalex.org/W2036613575",
+    "https://openalex.org/W2041753526",
+    "https://openalex.org/W2055227894",
+    "https://openalex.org/W2083093559",
+    "https://openalex.org/W2086807633",
+    "https://openalex.org/W2115608544",
+    "https://openalex.org/W2123030512",
+    "https://openalex.org/W2134447392",
+    "https://openalex.org/W2135639338",
+    "https://openalex.org/W2136323427",
+    "https://openalex.org/W2141664020",
+    "https://openalex.org/W2147526018",
+    "https://openalex.org/W2166462345",
+    "https://openalex.org/W2167348159",
+    "https://openalex.org/W2293698677",
+    "https://openalex.org/W2739341730",
+    "https://openalex.org/W2794922736",
+    "https://openalex.org/W2800779097",
+    "https://openalex.org/W2805883505",
+    "https://openalex.org/W2807395222",
+    "https://openalex.org/W2921599593",
+    "https://openalex.org/W2943813448",
+    "https://openalex.org/W2960054529",
+    "https://openalex.org/W2963492582",
+    "https://openalex.org/W2967075852",
+    "https://openalex.org/W2967168619",
+    "https://openalex.org/W2971244547",
+    "https://openalex.org/W2984756091",
+    "https://openalex.org/W2987233852",
+    "https://openalex.org/W2995712095",
+    "https://openalex.org/W3004627656",
+    "https://openalex.org/W3011316078",
+    "https://openalex.org/W3011483237",
+    "https://openalex.org/W3022318598",
+    "https://openalex.org/W3022958460",
+    "https://openalex.org/W3027134676",
+    "https://openalex.org/W3043256667",
+    "https://openalex.org/W3044175123",
+    "https://openalex.org/W3087636253",
+    "https://openalex.org/W3089765018",
+    "https://openalex.org/W3090293438",
+    "https://openalex.org/W3090968476",
+    "https://openalex.org/W3094743584",
+    "https://openalex.org/W3094997269",
+    "https://openalex.org/W3097652766",
+    "https://openalex.org/W3105903326",
+    "https://openalex.org/W3117141553",
+    "https://openalex.org/W3118742143",
+    "https://openalex.org/W3159305458",
+    "https://openalex.org/W3186239158",
+    "https://openalex.org/W3200650887",
+    "https://openalex.org/W4200398046",
+    "https://openalex.org/W4206752580",
+    "https://openalex.org/W4213342125",
+    "https://openalex.org/W4226455220",
+    "https://openalex.org/W4285102382",
+    "https://openalex.org/W4323527540",
+    "https://openalex.org/W6802171045",
+    "https://openalex.org/W6837909580",
+    "https://openalex.org/W6849347794"
+   ],
+   "abstract_inverted_index": {
+    "Robotic": [
+     0
+    ],
+    "construction": [
+     1,
+     31,
+     141
+    ],
+    "assembly": [
+     2,
+     8,
+     32
+    ],
+    "planning": [
+     3,
+     28,
+     76,
+     86,
+     149
+    ],
+    "aims": [
+     4
+    ],
+    "to": [
+     5,
+     40,
+     61,
+     96,
+     111,
+     143,
+     153,
+     172
+    ],
+    "find": [
+     6
+    ],
+    "feasible": [
+     7
+    ],
+    "sequences": [
+     9
+    ],
+    "as": [
+     10,
+     12,
+     20
+    ],
+    "well": [
+     11,
+     34
+    ],
+    "the": [
+     13,
+     65,
+     69,
+     137,
+     145,
+     162,
+     165,
+     174,
+     177
+    ],
+    "corresponding": [
+     14
+    ],
+    "robot-paths": [
+     15
+    ],
+    "and": [
+     16,
+     26,
+     53,
+     64,
+     84,
+     126,
+     131,
+     151,
+     156
+    ],
+    "can": [
+     17,
+     33
+    ],
+    "be": [
+     18,
+     35
+    ],
+    "seen": [
+     19
+    ],
+    "a": [
+     21,
+     55,
+     75,
+     103
+    ],
+    "special": [
+     22
+    ],
+    "case": [
+     23
+    ],
+    "of": [
+     24,
+     67,
+     81,
+     164
+    ],
+    "task": [
+     25,
+     71,
+     83
+    ],
+    "motion": [
+     27,
+     85
+    ],
+    "(TAMP).": [
+     29
+    ],
+    "As": [
+     30
+    ],
+    "parallelized,": [
+     36
+    ],
+    "it": [
+     37
+    ],
+    "is": [
+     38,
+     58
+    ],
+    "desirable": [
+     39
+    ],
+    "plan": [
+     41,
+     112
+    ],
+    "for": [
+     42,
+     99,
+     123
+    ],
+    "multiple": [
+     43,
+     140
+    ],
+    "robots": [
+     44,
+     52
+    ],
+    "acting": [
+     45
+    ],
+    "concurrently.": [
+     46
+    ],
+    "Solving": [
+     47
+    ],
+    "TAMP": [
+     48
+    ],
+    "instances": [
+     49
+    ],
+    "with": [
+     50,
+     102,
+     116,
+     128
+    ],
+    "many": [
+     51,
+     154
+    ],
+    "over": [
+     54,
+     147
+    ],
+    "long": [
+     56,
+     148
+    ],
+    "time-horizon": [
+     57
+    ],
+    "challenging": [
+     59
+    ],
+    "due": [
+     60
+    ],
+    "coordination": [
+     62
+    ],
+    "constraints,": [
+     63
+    ],
+    "difficulty": [
+     66
+    ],
+    "choosing": [
+     68
+    ],
+    "right": [
+     70
+    ],
+    "assignment.": [
+     72
+    ],
+    "We": [
+     73,
+     135
+    ],
+    "present": [
+     74
+    ],
+    "system": [
+     77
+    ],
+    "which": [
+     78
+    ],
+    "enables": [
+     79,
+     109
+    ],
+    "parallelization": [
+     80
+    ],
+    "complex": [
+     82
+    ],
+    "problems": [
+     87
+    ],
+    "by": [
+     88
+    ],
+    "iteratively": [
+     89
+    ],
+    "solving": [
+     90
+    ],
+    "smaller": [
+     91
+    ],
+    "subproblems.": [
+     92
+    ],
+    "Combining": [
+     93
+    ],
+    "optimization": [
+     94
+    ],
+    "methods": [
+     95
+    ],
+    "jointly": [
+     97
+    ],
+    "solve": [
+     98
+    ],
+    "manipulation": [
+     100,
+     115
+    ],
+    "constraints": [
+     101
+    ],
+    "sampling-based": [
+     104
+    ],
+    "bi-directional": [
+     105
+    ],
+    "space-time": [
+     106
+    ],
+    "path": [
+     107
+    ],
+    "planner": [
+     108
+    ],
+    "us": [
+     110
+    ],
+    "cooperative": [
+     113
+    ],
+    "multi-robot": [
+     114
+    ],
+    "unknown": [
+     117
+    ],
+    "arrival-times.": [
+     118
+    ],
+    "Thus,": [
+     119
+    ],
+    "our": [
+     120
+    ],
+    "solver": [
+     121
+    ],
+    "allows": [
+     122
+    ],
+    "completing": [
+     124
+    ],
+    "subproblems": [
+     125
+    ],
+    "tasks": [
+     127
+    ],
+    "differing": [
+     129
+    ],
+    "timescales": [
+     130
+    ],
+    "synchronizes": [
+     132
+    ],
+    "them": [
+     133
+    ],
+    "effectively.": [
+     134
+    ],
+    "demonstrate": [
+     136,
+     161
+    ],
+    "approach": [
+     138
+    ],
+    "on": [
+     139,
+     168
+    ],
+    "case-studies": [
+     142
+    ],
+    "show": [
+     144
+    ],
+    "robustness": [
+     146
+    ],
+    "horizons": [
+     150
+    ],
+    "scalability": [
+     152
+    ],
+    "objects": [
+     155
+    ],
+    "agents.": [
+     157
+    ],
+    "Finally,": [
+     158
+    ],
+    "we": [
+     159
+    ],
+    "also": [
+     160
+    ],
+    "execution": [
+     163
+    ],
+    "computed": [
+     166
+    ],
+    "plans": [
+     167
+    ],
+    "two": [
+     169
+    ],
+    "robot": [
+     170
+    ],
+    "arms": [
+     171
+    ],
+    "showcase": [
+     173
+    ],
+    "feasibility": [
+     175
+    ],
+    "in": [
+     176
+    ],
+    "real": [
+     178
+    ],
+    "world.": [
+     179
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W2111734814",
+   "doi": "https://doi.org/10.1109/sfcs.1988.21947",
+   "display_name": "On the complexity of kinodynamic planning",
+   "publication_year": 1988,
+   "type": "conference-paper",
+   "cited_by_count": 186,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T10586",
+     "display_name": "Robotic Path Planning Algorithms",
+     "score": 0.9951000213623047,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10720",
+     "display_name": "Complexity and Algorithms in Graphs",
+     "score": 0.001500000013038516,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1703",
+      "display_name": "Computational Theory and Mathematics"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10996",
+     "display_name": "Computational Geometry and Mesh Generation",
+     "score": 0.001500000013038516,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1704",
+      "display_name": "Computer Graphics and Computer-Aided Design"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1109/sfcs.1988.21947",
+    "doi": "https://doi.org/10.1109/sfcs.1988.21947",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/sfcs.1988.21947",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210175768",
+     "display_name": "Annual Symposium on Foundations of Computer Science",
+     "issn_l": "0272-5428",
+     "issn": [
+      "0272-5428"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "[Proceedings 1988] 29th Annual Symposium on Foundations of Computer Science",
+    "raw_type": "proceedings-article"
+   },
+   "referenced_works": [
+    "https://openalex.org/W1988180281",
+    "https://openalex.org/W2004406110",
+    "https://openalex.org/W2012242725",
+    "https://openalex.org/W2024693023",
+    "https://openalex.org/W2069323107",
+    "https://openalex.org/W2090544108",
+    "https://openalex.org/W2098258465",
+    "https://openalex.org/W2115091574",
+    "https://openalex.org/W2131988161",
+    "https://openalex.org/W2150500908",
+    "https://openalex.org/W2151521059",
+    "https://openalex.org/W2156708479",
+    "https://openalex.org/W2161960189",
+    "https://openalex.org/W2163042598",
+    "https://openalex.org/W2170220350",
+    "https://openalex.org/W2735847404",
+    "https://openalex.org/W2965952461"
+   ],
+   "abstract_inverted_index": {
+    "The": [
+     0,
+     36,
+     54
+    ],
+    "following": [
+     1
+    ],
+    "problem,": [
+     2
+    ],
+    "is": [
+     3,
+     52,
+     86
+    ],
+    "considered:": [
+     4
+    ],
+    "given": [
+     5,
+     87
+    ],
+    "a": [
+     6,
+     10,
+     14,
+     20,
+     40,
+     60,
+     63
+    ],
+    "robot": [
+     7
+    ],
+    "system": [
+     8
+    ],
+    "find": [
+     9
+    ],
+    "minimal-time": [
+     11
+    ],
+    "trajectory": [
+     12
+    ],
+    "from": [
+     13,
+     59
+    ],
+    "start": [
+     15,
+     61
+    ],
+    "position": [
+     16,
+     22
+    ],
+    "and": [
+     17,
+     23,
+     28,
+     34,
+     49,
+     88
+    ],
+    "velocity": [
+     18,
+     33,
+     48
+    ],
+    "to": [
+     19,
+     62,
+     74,
+     90
+    ],
+    "goal": [
+     21
+    ],
+    "velocity,": [
+     24
+    ],
+    "while": [
+     25
+    ],
+    "avoiding": [
+     26
+    ],
+    "obstacles": [
+     27
+    ],
+    "respecting": [
+     29
+    ],
+    "dynamic": [
+     30
+    ],
+    "constraints": [
+     31
+    ],
+    "on": [
+     32
+    ],
+    "acceleration.": [
+     35
+    ],
+    "simplified": [
+     37
+    ],
+    "case": [
+     38
+    ],
+    "of": [
+     39
+    ],
+    "point": [
+     41,
+     55
+    ],
+    "mass": [
+     42
+    ],
+    "under": [
+     43
+    ],
+    "Newtonian": [
+     44
+    ],
+    "mechanics": [
+     45
+    ],
+    "together": [
+     46
+    ],
+    "with": [
+     47
+    ],
+    "acceleration": [
+     50
+    ],
+    "bounds": [
+     51
+    ],
+    "considered.": [
+     53
+    ],
+    "must": [
+     56
+    ],
+    "be": [
+     57
+    ],
+    "flown": [
+     58
+    ],
+    "goal,": [
+     64
+    ],
+    "amid": [
+     65
+    ],
+    "2-D": [
+     66
+    ],
+    "or": [
+     67
+    ],
+    "3-D": [
+     68
+    ],
+    "polyhedral": [
+     69
+    ],
+    "obstacles.": [
+     70
+    ],
+    "While": [
+     71
+    ],
+    "exact": [
+     72
+    ],
+    "solutions": [
+     73
+    ],
+    "this": [
+     75
+    ],
+    "problem": [
+     76
+    ],
+    "are": [
+     77
+    ],
+    "not": [
+     78
+    ],
+    "known,": [
+     79
+    ],
+    "the": [
+     80
+    ],
+    "first": [
+     81
+    ],
+    "provably": [
+     82
+    ],
+    "good": [
+     83
+    ],
+    "approximation": [
+     84
+    ],
+    "algorithm": [
+     85
+    ],
+    "shown": [
+     89
+    ],
+    "run": [
+     91
+    ],
+    "in": [
+     92
+    ],
+    "polynomial": [
+     93
+    ],
+    "time.": [
+     94
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W2115578760",
+   "doi": "https://doi.org/10.1109/coase.2008.4626515",
+   "display_name": "Automated industrial robot path planning for spray painting process: A review",
+   "publication_year": 2008,
+   "type": "conference-paper",
+   "cited_by_count": 105,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T11159",
+     "display_name": "Manufacturing Process and Optimization",
+     "score": 0.8446999788284302,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2209",
+      "display_name": "Industrial and Manufacturing Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10586",
+     "display_name": "Robotic Path Planning Algorithms",
+     "score": 0.11129999905824661,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10571",
+     "display_name": "Robotic Mechanisms and Dynamics",
+     "score": 0.015399999916553497,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1109/coase.2008.4626515",
+    "doi": "https://doi.org/10.1109/coase.2008.4626515",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/coase.2008.4626515",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4363607892",
+     "display_name": "IEEE International Conference on Automation Science and Engineering (CASE)",
+     "issn_l": "2161-8070",
+     "issn": [
+      "2161-8070"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2008 IEEE International Conference on Automation Science and Engineering",
+    "raw_type": "proceedings-article"
+   },
+   "referenced_works": [
+    "https://openalex.org/W1899490941",
+    "https://openalex.org/W1966875817",
+    "https://openalex.org/W1984270269",
+    "https://openalex.org/W2025161487",
+    "https://openalex.org/W2061533659",
+    "https://openalex.org/W2111135383",
+    "https://openalex.org/W2126338251",
+    "https://openalex.org/W2129799040",
+    "https://openalex.org/W2158204271",
+    "https://openalex.org/W2166858246",
+    "https://openalex.org/W2543234792",
+    "https://openalex.org/W3129629999"
+   ],
+   "abstract_inverted_index": {
+    "Industrial": [
+     0
+    ],
+    "robots": [
+     1
+    ],
+    "are": [
+     2,
+     63
+    ],
+    "widely": [
+     3
+    ],
+    "used": [
+     4
+    ],
+    "to": [
+     5,
+     74,
+     81,
+     90,
+     125
+    ],
+    "paint": [
+     6
+    ],
+    "final": [
+     7
+    ],
+    "products": [
+     8
+    ],
+    "in": [
+     9,
+     88
+    ],
+    "many": [
+     10
+    ],
+    "industries,": [
+     11
+    ],
+    "such": [
+     12
+    ],
+    "as": [
+     13
+    ],
+    "automotive": [
+     14
+    ],
+    "and": [
+     15,
+     39,
+     67,
+     94,
+     106,
+     112,
+     129
+    ],
+    "furniture": [
+     16
+    ],
+    "etc.": [
+     17,
+     42
+    ],
+    "Robot": [
+     18
+    ],
+    "path": [
+     19,
+     46,
+     78,
+     85,
+     120
+    ],
+    "planning": [
+     20,
+     47,
+     79,
+     86,
+     121
+    ],
+    "based": [
+     21
+    ],
+    "on": [
+     22
+    ],
+    "the": [
+     23,
+     54,
+     92,
+     127,
+     132
+    ],
+    "CAD": [
+     24
+    ],
+    "models": [
+     25
+    ],
+    "of": [
+     26,
+     117,
+     131
+    ],
+    "parts": [
+     27
+    ],
+    "for": [
+     28,
+     33,
+     53
+    ],
+    "spray": [
+     29,
+     55
+    ],
+    "painting": [
+     30,
+     56
+    ],
+    "is": [
+     31,
+     72,
+     123
+    ],
+    "critical": [
+     32
+    ],
+    "product": [
+     34,
+     96
+    ],
+    "quality,": [
+     35
+    ],
+    "process": [
+     36
+    ],
+    "cycle": [
+     37
+    ],
+    "time": [
+     38,
+     64
+    ],
+    "material": [
+     40
+    ],
+    "waste": [
+     41
+    ],
+    "Currently": [
+     43
+    ],
+    "automated": [
+     44,
+     76,
+     118
+    ],
+    "robot": [
+     45
+    ],
+    "has": [
+     48,
+     102
+    ],
+    "always": [
+     49
+    ],
+    "caused": [
+     50
+    ],
+    "a": [
+     51,
+     115
+    ],
+    "bottleneck": [
+     52
+    ],
+    "processes": [
+     57
+    ],
+    "because": [
+     58
+    ],
+    "typical": [
+     59
+    ],
+    "manual": [
+     60,
+     83
+    ],
+    "teaching": [
+     61
+    ],
+    "methods": [
+     62,
+     80,
+     122
+    ],
+    "consuming,": [
+     65
+    ],
+    "error-prone": [
+     66
+    ],
+    "skill": [
+     68
+    ],
+    "dependent.": [
+     69
+    ],
+    "Thus,": [
+     70
+    ],
+    "it": [
+     71
+    ],
+    "essential": [
+     73
+    ],
+    "develop": [
+     75
+    ],
+    "tool": [
+     77,
+     84,
+     119
+    ],
+    "replace": [
+     82
+    ],
+    "ones": [
+     87
+    ],
+    "order": [
+     89
+    ],
+    "reduce": [
+     91
+    ],
+    "cost": [
+     93
+    ],
+    "improve": [
+     95
+    ],
+    "quality.": [
+     97
+    ],
+    "This": [
+     98
+    ],
+    "challenging": [
+     99
+    ],
+    "research": [
+     100
+    ],
+    "topic": [
+     101
+    ],
+    "been": [
+     103
+    ],
+    "receiving": [
+     104
+    ],
+    "more": [
+     105,
+     107
+    ],
+    "attention": [
+     108
+    ],
+    "from": [
+     109
+    ],
+    "both": [
+     110
+    ],
+    "academia": [
+     111
+    ],
+    "industry.": [
+     113
+    ],
+    "Therefore,": [
+     114
+    ],
+    "review": [
+     116
+    ],
+    "necessary": [
+     124
+    ],
+    "investigate": [
+     126
+    ],
+    "advantages": [
+     128
+    ],
+    "disadvantages": [
+     130
+    ],
+    "current": [
+     133
+    ],
+    "techniques.": [
+     134
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W2516854963",
+   "doi": "https://doi.org/10.1016/j.rcim.2016.08.006",
+   "display_name": "Multi-robot spot-welding cells for car-body assembly: Design and motion planning",
+   "publication_year": 2016,
+   "type": "article",
+   "cited_by_count": 92,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T11741",
+     "display_name": "Flexible and Reconfigurable Manufacturing Systems",
+     "score": 0.6029999852180481,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2209",
+      "display_name": "Industrial and Manufacturing Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11814",
+     "display_name": "Advanced Manufacturing and Logistics Optimization",
+     "score": 0.24150000512599945,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2209",
+      "display_name": "Industrial and Manufacturing Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11159",
+     "display_name": "Manufacturing Process and Optimization",
+     "score": 0.11079999804496765,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2209",
+      "display_name": "Industrial and Manufacturing Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1016/j.rcim.2016.08.006",
+    "doi": "https://doi.org/10.1016/j.rcim.2016.08.006",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1016/j.rcim.2016.08.006",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S118216261",
+     "display_name": "Robotics and Computer-Integrated Manufacturing",
+     "issn_l": "0736-5845",
+     "issn": [
+      "0736-5845",
+      "1879-2537"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "cwts-core",
+      "dongbi-a",
+      "jufo-3",
+      "ki-jl-1",
+      "norway-1",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310320990",
+     "host_organization_name": "Elsevier BV",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320990"
+     ],
+     "host_organization_lineage_names": [
+      "Elsevier BV"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Robotics and Computer-Integrated Manufacturing",
+    "raw_type": "journal-article"
+   },
+   "referenced_works": [
+    "https://openalex.org/W72123025",
+    "https://openalex.org/W74510164",
+    "https://openalex.org/W85029959",
+    "https://openalex.org/W1500643070",
+    "https://openalex.org/W1835260544",
+    "https://openalex.org/W1969249725",
+    "https://openalex.org/W1974207733",
+    "https://openalex.org/W1986981734",
+    "https://openalex.org/W1987783570",
+    "https://openalex.org/W1991482882",
+    "https://openalex.org/W1999250663",
+    "https://openalex.org/W2004815408",
+    "https://openalex.org/W2021118704",
+    "https://openalex.org/W2024389601",
+    "https://openalex.org/W2029692165",
+    "https://openalex.org/W2045403423",
+    "https://openalex.org/W2053982559",
+    "https://openalex.org/W2066272284",
+    "https://openalex.org/W2080379331",
+    "https://openalex.org/W2093296604",
+    "https://openalex.org/W2106197628",
+    "https://openalex.org/W2112561519",
+    "https://openalex.org/W2126083849",
+    "https://openalex.org/W2133067819",
+    "https://openalex.org/W2134634502",
+    "https://openalex.org/W2142092845",
+    "https://openalex.org/W2159524963",
+    "https://openalex.org/W2218854101",
+    "https://openalex.org/W2320756197",
+    "https://openalex.org/W2498043010",
+    "https://openalex.org/W3150618413",
+    "https://openalex.org/W4240342742",
+    "https://openalex.org/W4247833119"
+   ],
+   "abstract_inverted_index": null
+  },
+  {
+   "id": "https://openalex.org/W2585588704",
+   "doi": "https://doi.org/10.1109/lra.2017.2708134",
+   "display_name": "Closed-Chain Manipulation of Large Objects by Multi-Arm Robotic Systems",
+   "publication_year": 2017,
+   "type": "article",
+   "cited_by_count": 67,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T10653",
+     "display_name": "Robot Manipulation and Learning",
+     "score": 0.7738999724388123,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10571",
+     "display_name": "Robotic Mechanisms and Dynamics",
+     "score": 0.21070000529289246,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10586",
+     "display_name": "Robotic Path Planning Algorithms",
+     "score": 0.005100000184029341,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1109/lra.2017.2708134",
+    "doi": "https://doi.org/10.1109/lra.2017.2708134",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/lra.2017.2708134",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210169774",
+     "display_name": "IEEE Robotics and Automation Letters",
+     "issn_l": "2377-3766",
+     "issn": [
+      "2377-3766",
+      "2377-3774"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "dongbi-b",
+      "jufo-2",
+      "ki-jl-1",
+      "norway-1",
+      "poland-200",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IEEE Robotics and Automation Letters",
+    "raw_type": "journal-article"
+   },
+   "referenced_works": [
+    "https://openalex.org/W31081353",
+    "https://openalex.org/W143844323",
+    "https://openalex.org/W1424654272",
+    "https://openalex.org/W1674160379",
+    "https://openalex.org/W1777089620",
+    "https://openalex.org/W1863997888",
+    "https://openalex.org/W1973484256",
+    "https://openalex.org/W1978301848",
+    "https://openalex.org/W2009124734",
+    "https://openalex.org/W2036411373",
+    "https://openalex.org/W2045851525",
+    "https://openalex.org/W2068638097",
+    "https://openalex.org/W2088078109",
+    "https://openalex.org/W2101902009",
+    "https://openalex.org/W2103776982",
+    "https://openalex.org/W2119562960",
+    "https://openalex.org/W2128990851",
+    "https://openalex.org/W2135307310",
+    "https://openalex.org/W2141664020",
+    "https://openalex.org/W2142724466",
+    "https://openalex.org/W2163426622",
+    "https://openalex.org/W2165375872",
+    "https://openalex.org/W2171266831",
+    "https://openalex.org/W2222935140",
+    "https://openalex.org/W2228851565",
+    "https://openalex.org/W2275744966",
+    "https://openalex.org/W2563784145",
+    "https://openalex.org/W2966015659",
+    "https://openalex.org/W4245155680",
+    "https://openalex.org/W4247031047",
+    "https://openalex.org/W6903373631"
+   ],
+   "abstract_inverted_index": {
+    "Closed": [
+     0
+    ],
+    "kinematic": [
+     1
+    ],
+    "chains": [
+     2
+    ],
+    "are": [
+     3,
+     48
+    ],
+    "created": [
+     4
+    ],
+    "whenever": [
+     5
+    ],
+    "multiple": [
+     6
+    ],
+    "robot": [
+     7,
+     20
+    ],
+    "arms": [
+     8
+    ],
+    "concurrently": [
+     9
+    ],
+    "manipulate": [
+     10
+    ],
+    "a": [
+     11,
+     33,
+     61,
+     71,
+     76,
+     91
+    ],
+    "single": [
+     12
+    ],
+    "object.": [
+     13
+    ],
+    "The": [
+     14
+    ],
+    "closed-chain": [
+     15,
+     85
+    ],
+    "constraint,": [
+     16
+    ],
+    "when": [
+     17
+    ],
+    "coupled": [
+     18
+    ],
+    "with": [
+     19,
+     55
+    ],
+    "joint": [
+     21
+    ],
+    "limits,": [
+     22
+    ],
+    "dramatically": [
+     23
+    ],
+    "changes": [
+     24
+    ],
+    "the": [
+     25,
+     28,
+     44,
+     65,
+     69
+    ],
+    "connectivity": [
+     26
+    ],
+    "of": [
+     27,
+     43
+    ],
+    "configuration": [
+     29,
+     45
+    ],
+    "space.": [
+     30
+    ],
+    "We": [
+     31
+    ],
+    "propose": [
+     32
+    ],
+    "regrasping": [
+     34
+    ],
+    "move,": [
+     35,
+     53
+    ],
+    "termed": [
+     36
+    ],
+    "\u201cIK-switch,\u201d": [
+     37
+    ],
+    "which": [
+     38,
+     94
+    ],
+    "allows": [
+     39
+    ],
+    "efficiently": [
+     40
+    ],
+    "bridging": [
+     41
+    ],
+    "components": [
+     42
+    ],
+    "space": [
+     46
+    ],
+    "that": [
+     47
+    ],
+    "otherwise": [
+     49,
+     96
+    ],
+    "mutually": [
+     50
+    ],
+    "disconnected.": [
+     51
+    ],
+    "This": [
+     52
+    ],
+    "combined": [
+     54
+    ],
+    "several": [
+     56
+    ],
+    "other": [
+     57
+    ],
+    "developments,": [
+     58
+    ],
+    "such": [
+     59,
+     88
+    ],
+    "as": [
+     60,
+     89
+    ],
+    "method": [
+     62
+    ],
+    "to": [
+     63,
+     82,
+     98
+    ],
+    "stabilize": [
+     64
+    ],
+    "manipulated": [
+     66
+    ],
+    "object": [
+     67
+    ],
+    "using": [
+     68,
+     100
+    ],
+    "environment,": [
+     70
+    ],
+    "new": [
+     72
+    ],
+    "tree": [
+     73
+    ],
+    "structure,": [
+     74
+    ],
+    "and": [
+     75
+    ],
+    "compliant": [
+     77
+    ],
+    "control": [
+     78
+    ],
+    "scheme,": [
+     79
+    ],
+    "enables": [
+     80
+    ],
+    "us": [
+     81
+    ],
+    "address": [
+     83
+    ],
+    "complex": [
+     84
+    ],
+    "manipulation": [
+     86
+    ],
+    "tasks,": [
+     87
+    ],
+    "flipping": [
+     90
+    ],
+    "chair": [
+     92
+    ],
+    "frame,": [
+     93
+    ],
+    "is": [
+     95
+    ],
+    "impossible": [
+     97
+    ],
+    "realize": [
+     99
+    ],
+    "existing": [
+     101
+    ],
+    "multi-arm": [
+     102
+    ],
+    "planning": [
+     103
+    ],
+    "methods.": [
+     104
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W1968027100",
+   "doi": "https://doi.org/10.1145/2019627.2019641",
+   "display_name": "Fast oriented bounding box optimization on the rotation group SO (3,\u211d)",
+   "publication_year": 2011,
+   "type": "article",
+   "cited_by_count": 62,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T10481",
+     "display_name": "Computer Graphics and Visualization Techniques",
+     "score": 0.63919997215271,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1704",
+      "display_name": "Computer Graphics and Computer-Aided Design"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10996",
+     "display_name": "Computational Geometry and Mesh Generation",
+     "score": 0.22450000047683716,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1704",
+      "display_name": "Computer Graphics and Computer-Aided Design"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10719",
+     "display_name": "3D Shape Modeling and Analysis",
+     "score": 0.027799999341368675,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2206",
+      "display_name": "Computational Mechanics"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1145/2019627.2019641",
+    "doi": "https://doi.org/10.1145/2019627.2019641",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1145/2019627.2019641",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S185367456",
+     "display_name": "ACM Transactions on Graphics",
+     "issn_l": "0730-0301",
+     "issn": [
+      "0730-0301",
+      "1557-7368"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "anvur-scientific",
+      "ccf-a",
+      "cwts-core",
+      "dongbi-a",
+      "jufo-3",
+      "norway-2",
+      "poland-140",
+      "russia-white-list-1",
+      "vabb-shw"
+     ],
+     "host_organization": "https://openalex.org/P4310319798",
+     "host_organization_name": "Association for Computing Machinery",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319798"
+     ],
+     "host_organization_lineage_names": [
+      "Association for Computing Machinery"
+     ],
+     "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "ACM Transactions on Graphics",
+    "raw_type": "journal-article"
+   },
+   "referenced_works": [
+    "https://openalex.org/W78995452",
+    "https://openalex.org/W101848008",
+    "https://openalex.org/W147998453",
+    "https://openalex.org/W172314470",
+    "https://openalex.org/W179323378",
+    "https://openalex.org/W181733065",
+    "https://openalex.org/W1497256448",
+    "https://openalex.org/W1497695555",
+    "https://openalex.org/W1604546801",
+    "https://openalex.org/W1718587448",
+    "https://openalex.org/W1965748532",
+    "https://openalex.org/W1975323734",
+    "https://openalex.org/W1981313592",
+    "https://openalex.org/W1990304174",
+    "https://openalex.org/W1999250663",
+    "https://openalex.org/W2002509771",
+    "https://openalex.org/W2005102720",
+    "https://openalex.org/W2012655811",
+    "https://openalex.org/W2013318791",
+    "https://openalex.org/W2013583229",
+    "https://openalex.org/W2016852342",
+    "https://openalex.org/W2020110698",
+    "https://openalex.org/W2024060531",
+    "https://openalex.org/W2038184042",
+    "https://openalex.org/W2055354539",
+    "https://openalex.org/W2079872371",
+    "https://openalex.org/W2096498192",
+    "https://openalex.org/W2104670598",
+    "https://openalex.org/W2105333183",
+    "https://openalex.org/W2112311198",
+    "https://openalex.org/W2123703543",
+    "https://openalex.org/W2162737890",
+    "https://openalex.org/W2171074980",
+    "https://openalex.org/W2218835040",
+    "https://openalex.org/W2275899803",
+    "https://openalex.org/W2494629863",
+    "https://openalex.org/W2531017273",
+    "https://openalex.org/W2739559597",
+    "https://openalex.org/W2911302472",
+    "https://openalex.org/W3004042307",
+    "https://openalex.org/W3023540311",
+    "https://openalex.org/W3041834803",
+    "https://openalex.org/W3099514962",
+    "https://openalex.org/W4246598646",
+    "https://openalex.org/W4285719527"
+   ],
+   "abstract_inverted_index": {
+    "An": [
+     0
+    ],
+    "exact": [
+     1
+    ],
+    "algorithm": [
+     2
+    ],
+    "to": [
+     3,
+     25,
+     75,
+     83
+    ],
+    "compute": [
+     4
+    ],
+    "an": [
+     5,
+     45
+    ],
+    "optimal": [
+     6
+    ],
+    "3D": [
+     7
+    ],
+    "oriented": [
+     8
+    ],
+    "bounding": [
+     9
+    ],
+    "box": [
+     10
+    ],
+    "was": [
+     11
+    ],
+    "published": [
+     12
+    ],
+    "in": [
+     13
+    ],
+    "1985": [
+     14
+    ],
+    "by": [
+     15
+    ],
+    "Joseph": [
+     16
+    ],
+    "O'Rourke,": [
+     17
+    ],
+    "but": [
+     18
+    ],
+    "it": [
+     19
+    ],
+    "is": [
+     20,
+     42,
+     56,
+     70,
+     81
+    ],
+    "slow": [
+     21
+    ],
+    "and": [
+     22,
+     65,
+     72
+    ],
+    "extremely": [
+     23
+    ],
+    "hard": [
+     24
+    ],
+    "implement.": [
+     26
+    ],
+    "In": [
+     27
+    ],
+    "this": [
+     28
+    ],
+    "article": [
+     29
+    ],
+    "we": [
+     30
+    ],
+    "propose": [
+     31
+    ],
+    "a": [
+     32,
+     59
+    ],
+    "new": [
+     33
+    ],
+    "approach,": [
+     34
+    ],
+    "where": [
+     35
+    ],
+    "the": [
+     36,
+     39,
+     50,
+     63,
+     76
+    ],
+    "computation": [
+     37
+    ],
+    "of": [
+     38
+    ],
+    "minimal-volume": [
+     40
+    ],
+    "OBB": [
+     41
+    ],
+    "formulated": [
+     43
+    ],
+    "as": [
+     44
+    ],
+    "unconstrained": [
+     46
+    ],
+    "optimization": [
+     47
+    ],
+    "problem": [
+     48
+    ],
+    "on": [
+     49
+    ],
+    "rotation": [
+     51
+    ],
+    "group": [
+     52
+    ],
+    "SO": [
+     53
+    ],
+    "(3,\u211d).": [
+     54
+    ],
+    "It": [
+     55,
+     80
+    ],
+    "solved": [
+     57
+    ],
+    "using": [
+     58
+    ],
+    "hybrid": [
+     60
+    ],
+    "method": [
+     61,
+     69
+    ],
+    "combining": [
+     62
+    ],
+    "genetic": [
+     64
+    ],
+    "Nelder-Mead": [
+     66
+    ],
+    "algorithms.": [
+     67
+    ],
+    "This": [
+     68
+    ],
+    "analyzed": [
+     71
+    ],
+    "then": [
+     73
+    ],
+    "compared": [
+     74
+    ],
+    "current": [
+     77
+    ],
+    "state-of-the-art": [
+     78
+    ],
+    "techniques.": [
+     79
+    ],
+    "shown": [
+     82
+    ],
+    "be": [
+     84
+    ],
+    "either": [
+     85
+    ],
+    "faster": [
+     86
+    ],
+    "or": [
+     87
+    ],
+    "more": [
+     88
+    ],
+    "reliable": [
+     89
+    ],
+    "for": [
+     90
+    ],
+    "any": [
+     91
+    ],
+    "accuracy.": [
+     92
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W4200398046",
+   "doi": "https://doi.org/10.1109/iros51168.2021.9636119",
+   "display_name": "A General Task and Motion Planning Framework For Multiple Manipulators",
+   "publication_year": 2021,
+   "type": "conference-paper",
+   "cited_by_count": 30,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T10653",
+     "display_name": "Robot Manipulation and Learning",
+     "score": 0.7544000148773193,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10586",
+     "display_name": "Robotic Path Planning Algorithms",
+     "score": 0.16429999470710754,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10906",
+     "display_name": "AI-based Problem Solving and Planning",
+     "score": 0.058400001376867294,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1109/iros51168.2021.9636119",
+    "doi": "https://doi.org/10.1109/iros51168.2021.9636119",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/iros51168.2021.9636119",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4393918188",
+     "display_name": "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+     "issn_l": "2153-0858",
+     "issn": [
+      "2153-0858"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [
+      "jufo-1",
+      "norway-1"
+     ],
+     "host_organization": null,
+     "host_organization_name": null,
+     "host_organization_lineage": [],
+     "host_organization_lineage_names": [],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    "raw_type": "proceedings-article"
+   },
+   "referenced_works": [
+    "https://openalex.org/W1545688112",
+    "https://openalex.org/W1594698162",
+    "https://openalex.org/W2141664020",
+    "https://openalex.org/W2141841102",
+    "https://openalex.org/W2157488300",
+    "https://openalex.org/W2161414194",
+    "https://openalex.org/W2383103400",
+    "https://openalex.org/W2403069916",
+    "https://openalex.org/W2418783521",
+    "https://openalex.org/W2490090381",
+    "https://openalex.org/W2793955514",
+    "https://openalex.org/W2794922736",
+    "https://openalex.org/W2884855872",
+    "https://openalex.org/W2898247574",
+    "https://openalex.org/W2912551019",
+    "https://openalex.org/W2914044489",
+    "https://openalex.org/W2916644021",
+    "https://openalex.org/W2962872943",
+    "https://openalex.org/W2967756749",
+    "https://openalex.org/W2987233852",
+    "https://openalex.org/W3001865277",
+    "https://openalex.org/W3009925493",
+    "https://openalex.org/W3030646154",
+    "https://openalex.org/W3035115072",
+    "https://openalex.org/W3186239158",
+    "https://openalex.org/W4240202985"
+   ],
+   "abstract_inverted_index": {
+    "Many": [
+     0
+    ],
+    "manipulation": [
+     1
+    ],
+    "tasks": [
+     2
+    ],
+    "combine": [
+     3,
+     28
+    ],
+    "high-level": [
+     4
+    ],
+    "discrete": [
+     5,
+     29,
+     92
+    ],
+    "planning": [
+     6,
+     12,
+     20,
+     129
+    ],
+    "over": [
+     7,
+     13
+    ],
+    "actions": [
+     8,
+     138
+    ],
+    "with": [
+     9,
+     133,
+     157
+    ],
+    "low-level": [
+     10
+    ],
+    "motion": [
+     11,
+     19,
+     105
+    ],
+    "continuous": [
+     14
+    ],
+    "robot": [
+     15,
+     110
+    ],
+    "motions.": [
+     16
+    ],
+    "Task": [
+     17
+    ],
+    "and": [
+     18,
+     30,
+     33,
+     61,
+     104,
+     121,
+     150
+    ],
+    "(TMP)": [
+     21
+    ],
+    "provides": [
+     22
+    ],
+    "a": [
+     23,
+     66,
+     134
+    ],
+    "powerful": [
+     24
+    ],
+    "general": [
+     25,
+     67
+    ],
+    "framework": [
+     26,
+     69,
+     156
+    ],
+    "to": [
+     27,
+     89,
+     107,
+     112,
+     162,
+     169,
+     171
+    ],
+    "geometric": [
+     31
+    ],
+    "reasoning,": [
+     32
+    ],
+    "solvers": [
+     34
+    ],
+    "have": [
+     35
+    ],
+    "been": [
+     36
+    ],
+    "previously": [
+     37
+    ],
+    "proposed": [
+     38
+    ],
+    "for": [
+     39,
+     71,
+     139,
+     160
+    ],
+    "single-robot": [
+     40
+    ],
+    "problems.": [
+     41
+    ],
+    "Multi-robot": [
+     42
+    ],
+    "TMP": [
+     43,
+     48,
+     68,
+     155
+    ],
+    "expands": [
+     44
+    ],
+    "the": [
+     45,
+     118,
+     124,
+     158
+    ],
+    "range": [
+     46
+    ],
+    "of": [
+     47,
+     126,
+     137,
+     153
+    ],
+    "problems": [
+     49
+    ],
+    "that": [
+     50
+    ],
+    "can": [
+     51
+    ],
+    "be": [
+     52
+    ],
+    "solved": [
+     53
+    ],
+    "but": [
+     54
+    ],
+    "poses": [
+     55
+    ],
+    "significant": [
+     56
+    ],
+    "challenges": [
+     57
+    ],
+    "when": [
+     58
+    ],
+    "considering": [
+     59
+    ],
+    "scalability": [
+     60,
+     149,
+     168
+    ],
+    "solution": [
+     62,
+     151
+    ],
+    "quality.": [
+     63
+    ],
+    "We": [
+     64,
+     144
+    ],
+    "present": [
+     65
+    ],
+    "designed": [
+     70,
+     88
+    ],
+    "multiple": [
+     72
+    ],
+    "robotic": [
+     73
+    ],
+    "manipulators.": [
+     74
+    ],
+    "This": [
+     75,
+     115
+    ],
+    "is": [
+     76
+    ],
+    "based": [
+     77
+    ],
+    "on": [
+     78
+    ],
+    "two": [
+     79,
+     140
+    ],
+    "contributions.": [
+     80
+    ],
+    "First,": [
+     81
+    ],
+    "we": [
+     82,
+     95
+    ],
+    "propose": [
+     83
+    ],
+    "an": [
+     84,
+     97
+    ],
+    "optimal": [
+     85
+    ],
+    "task": [
+     86,
+     102,
+     128
+    ],
+    "planner": [
+     87,
+     103,
+     106
+    ],
+    "support": [
+     90
+    ],
+    "simultaneous": [
+     91
+    ],
+    "actions.": [
+     93,
+     114
+    ],
+    "Second,": [
+     94
+    ],
+    "introduce": [
+     96
+    ],
+    "intermediate": [
+     98
+    ],
+    "scheduler": [
+     99,
+     159
+    ],
+    "layer": [
+     100
+    ],
+    "between": [
+     101
+    ],
+    "evaluate": [
+     108
+    ],
+    "alternate": [
+     109
+    ],
+    "assignments": [
+     111
+    ],
+    "these": [
+     113
+    ],
+    "aggressively": [
+     116
+    ],
+    "explores": [
+     117
+    ],
+    "search": [
+     119
+    ],
+    "space": [
+     120
+    ],
+    "typically": [
+     122
+    ],
+    "reduces": [
+     123
+    ],
+    "number": [
+     125
+    ],
+    "expensive": [
+     127
+    ],
+    "calls.": [
+     130
+    ],
+    "Several": [
+     131
+    ],
+    "benchmarks": [
+     132
+    ],
+    "rich": [
+     135
+    ],
+    "set": [
+     136
+    ],
+    "manipulators": [
+     141
+    ],
+    "are": [
+     142
+    ],
+    "evaluated.": [
+     143
+    ],
+    "show": [
+     145
+    ],
+    "promising": [
+     146
+    ],
+    "results": [
+     147
+    ],
+    "in": [
+     148
+    ],
+    "quality": [
+     152
+    ],
+    "our": [
+     154
+    ],
+    "up": [
+     161,
+     170
+    ],
+    "six": [
+     163
+    ],
+    "objects.": [
+     164
+    ],
+    "A": [
+     165
+    ],
+    "demonstration": [
+     166
+    ],
+    "indicates": [
+     167
+    ],
+    "five": [
+     172
+    ],
+    "robots.": [
+     173
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W1855996840",
+   "doi": "https://doi.org/10.1109/robot.1995.525592",
+   "display_name": "Development of multi-arm robots for automobile assembly",
+   "publication_year": 2002,
+   "type": "conference-paper",
+   "cited_by_count": 24,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T10571",
+     "display_name": "Robotic Mechanisms and Dynamics",
+     "score": 0.8467000126838684,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10653",
+     "display_name": "Robot Manipulation and Learning",
+     "score": 0.09480000287294388,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2207",
+      "display_name": "Control and Systems Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11741",
+     "display_name": "Flexible and Reconfigurable Manufacturing Systems",
+     "score": 0.027400000020861626,
+     "subfield": {
+      "id": "https://openalex.org/subfields/2209",
+      "display_name": "Industrial and Manufacturing Engineering"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/22",
+      "display_name": "Engineering"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1109/robot.1995.525592",
+    "doi": "https://doi.org/10.1109/robot.1995.525592",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/robot.1995.525592",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210217939",
+     "display_name": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+     "issn_l": "1050-4729",
+     "issn": [
+      "1050-4729",
+      "2577-087X"
+     ],
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": true,
+     "listed_in": [
+      "cwts-core",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310319808",
+     "host_organization_name": "Institute of Electrical and Electronics Engineers",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310319808"
+     ],
+     "host_organization_lineage_names": [
+      "Institute of Electrical and Electronics Engineers"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of 1995 IEEE International Conference on Robotics and Automation",
+    "raw_type": "proceedings-article"
+   },
+   "referenced_works": [],
+   "abstract_inverted_index": {
+    "Numerous": [
+     0
+    ],
+    "issues": [
+     1,
+     75
+    ],
+    "remain": [
+     2
+    ],
+    "to": [
+     3,
+     27,
+     54,
+     69
+    ],
+    "be": [
+     4
+    ],
+    "solved": [
+     5
+    ],
+    "in": [
+     6,
+     16,
+     60,
+     78
+    ],
+    "improving": [
+     7
+    ],
+    "the": [
+     8,
+     11,
+     17,
+     36,
+     61,
+     71,
+     79,
+     85,
+     91,
+     94
+    ],
+    "efficiency": [
+     9
+    ],
+    "of": [
+     10,
+     38,
+     57,
+     76,
+     84,
+     93,
+     116,
+     134
+    ],
+    "complex": [
+     12,
+     118
+    ],
+    "assembly": [
+     13,
+     86,
+     95,
+     113,
+     121
+    ],
+    "processes": [
+     14
+    ],
+    "existing": [
+     15
+    ],
+    "automobile": [
+     18
+    ],
+    "chassis": [
+     19
+    ],
+    "and": [
+     20,
+     32,
+     48,
+     73,
+     81,
+     105,
+     119,
+     132
+    ],
+    "drive": [
+     21
+    ],
+    "train": [
+     22
+    ],
+    "system": [
+     23
+    ],
+    "assembling": [
+     24
+    ],
+    "plants": [
+     25
+    ],
+    "due": [
+     26
+    ],
+    "their": [
+     28,
+     33
+    ],
+    "being": [
+     29
+    ],
+    "labor": [
+     30,
+     46,
+     77
+    ],
+    "intensive": [
+     31
+    ],
+    "reliance": [
+     34
+    ],
+    "on": [
+     35
+    ],
+    "dexterity": [
+     37
+    ],
+    "human": [
+     39
+    ],
+    "operators.": [
+     40
+    ],
+    "Equally": [
+     41
+    ],
+    "important,": [
+     42,
+     67
+    ],
+    "factors": [
+     43
+    ],
+    "such": [
+     44
+    ],
+    "as": [
+     45,
+     88,
+     90
+    ],
+    "shortages": [
+     47
+    ],
+    "reduced": [
+     49
+    ],
+    "work": [
+     50
+    ],
+    "hours": [
+     51
+    ],
+    "are": [
+     52
+    ],
+    "expected": [
+     53
+    ],
+    "become": [
+     55
+    ],
+    "more": [
+     56
+    ],
+    "an": [
+     58
+    ],
+    "issue": [
+     59,
+     92
+    ],
+    "coming": [
+     62
+    ],
+    "years.": [
+     63
+    ],
+    "It": [
+     64
+    ],
+    "is": [
+     65
+    ],
+    "extremely": [
+     66
+    ],
+    "therefore,": [
+     68
+    ],
+    "address": [
+     70,
+     99
+    ],
+    "qualitative": [
+     72
+    ],
+    "quantitative": [
+     74
+    ],
+    "design": [
+     80
+    ],
+    "manufacturing": [
+     82
+    ],
+    "aspects": [
+     83
+    ],
+    "line,": [
+     87
+    ],
+    "well": [
+     89
+    ],
+    "operators": [
+     96
+    ],
+    "themselves.": [
+     97
+    ],
+    "To": [
+     98
+    ],
+    "these": [
+     100
+    ],
+    "issues,": [
+     101
+    ],
+    "we": [
+     102,
+     126
+    ],
+    "have": [
+     103
+    ],
+    "developed": [
+     104
+    ],
+    "put": [
+     106
+    ],
+    "into": [
+     107
+    ],
+    "practical": [
+     108
+    ],
+    "use": [
+     109
+    ],
+    "a": [
+     110
+    ],
+    "multi-arm": [
+     111
+    ],
+    "type": [
+     112
+    ],
+    "robot": [
+     114
+    ],
+    "capable": [
+     115
+    ],
+    "handling": [
+     117
+    ],
+    "both-hands": [
+     120
+    ],
+    "operations.": [
+     122
+    ],
+    "In": [
+     123
+    ],
+    "this": [
+     124
+    ],
+    "paper,": [
+     125
+    ],
+    "present": [
+     127
+    ],
+    "its": [
+     128
+    ],
+    "development": [
+     129
+    ],
+    "concept,": [
+     130
+    ],
+    "performance,": [
+     131
+    ],
+    "examples": [
+     133
+    ],
+    "actual": [
+     135
+    ],
+    "applications.": [
+     136
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W2998587882",
+   "doi": "https://doi.org/10.1609/aaai.v34i06.6607",
+   "display_name": "Task and Motion Planning Is PSPACE-Complete",
+   "publication_year": 2020,
+   "type": "conference-paper",
+   "cited_by_count": 6,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T10906",
+     "display_name": "AI-based Problem Solving and Planning",
+     "score": 0.8827999830245972,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10586",
+     "display_name": "Robotic Path Planning Algorithms",
+     "score": 0.08869999647140503,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T11596",
+     "display_name": "Constraint Satisfaction and Optimization",
+     "score": 0.009700000286102295,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1705",
+      "display_name": "Computer Networks and Communications"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.1609/aaai.v34i06.6607",
+    "doi": "https://doi.org/10.1609/aaai.v34i06.6607",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.1609/aaai.v34i06.6607",
+    "pdf_url": null,
+    "source": {
+     "id": "https://openalex.org/S4210191458",
+     "display_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+     "issn_l": "2159-5399",
+     "issn": [
+      "2159-5399",
+      "2374-3468"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [
+      "jufo-2",
+      "norway-1"
+     ],
+     "host_organization": "https://openalex.org/P4310320058",
+     "host_organization_name": "Association for the Advancement of Artificial Intelligence",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320058"
+     ],
+     "host_organization_lineage_names": [
+      "Association for the Advancement of Artificial Intelligence"
+     ],
+     "type": "conference"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "raw_type": "journal-article"
+   },
+   "referenced_works": [
+    "https://openalex.org/W22403494",
+    "https://openalex.org/W1516027685",
+    "https://openalex.org/W1551680166",
+    "https://openalex.org/W1553142094",
+    "https://openalex.org/W1981204784",
+    "https://openalex.org/W1982129592",
+    "https://openalex.org/W2004193076",
+    "https://openalex.org/W2011070788",
+    "https://openalex.org/W2042106485",
+    "https://openalex.org/W2044725657",
+    "https://openalex.org/W2061146398",
+    "https://openalex.org/W2063402394",
+    "https://openalex.org/W2130678356",
+    "https://openalex.org/W2136976305",
+    "https://openalex.org/W2153619841",
+    "https://openalex.org/W2318268489",
+    "https://openalex.org/W2403069916",
+    "https://openalex.org/W2490090381",
+    "https://openalex.org/W2611115574",
+    "https://openalex.org/W2735300570",
+    "https://openalex.org/W2739341730",
+    "https://openalex.org/W2794922736",
+    "https://openalex.org/W2884855872",
+    "https://openalex.org/W2900298858",
+    "https://openalex.org/W3022958460",
+    "https://openalex.org/W4237970627",
+    "https://openalex.org/W4255213956",
+    "https://openalex.org/W4298290503",
+    "https://openalex.org/W6651771596",
+    "https://openalex.org/W6790536654"
+   ],
+   "abstract_inverted_index": {
+    "We": [
+     0,
+     24,
+     76
+    ],
+    "present": [
+     1
+    ],
+    "a": [
+     2,
+     21,
+     31,
+     36,
+     56,
+     69,
+     73,
+     93
+    ],
+    "new": [
+     3
+    ],
+    "representation": [
+     4,
+     71
+    ],
+    "for": [
+     5,
+     35,
+     96
+    ],
+    "task": [
+     6,
+     130
+    ],
+    "and": [
+     7,
+     17,
+     49,
+     64,
+     131
+    ],
+    "motion": [
+     8,
+     132
+    ],
+    "planning": [
+     9,
+     74,
+     118,
+     133
+    ],
+    "that": [
+     10,
+     26,
+     78,
+     84,
+     106,
+     114
+    ],
+    "uses": [
+     11
+    ],
+    "constraints": [
+     12,
+     46
+    ],
+    "to": [
+     13,
+     61,
+     65
+    ],
+    "capture": [
+     14
+    ],
+    "both": [
+     15,
+     62
+    ],
+    "continuous": [
+     16
+    ],
+    "discrete": [
+     18
+    ],
+    "phenomena": [
+     19
+    ],
+    "in": [
+     20,
+     111
+    ],
+    "unified": [
+     22
+    ],
+    "framework.": [
+     23
+    ],
+    "show": [
+     25,
+     77,
+     105
+    ],
+    "we": [
+     27,
+     104
+    ],
+    "can": [
+     28,
+     120
+    ],
+    "decide": [
+     29
+    ],
+    "if": [
+     30,
+     44,
+     92
+    ],
+    "feasible": [
+     32
+    ],
+    "plan": [
+     33,
+     94
+    ],
+    "exists": [
+     34,
+     95
+    ],
+    "given": [
+     37
+    ],
+    "problem": [
+     38,
+     89,
+     119
+    ],
+    "instance": [
+     39,
+     98
+    ],
+    "using": [
+     40
+    ],
+    "only": [
+     41
+    ],
+    "polynomial": [
+     42
+    ],
+    "space": [
+     43
+    ],
+    "the": [
+     45,
+     66,
+     86,
+     112
+    ],
+    "are": [
+     47
+    ],
+    "semialgebraic": [
+     48,
+     101
+    ],
+    "all": [
+     50
+    ],
+    "actions": [
+     51
+    ],
+    "have": [
+     52
+    ],
+    "uniform": [
+     53
+    ],
+    "stratified": [
+     54
+    ],
+    "accessibility,": [
+     55
+    ],
+    "technical": [
+     57
+    ],
+    "condition": [
+     58
+    ],
+    "closely": [
+     59
+    ],
+    "related": [
+     60
+    ],
+    "controllability": [
+     63
+    ],
+    "existence": [
+     67
+    ],
+    "of": [
+     68,
+     72,
+     90
+    ],
+    "symbolic": [
+     70
+    ],
+    "domain.": [
+     75
+    ],
+    "there": [
+     79
+    ],
+    "cannot": [
+     80
+    ],
+    "exist": [
+     81
+    ],
+    "an": [
+     82,
+     97
+    ],
+    "algorithm": [
+     83
+    ],
+    "solves": [
+     85
+    ],
+    "more": [
+     87
+    ],
+    "general": [
+     88
+    ],
+    "deciding": [
+     91
+    ],
+    "with": [
+     99
+    ],
+    "arbitrary": [
+     100
+    ],
+    "constraints.": [
+     102
+    ],
+    "Finally,": [
+     103
+    ],
+    "our": [
+     107,
+     124
+    ],
+    "formalism": [
+     108
+    ],
+    "is": [
+     109,
+     134
+    ],
+    "universal,": [
+     110
+    ],
+    "sense": [
+     113
+    ],
+    "every": [
+     115
+    ],
+    "deterministic": [
+     116
+    ],
+    "robotic": [
+     117
+    ],
+    "be": [
+     121
+    ],
+    "well-approximated": [
+     122
+    ],
+    "within": [
+     123
+    ],
+    "formalism.": [
+     125
+    ],
+    "Together,": [
+     126
+    ],
+    "these": [
+     127
+    ],
+    "results": [
+     128
+    ],
+    "imply": [
+     129
+    ],
+    "PSPACE-complete.": [
+     135
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W2766453196",
+   "doi": "https://doi.org/10.17863/cam.48429",
+   "display_name": "Graph Attention Networks",
+   "publication_year": 2017,
+   "type": "preprint",
+   "cited_by_count": 12103,
+   "is_retracted": false,
+   "topics": [
+    {
+     "id": "https://openalex.org/T11273",
+     "display_name": "Advanced Graph Neural Networks",
+     "score": 1.0,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1702",
+      "display_name": "Artificial Intelligence"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T12292",
+     "display_name": "Graph Theory and Algorithms",
+     "score": 0.0,
+     "subfield": {
+      "id": "https://openalex.org/subfields/1707",
+      "display_name": "Computer Vision and Pattern Recognition"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    },
+    {
+     "id": "https://openalex.org/T10064",
+     "display_name": "Complex Network Analysis Techniques",
+     "score": 0.0,
+     "subfield": {
+      "id": "https://openalex.org/subfields/3109",
+      "display_name": "Statistical and Nonlinear Physics"
+     },
+     "field": {
+      "id": "https://openalex.org/fields/31",
+      "display_name": "Physics and Astronomy"
+     },
+     "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+     }
+    }
+   ],
+   "primary_location": {
+    "id": "pmh:oai:arXiv.org:1710.10903",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "http://arxiv.org/abs/1710.10903",
+    "pdf_url": "https://arxiv.org/pdf/1710.10903",
+    "source": {
+     "id": "https://openalex.org/S4306400194",
+     "display_name": "arXiv (Cornell University)",
+     "issn_l": "2331-8422",
+     "issn": [
+      "2331-8422"
+     ],
+     "is_oa": true,
+     "is_in_doaj": false,
+     "is_core": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/I205783295",
+     "host_organization_name": "Cornell University",
+     "host_organization_lineage": [
+      "https://openalex.org/I205783295"
+     ],
+     "host_organization_lineage_names": [],
+     "type": "repository"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "text"
+   },
+   "referenced_works": [
+    "https://openalex.org/W637153065",
+    "https://openalex.org/W1522301498",
+    "https://openalex.org/W1662382123",
+    "https://openalex.org/W2053186076",
+    "https://openalex.org/W2064675550",
+    "https://openalex.org/W2095705004",
+    "https://openalex.org/W2104290444",
+    "https://openalex.org/W2127827747",
+    "https://openalex.org/W2130410032",
+    "https://openalex.org/W2154851992",
+    "https://openalex.org/W2187089797",
+    "https://openalex.org/W2194775991",
+    "https://openalex.org/W2244807774",
+    "https://openalex.org/W2267186426",
+    "https://openalex.org/W2315403234",
+    "https://openalex.org/W2406128552",
+    "https://openalex.org/W2558460151",
+    "https://openalex.org/W2559597482",
+    "https://openalex.org/W2601322194",
+    "https://openalex.org/W2624431344",
+    "https://openalex.org/W2624614404",
+    "https://openalex.org/W2626778328",
+    "https://openalex.org/W2735272571",
+    "https://openalex.org/W2950635152",
+    "https://openalex.org/W2950855294",
+    "https://openalex.org/W2963285578",
+    "https://openalex.org/W2963461379",
+    "https://openalex.org/W2963984147",
+    "https://openalex.org/W2964308564",
+    "https://openalex.org/W2964321699",
+    "https://openalex.org/W3037881859"
+   ],
+   "abstract_inverted_index": {
+    "We": [
+     0
+    ],
+    "present": [
+     1
+    ],
+    "graph": [
+     2,
+     28,
+     75,
+     88,
+     120
+    ],
+    "attention": [
+     3
+    ],
+    "networks": [
+     4,
+     90
+    ],
+    "(GATs),": [
+     5
+    ],
+    "novel": [
+     6
+    ],
+    "neural": [
+     7,
+     89
+    ],
+    "network": [
+     8,
+     128
+    ],
+    "architectures": [
+     9
+    ],
+    "that": [
+     10
+    ],
+    "operate": [
+     11
+    ],
+    "on": [
+     12,
+     27,
+     72
+    ],
+    "graph-structured": [
+     13
+    ],
+    "data,": [
+     14
+    ],
+    "leveraging": [
+     15
+    ],
+    "masked": [
+     16
+    ],
+    "self-attentional": [
+     17
+    ],
+    "layers": [
+     18,
+     35
+    ],
+    "to": [
+     19,
+     41,
+     53,
+     98
+    ],
+    "address": [
+     20,
+     82
+    ],
+    "the": [
+     21,
+     74,
+     122
+    ],
+    "shortcomings": [
+     22
+    ],
+    "of": [
+     23,
+     63,
+     86
+    ],
+    "prior": [
+     24
+    ],
+    "methods": [
+     25
+    ],
+    "based": [
+     26
+    ],
+    "convolutions": [
+     29
+    ],
+    "or": [
+     30,
+     70,
+     110
+    ],
+    "their": [
+     31,
+     44
+    ],
+    "approximations.": [
+     32
+    ],
+    "By": [
+     33
+    ],
+    "stacking": [
+     34
+    ],
+    "in": [
+     36,
+     56
+    ],
+    "which": [
+     37
+    ],
+    "nodes": [
+     38,
+     55
+    ],
+    "are": [
+     39
+    ],
+    "able": [
+     40
+    ],
+    "attend": [
+     42
+    ],
+    "over": [
+     43
+    ],
+    "neighborhoods'": [
+     45
+    ],
+    "features,": [
+     46
+    ],
+    "we": [
+     47,
+     81
+    ],
+    "enable": [
+     48
+    ],
+    "(implicitly)": [
+     49
+    ],
+    "specifying": [
+     50
+    ],
+    "different": [
+     51,
+     54
+    ],
+    "weights": [
+     52
+    ],
+    "a": [
+     57,
+     133
+    ],
+    "neighborhood,": [
+     58
+    ],
+    "without": [
+     59
+    ],
+    "requiring": [
+     60
+    ],
+    "any": [
+     61
+    ],
+    "kind": [
+     62
+    ],
+    "costly": [
+     64
+    ],
+    "matrix": [
+     65
+    ],
+    "operation": [
+     66
+    ],
+    "(such": [
+     67
+    ],
+    "as": [
+     68,
+     100,
+     102,
+     130,
+     132
+    ],
+    "inversion)": [
+     69
+    ],
+    "depending": [
+     71
+    ],
+    "knowing": [
+     73
+    ],
+    "structure": [
+     76
+    ],
+    "upfront.": [
+     77
+    ],
+    "In": [
+     78
+    ],
+    "this": [
+     79
+    ],
+    "way,": [
+     80
+    ],
+    "several": [
+     83
+    ],
+    "key": [
+     84
+    ],
+    "challenges": [
+     85
+    ],
+    "spectral-based": [
+     87
+    ],
+    "simultaneously,": [
+     91
+    ],
+    "and": [
+     92,
+     118,
+     125
+    ],
+    "make": [
+     93
+    ],
+    "our": [
+     94
+    ],
+    "model": [
+     95
+    ],
+    "readily": [
+     96
+    ],
+    "applicable": [
+     97
+    ],
+    "inductive": [
+     99,
+     119
+    ],
+    "well": [
+     101,
+     131
+    ],
+    "transductive": [
+     103,
+     117
+    ],
+    "problems.": [
+     104
+    ],
+    "Our": [
+     105
+    ],
+    "GAT": [
+     106
+    ],
+    "models": [
+     107
+    ],
+    "have": [
+     108
+    ],
+    "achieved": [
+     109
+    ],
+    "matched": [
+     111
+    ],
+    "state-of-the-art": [
+     112
+    ],
+    "results": [
+     113
+    ],
+    "across": [
+     114
+    ],
+    "four": [
+     115
+    ],
+    "established": [
+     116
+    ],
+    "benchmarks:": [
+     121
+    ],
+    "Cora,": [
+     123
+    ],
+    "Citeseer": [
+     124
+    ],
+    "Pubmed": [
+     126
+    ],
+    "citation": [
+     127
+    ],
+    "datasets,": [
+     129
+    ],
+    "protein-protein": [
+     134
+    ],
+    "interaction": [
+     135
+    ],
+    "dataset": [
+     136
+    ],
+    "(wherein": [
+     137
+    ],
+    "test": [
+     138
+    ],
+    "graphs": [
+     139
+    ],
+    "remain": [
+     140
+    ],
+    "unseen": [
+     141
+    ],
+    "during": [
+     142
+    ],
+    "training).": [
+     143
+    ]
+   }
+  }
+ ],
+ "group_by": []
+}

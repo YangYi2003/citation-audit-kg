@@ -1,0 +1,6 @@
+metric,value,note
+acts,20,citation acts annotated
+rule_vs_model_agreement,0.80,not accuracy; gold column empty
+resolved_to_work,12,pointer matched to a corpus node
+outside_corpus,8,"named in the sentence, absent from the graph"
+borrowed_refs_typed,6,of 7 zero-overlap references

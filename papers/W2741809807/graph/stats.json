@@ -1,0 +1,14 @@
+{
+ "works": 40,
+ "topics": 12,
+ "topicAssignments": 120,
+ "citations": 126,
+ "triples": 1995,
+ "distinct_cited": 40,
+ "core": 60,
+ "adjacent": 64,
+ "borrowed": 2,
+ "outside_corpus_refs": 972,
+ "graph_sha1": "86e74760b816eedf",
+ "built_by": "02_graph.py v1.0"
+}

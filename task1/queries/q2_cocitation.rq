@@ -1,0 +1,21 @@
+# Q2 - co-citation: works that more than one corpus work cites.
+# Two hops (Citation -> citing Work, Citation -> cited Work), which is the
+# "two or more domain relationships" query the task sheet asks for.
+PREFIX mapeg: <https://example.org/mapeg/>
+PREFIX cito:  <http://purl.org/spar/cito/>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?title ?timesCited
+       (COUNT(DISTINCT ?c) AS ?citedInRing)
+       (GROUP_CONCAT(DISTINCT ?citingTitle; separator=" ; ") AS ?citedByInRing)
+WHERE {
+  ?c a cito:Citation ;
+     cito:hasCitingEntity ?citing ;
+     cito:hasCitedEntity  ?cited .
+  ?cited  skos:prefLabel ?title .
+  ?citing skos:prefLabel ?citingTitle .
+  OPTIONAL { ?cited mapeg:citedBy ?timesCited }
+}
+GROUP BY ?title ?timesCited
+HAVING (COUNT(DISTINCT ?c) > 1)
+ORDER BY DESC(?citedInRing)

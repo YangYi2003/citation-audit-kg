@@ -1,0 +1,49 @@
+id,type,label,year,citedBy,retracted
+https://openalex.org/W4413967980,Work,RoboBallet: Planning for multirobot reaching with graph neural networks and reinforcement learning,2025,21,False
+https://openalex.org/W1481356306,Work,Sampling-based algorithms for optimal motion planning,2011,5314,False
+https://openalex.org/W2158782408,Work,MuJoCo: A physics engine for model-based control,2012,4625,False
+https://openalex.org/W2141664020,Work,RRT-connect: An efficient approach to single-query path planning,2000,3555,False
+https://openalex.org/W2949924544,Work,On the Continuity of Rotation Representations in Neural Networks,2019,1256,False
+https://openalex.org/W3104753760,Work,Rapidly-Exploring Random Trees: Progress and Prospects,2001,1146,False
+https://openalex.org/W2732547613,Work,Google Vizier,2017,573,False
+https://openalex.org/W2075299521,Work,The Nelder-Mead Simplex Procedure for Function Minimization,1975,461,False
+https://openalex.org/W1982346568,Work,On the Partition of Numbers,1896,182,False
+https://openalex.org/W3169676024,Work,Long-Horizon Multi-Robot Rearrangement Planning for Construction Assembly,2022,104,False
+https://openalex.org/W2111734814,Work,On the complexity of kinodynamic planning,1988,186,False
+https://openalex.org/W2115578760,Work,Automated industrial robot path planning for spray painting process: A review,2008,105,False
+https://openalex.org/W2516854963,Work,Multi-robot spot-welding cells for car-body assembly: Design and motion planning,2016,92,False
+https://openalex.org/W2585588704,Work,Closed-Chain Manipulation of Large Objects by Multi-Arm Robotic Systems,2017,67,False
+https://openalex.org/W1968027100,Work,"Fast oriented bounding box optimization on the rotation group SO (3,ℝ)",2011,62,False
+https://openalex.org/W4200398046,Work,A General Task and Motion Planning Framework For Multiple Manipulators,2021,30,False
+https://openalex.org/W1855996840,Work,Development of multi-arm robots for automobile assembly,2002,24,False
+https://openalex.org/W2998587882,Work,Task and Motion Planning Is PSPACE-Complete,2020,6,False
+https://openalex.org/W2766453196,Work,Graph Attention Networks,2017,12103,False
+https://openalex.org/T10586,Topic,Robotic Path Planning Algorithms,,,
+https://openalex.org/T10462,Topic,Reinforcement Learning in Robotics,,,
+https://openalex.org/T10653,Topic,Robot Manipulation and Learning,,,
+https://openalex.org/T10996,Topic,Computational Geometry and Mesh Generation,,,
+https://openalex.org/T11394,Topic,Dynamics and Control of Mechanical Systems,,,
+https://openalex.org/T10879,Topic,Robotic Locomotion and Control,,,
+https://openalex.org/T10906,Topic,AI-based Problem Solving and Planning,,,
+https://openalex.org/T10719,Topic,3D Shape Modeling and Analysis,,,
+https://openalex.org/T10320,Topic,Neural Networks and Applications,,,
+https://openalex.org/T12037,Topic,Algebraic and Geometric Analysis,,,
+https://openalex.org/T12535,Topic,Machine Learning and Data Classification,,,
+https://openalex.org/T12101,Topic,Advanced Bandit Algorithms Research,,,
+https://openalex.org/T10101,Topic,Cloud Computing and Resource Management,,,
+https://openalex.org/T10963,Topic,Advanced Optimization Algorithms Research,,,
+https://openalex.org/T10100,Topic,Metaheuristic Optimization Algorithms Research,,,
+https://openalex.org/T11798,Topic,Optimal Experimental Design Methods,,,
+https://openalex.org/T10948,Topic,Advanced Combinatorial Mathematics,,,
+https://openalex.org/T11428,Topic,Advanced Mathematical Identities,,,
+https://openalex.org/T11166,Topic,Analytic Number Theory Research,,,
+https://openalex.org/T10720,Topic,Complexity and Algorithms in Graphs,,,
+https://openalex.org/T11159,Topic,Manufacturing Process and Optimization,,,
+https://openalex.org/T10571,Topic,Robotic Mechanisms and Dynamics,,,
+https://openalex.org/T11741,Topic,Flexible and Reconfigurable Manufacturing Systems,,,
+https://openalex.org/T11814,Topic,Advanced Manufacturing and Logistics Optimization,,,
+https://openalex.org/T10481,Topic,Computer Graphics and Visualization Techniques,,,
+https://openalex.org/T11596,Topic,Constraint Satisfaction and Optimization,,,
+https://openalex.org/T11273,Topic,Advanced Graph Neural Networks,,,
+https://openalex.org/T12292,Topic,Graph Theory and Algorithms,,,
+https://openalex.org/T10064,Topic,Complex Network Analysis Techniques,,,

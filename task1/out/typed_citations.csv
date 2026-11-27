@@ -1,0 +1,21 @@
+act_id,anchor,rule_type,llm_type,gold_type,agree_rule_llm,evidence,resolution,work
+A01,[1],citesForInformation,citesForInformation,,true,welding,resolved,https://openalex.org/W2516854963
+A02,[2],citesForInformation,citesForInformation,,true,assembly,outside corpus,
+A03,[3],citesForInformation,citesForInformation,,true,painting,outside corpus,
+A04,[4],citesForInformation,citesForInformation,,true,construction,resolved,https://openalex.org/W3169676024
+A05,[5],citesForInformation,citesForInformation,,true,object manipulation,outside corpus,
+A06,[6],citesForInformation,citesForInformation,,true,rapidly exploring random trees,resolved,https://openalex.org/W3104753760
+A07,[7],citesForInformation,citesForInformation,,true,rapidly exploring random trees,resolved,https://openalex.org/W3104753760
+A08,[8],citesAsAuthority,citesAsAuthority,,true,runtime scales exponentially,resolved,https://openalex.org/W2111734814
+A09,[4],citesForInformation,citesAsAuthority,,false,2 or fewer robots,resolved,https://openalex.org/W2585588704
+A10,[9],citesAsAuthority,citesAsAuthority,,true,PSPACE,resolved,https://openalex.org/W2998587882
+A11,[10],citesAsAuthority,citesAsAuthority,,true,PSPACE,resolved,https://openalex.org/W2998587882
+A12,[4],citesForInformation,citesForInformation,,true,breaking the problem down,outside corpus,
+A13,[1],citesAsAuthority,citesAsAuthority,,true,design by hand,resolved,https://openalex.org/W2516854963
+A14,[15],usesMethodIn,usesMethodIn,,true,RRT-Connect,resolved,https://openalex.org/W2141664020
+A15,[18],citesForInformation,citesForInformation,,true,graph attention,resolved,https://openalex.org/W2766453196
+A16,[19],citesForInformation,usesMethodIn,,false,graph neural network,outside corpus,
+A17,[20],usesMethodIn,usesMethodIn,,true,TD3,outside corpus,
+A18,[24],citesForInformation,usesMethodIn,,false,6D representation of the rotation,resolved,https://openalex.org/W2949924544
+A19,[25],citesForInformation,citesForInformation,,true,Hindsight experience replay,outside corpus,
+A20,[27],citesForInformation,usesMethodIn,,false,Polyak averaging,outside corpus,

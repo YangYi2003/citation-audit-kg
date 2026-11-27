@@ -68,16 +68,37 @@ Developer settings → Personal access tokens → Tokens (classic) → Generate 
 token**, scope `repo`, then paste the token as the password. The token is shown
 once.
 
+## If the upload kept the outer folder
+
+Dragging the whole `kg` folder puts everything one level down: the repository
+root contains `kg/`, and the README does not render on the landing page. Two ways
+out.
+
+**Preferred — push the local commit, which already has the right layout.** The
+git repository here was initialised inside `kg`, so its root is the file set a
+grader should see. Overwriting the remote fixes the nesting in one command:
+
+```powershell
+cd <the project folder>
+git push -u origin main --force
+```
+
+**Or keep the nesting** and accept that the landing page shows a folder. Then
+create `README.md` at the repository root through the web editor, with two lines
+pointing into `kg/README.md`, and adjust every command below by one `cd kg`.
+
 ## After the upload
 
 Open the repository in a private window (so you are logged out) and check three
 things: it is readable by strangers, `README.md` renders with its tables, and
 `task1/graph/graph.ttl` opens as plain text. Then run the clone test once, which
-is what a grader will do:
+is what a grader will do. Add `cd kg` after the clone if the repository kept the
+outer folder:
 
 ```powershell
 git clone https://github.com/<your-username>/citation-audit-kg.git test-clone
 cd test-clone
+cd kg            # only if the repository has the extra level
 pip install -r requirements.txt
 python run_all.py
 ```

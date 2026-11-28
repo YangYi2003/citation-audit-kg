@@ -1,0 +1,823 @@
+@prefix cito: <http://purl.org/spar/cito/> .
+@prefix mapeg: <https://example.org/mapeg/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/mapeg/citation/0a36b6f8dd0d> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W3104753760> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "core" ;
+    mapeg:citationFunction "citesForInformation" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:functionSource "sentence A06",
+        "sentence A07" ;
+    mapeg:sharedTopics 2 ;
+    mapeg:topicOverlap 0.5153 .
+
+<https://example.org/mapeg/citation/112e5af26bf2> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W1982346568> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "borrowed" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:sharedTopics 0 ;
+    mapeg:topicOverlap 0.0 .
+
+<https://example.org/mapeg/citation/141288976990> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W2141664020> ;
+    cito:hasCitingEntity <https://openalex.org/W2585588704> ;
+    mapeg:band "adjacent" ;
+    mapeg:citationFunction "usesMethodIn" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:functionSource "sentence A14" ;
+    mapeg:sharedTopics 1 ;
+    mapeg:topicOverlap 0.0051 .
+
+<https://example.org/mapeg/citation/225a98a95374> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W2766453196> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "borrowed" ;
+    mapeg:citationFunction "citesForInformation" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:functionSource "sentence A15" ;
+    mapeg:sharedTopics 0 ;
+    mapeg:topicOverlap 0.0 .
+
+<https://example.org/mapeg/citation/4317117ed1e2> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W2075299521> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "borrowed" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:sharedTopics 0 ;
+    mapeg:topicOverlap 0.0 .
+
+<https://example.org/mapeg/citation/475849e0a5df> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W1968027100> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "borrowed" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:sharedTopics 0 ;
+    mapeg:topicOverlap 0.0 .
+
+<https://example.org/mapeg/citation/48da0ad2cc6f> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W1855996840> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "adjacent" ;
+    mapeg:citationFunction "citesAsAuthority" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:functionSource "sentence A09" ;
+    mapeg:sharedTopics 1 ;
+    mapeg:topicOverlap 0.0199 .
+
+<https://example.org/mapeg/citation/58414b96b86c> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W2141664020> ;
+    cito:hasCitingEntity <https://openalex.org/W1481356306> ;
+    mapeg:band "core" ;
+    mapeg:citationFunction "usesMethodIn" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:functionSource "sentence A14" ;
+    mapeg:sharedTopics 2 ;
+    mapeg:topicOverlap 0.999 .
+
+<https://example.org/mapeg/citation/5b1fbada44be> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W2585588704> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "adjacent" ;
+    mapeg:citationFunction "citesForInformation" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:functionSource "sentence A01",
+        "sentence A02",
+        "sentence A03",
+        "sentence A04",
+        "sentence A05" ;
+    mapeg:sharedTopics 2 ;
+    mapeg:topicOverlap 0.1621 .
+
+<https://example.org/mapeg/citation/612766eee9df> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W3169676024> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "adjacent" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:sharedTopics 2 ;
+    mapeg:topicOverlap 0.1896 .
+
+<https://example.org/mapeg/citation/613b1c043d55> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W2949924544> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "borrowed" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:sharedTopics 0 ;
+    mapeg:topicOverlap 0.0 .
+
+<https://example.org/mapeg/citation/69aa0235bcfc> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W2141664020> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "core" ;
+    mapeg:citationFunction "usesMethodIn" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:functionSource "sentence A14" ;
+    mapeg:sharedTopics 2 ;
+    mapeg:topicOverlap 0.5158 .
+
+<https://example.org/mapeg/citation/70caa2fe22fd> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W4200398046> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "adjacent" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:sharedTopics 2 ;
+    mapeg:topicOverlap 0.158 .
+
+<https://example.org/mapeg/citation/7e78b48184dd> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W2732547613> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "borrowed" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:sharedTopics 0 ;
+    mapeg:topicOverlap 0.0 .
+
+<https://example.org/mapeg/citation/9f057dc54fc8> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W2516854963> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "borrowed" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:sharedTopics 0 ;
+    mapeg:topicOverlap 0.0 .
+
+<https://example.org/mapeg/citation/b7528675a99f> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W2141664020> ;
+    cito:hasCitingEntity <https://openalex.org/W4200398046> ;
+    mapeg:band "adjacent" ;
+    mapeg:citationFunction "usesMethodIn" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:functionSource "sentence A14" ;
+    mapeg:sharedTopics 2 ;
+    mapeg:topicOverlap 0.1642 .
+
+<https://example.org/mapeg/citation/b8ffb0706f5f> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W2141664020> ;
+    cito:hasCitingEntity <https://openalex.org/W3169676024> ;
+    mapeg:band "adjacent" ;
+    mapeg:citationFunction "usesMethodIn" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:functionSource "sentence A14" ;
+    mapeg:sharedTopics 2 ;
+    mapeg:topicOverlap 0.3672 .
+
+<https://example.org/mapeg/citation/bc57fa43c61d> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W4200398046> ;
+    cito:hasCitingEntity <https://openalex.org/W3169676024> ;
+    mapeg:band "core" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:sharedTopics 3 ;
+    mapeg:topicOverlap 0.4413 .
+
+<https://example.org/mapeg/citation/cbb849b9d4d8> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W2111734814> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "core" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:sharedTopics 1 ;
+    mapeg:topicOverlap 0.5136 .
+
+<https://example.org/mapeg/citation/d905581b9df3> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W1481356306> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "core" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:sharedTopics 2 ;
+    mapeg:topicOverlap 0.5158 .
+
+<https://example.org/mapeg/citation/e5903b1181a0> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W2115578760> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "adjacent" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:sharedTopics 1 ;
+    mapeg:topicOverlap 0.0574 .
+
+<https://example.org/mapeg/citation/f08564696af0> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W2158782408> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "adjacent" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:sharedTopics 1 ;
+    mapeg:topicOverlap 0.0096 .
+
+<https://example.org/mapeg/citation/f2e8d4dfc033> a cito:Citation,
+        mapeg:Citation ;
+    cito:hasCitationCharacterization cito:cites ;
+    cito:hasCitedEntity <https://openalex.org/W2998587882> ;
+    cito:hasCitingEntity <https://openalex.org/W4413967980> ;
+    mapeg:band "adjacent" ;
+    mapeg:citationFunction "citesAsAuthority" ;
+    mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:functionSource "sentence A10",
+        "sentence A11" ;
+    mapeg:sharedTopics 1 ;
+    mapeg:topicOverlap 0.0458 .
+
+<https://example.org/mapeg/topic-assignment/016c01ca04a0> a mapeg:TopicAssignment ;
+    mapeg:score 0.001500000013038516 ;
+    mapeg:topic <https://openalex.org/T10996> .
+
+<https://example.org/mapeg/topic-assignment/029e58dfb436> a mapeg:TopicAssignment ;
+    mapeg:score 0.00039999998989515007 ;
+    mapeg:topic <https://openalex.org/T10462> .
+
+<https://example.org/mapeg/topic-assignment/0414a7489afa> a mapeg:TopicAssignment ;
+    mapeg:score 0.19509999454021454 ;
+    mapeg:topic <https://openalex.org/T10320> .
+
+<https://example.org/mapeg/topic-assignment/060fd7bab43e> a mapeg:TopicAssignment ;
+    mapeg:score 0.027000000700354576 ;
+    mapeg:topic <https://openalex.org/T11166> .
+
+<https://example.org/mapeg/topic-assignment/08866995eb10> a mapeg:TopicAssignment ;
+    mapeg:score 0.027799999341368675 ;
+    mapeg:topic <https://openalex.org/T10719> .
+
+<https://example.org/mapeg/topic-assignment/0d2414f10f53> a mapeg:TopicAssignment ;
+    mapeg:score 0.8481000065803528 ;
+    mapeg:topic <https://openalex.org/T12535> .
+
+<https://example.org/mapeg/topic-assignment/0d2933fa3bb4> a mapeg:TopicAssignment ;
+    mapeg:score 0.5288000106811523 ;
+    mapeg:topic <https://openalex.org/T10948> .
+
+<https://example.org/mapeg/topic-assignment/1257b1d6cf1c> a mapeg:TopicAssignment ;
+    mapeg:score 0.5849999785423279 ;
+    mapeg:topic <https://openalex.org/T10653> .
+
+<https://example.org/mapeg/topic-assignment/18e2ac59b910> a mapeg:TopicAssignment ;
+    mapeg:score 0.0 ;
+    mapeg:topic <https://openalex.org/T10906> .
+
+<https://example.org/mapeg/topic-assignment/2649d2068e2b> a mapeg:TopicAssignment ;
+    mapeg:score 0.9994999766349792 ;
+    mapeg:topic <https://openalex.org/T10586> .
+
+<https://example.org/mapeg/topic-assignment/2665af08f4f2> a mapeg:TopicAssignment ;
+    mapeg:score 0.6029999852180481 ;
+    mapeg:topic <https://openalex.org/T11741> .
+
+<https://example.org/mapeg/topic-assignment/28e32252f188> a mapeg:TopicAssignment ;
+    mapeg:score 0.09480000287294388 ;
+    mapeg:topic <https://openalex.org/T10653> .
+
+<https://example.org/mapeg/topic-assignment/2bcbf10f9a53> a mapeg:TopicAssignment ;
+    mapeg:score 0.21070000529289246 ;
+    mapeg:topic <https://openalex.org/T10571> .
+
+<https://example.org/mapeg/topic-assignment/2c80a03bb424> a mapeg:TopicAssignment ;
+    mapeg:score 0.63919997215271 ;
+    mapeg:topic <https://openalex.org/T10481> .
+
+<https://example.org/mapeg/topic-assignment/2ee7307b344e> a mapeg:TopicAssignment ;
+    mapeg:score 0.10409999638795853 ;
+    mapeg:topic <https://openalex.org/T12037> .
+
+<https://example.org/mapeg/topic-assignment/3ba6ebc2bf3f> a mapeg:TopicAssignment ;
+    mapeg:score 0.22450000047683716 ;
+    mapeg:topic <https://openalex.org/T10996> .
+
+<https://example.org/mapeg/topic-assignment/3bcf88535d12> a mapeg:TopicAssignment ;
+    mapeg:score 0.0 ;
+    mapeg:topic <https://openalex.org/T10064> .
+
+<https://example.org/mapeg/topic-assignment/3f9a5f2f6401> a mapeg:TopicAssignment ;
+    mapeg:score 0.0 ;
+    mapeg:topic <https://openalex.org/T12292> .
+
+<https://example.org/mapeg/topic-assignment/43898a43df0d> a mapeg:TopicAssignment ;
+    mapeg:score 0.9994999766349792 ;
+    mapeg:topic <https://openalex.org/T10586> .
+
+<https://example.org/mapeg/topic-assignment/44590d35e958> a mapeg:TopicAssignment ;
+    mapeg:score 0.2093999981880188 ;
+    mapeg:topic <https://openalex.org/T10653> .
+
+<https://example.org/mapeg/topic-assignment/4898d5773045> a mapeg:TopicAssignment ;
+    mapeg:score 0.673799991607666 ;
+    mapeg:topic <https://openalex.org/T11394> .
+
+<https://example.org/mapeg/topic-assignment/4d5647f78c4c> a mapeg:TopicAssignment ;
+    mapeg:score 0.5160999894142151 ;
+    mapeg:topic <https://openalex.org/T10586> .
+
+<https://example.org/mapeg/topic-assignment/563ebafd6a2a> a mapeg:TopicAssignment ;
+    mapeg:score 0.013500000350177288 ;
+    mapeg:topic <https://openalex.org/T10100> .
+
+<https://example.org/mapeg/topic-assignment/5aaf4071377e> a mapeg:TopicAssignment ;
+    mapeg:score 0.11079999804496765 ;
+    mapeg:topic <https://openalex.org/T11159> .
+
+<https://example.org/mapeg/topic-assignment/6369b051113a> a mapeg:TopicAssignment ;
+    mapeg:score 0.8446999788284302 ;
+    mapeg:topic <https://openalex.org/T11159> .
+
+<https://example.org/mapeg/topic-assignment/67f8abef334b> a mapeg:TopicAssignment ;
+    mapeg:score 0.023000000044703484 ;
+    mapeg:topic <https://openalex.org/T10906> .
+
+<https://example.org/mapeg/topic-assignment/69b3d7acf3b1> a mapeg:TopicAssignment ;
+    mapeg:score 0.2443999946117401 ;
+    mapeg:topic <https://openalex.org/T10462> .
+
+<https://example.org/mapeg/topic-assignment/69b64cca92c7> a mapeg:TopicAssignment ;
+    mapeg:score 0.001500000013038516 ;
+    mapeg:topic <https://openalex.org/T11798> .
+
+<https://example.org/mapeg/topic-assignment/6bb3e4d7fcad> a mapeg:TopicAssignment ;
+    mapeg:score 0.005100000184029341 ;
+    mapeg:topic <https://openalex.org/T10586> .
+
+<https://example.org/mapeg/topic-assignment/7e51dbb0b76c> a mapeg:TopicAssignment ;
+    mapeg:score 0.8827999830245972 ;
+    mapeg:topic <https://openalex.org/T10906> .
+
+<https://example.org/mapeg/topic-assignment/83004e8db82c> a mapeg:TopicAssignment ;
+    mapeg:score 0.11129999905824661 ;
+    mapeg:topic <https://openalex.org/T10586> .
+
+<https://example.org/mapeg/topic-assignment/831bf28e2186> a mapeg:TopicAssignment ;
+    mapeg:score 0.3937999904155731 ;
+    mapeg:topic <https://openalex.org/T10719> .
+
+<https://example.org/mapeg/topic-assignment/96c171ccf3c2> a mapeg:TopicAssignment ;
+    mapeg:score 0.9984999895095825 ;
+    mapeg:topic <https://openalex.org/T10586> .
+
+<https://example.org/mapeg/topic-assignment/9b574485ca0e> a mapeg:TopicAssignment ;
+    mapeg:score 0.07169999927282333 ;
+    mapeg:topic <https://openalex.org/T12101> .
+
+<https://example.org/mapeg/topic-assignment/a0f2d7c364e2> a mapeg:TopicAssignment ;
+    mapeg:score 0.7738999724388123 ;
+    mapeg:topic <https://openalex.org/T10653> .
+
+<https://example.org/mapeg/topic-assignment/a4b2e1cdd7ac> a mapeg:TopicAssignment ;
+    mapeg:score 0.009700000286102295 ;
+    mapeg:topic <https://openalex.org/T11596> .
+
+<https://example.org/mapeg/topic-assignment/a661187c8795> a mapeg:TopicAssignment ;
+    mapeg:score 0.027400000020861626 ;
+    mapeg:topic <https://openalex.org/T11741> .
+
+<https://example.org/mapeg/topic-assignment/a743e3e47078> a mapeg:TopicAssignment ;
+    mapeg:score 0.975600004196167 ;
+    mapeg:topic <https://openalex.org/T10963> .
+
+<https://example.org/mapeg/topic-assignment/a89117d597a2> a mapeg:TopicAssignment ;
+    mapeg:score 0.03920000046491623 ;
+    mapeg:topic <https://openalex.org/T10462> .
+
+<https://example.org/mapeg/topic-assignment/afc40ade0b2a> a mapeg:TopicAssignment ;
+    mapeg:score 0.7544000148773193 ;
+    mapeg:topic <https://openalex.org/T10653> .
+
+<https://example.org/mapeg/topic-assignment/b15a81925212> a mapeg:TopicAssignment ;
+    mapeg:score 0.9951000213623047 ;
+    mapeg:topic <https://openalex.org/T10586> .
+
+<https://example.org/mapeg/topic-assignment/b3340b662083> a mapeg:TopicAssignment ;
+    mapeg:score 0.058400001376867294 ;
+    mapeg:topic <https://openalex.org/T10906> .
+
+<https://example.org/mapeg/topic-assignment/b8e5756685d0> a mapeg:TopicAssignment ;
+    mapeg:score 1e-04 ;
+    mapeg:topic <https://openalex.org/T10462> .
+
+<https://example.org/mapeg/topic-assignment/bfa56db90409> a mapeg:TopicAssignment ;
+    mapeg:score 1.0 ;
+    mapeg:topic <https://openalex.org/T11273> .
+
+<https://example.org/mapeg/topic-assignment/c2917efe164d> a mapeg:TopicAssignment ;
+    mapeg:score 0.0284000001847744 ;
+    mapeg:topic <https://openalex.org/T10101> .
+
+<https://example.org/mapeg/topic-assignment/c46a0f3658ff> a mapeg:TopicAssignment ;
+    mapeg:score 0.24150000512599945 ;
+    mapeg:topic <https://openalex.org/T11814> .
+
+<https://example.org/mapeg/topic-assignment/c4e7e06a6362> a mapeg:TopicAssignment ;
+    mapeg:score 0.001500000013038516 ;
+    mapeg:topic <https://openalex.org/T10720> .
+
+<https://example.org/mapeg/topic-assignment/c7b3bdf4dfe9> a mapeg:TopicAssignment ;
+    mapeg:score 0.015399999916553497 ;
+    mapeg:topic <https://openalex.org/T10571> .
+
+<https://example.org/mapeg/topic-assignment/ca8491420395> a mapeg:TopicAssignment ;
+    mapeg:score 0.16429999470710754 ;
+    mapeg:topic <https://openalex.org/T10586> .
+
+<https://example.org/mapeg/topic-assignment/e13cdf15d87a> a mapeg:TopicAssignment ;
+    mapeg:score 0.36739999055862427 ;
+    mapeg:topic <https://openalex.org/T10586> .
+
+<https://example.org/mapeg/topic-assignment/e7feea45d622> a mapeg:TopicAssignment ;
+    mapeg:score 0.08869999647140503 ;
+    mapeg:topic <https://openalex.org/T10586> .
+
+<https://example.org/mapeg/topic-assignment/ef323656e870> a mapeg:TopicAssignment ;
+    mapeg:score 0.15479999780654907 ;
+    mapeg:topic <https://openalex.org/T10879> .
+
+<https://example.org/mapeg/topic-assignment/f6cdedcd2df8> a mapeg:TopicAssignment ;
+    mapeg:score 0.43700000643730164 ;
+    mapeg:topic <https://openalex.org/T11428> .
+
+<https://example.org/mapeg/topic-assignment/f837293cd166> a mapeg:TopicAssignment ;
+    mapeg:score 1e-04 ;
+    mapeg:topic <https://openalex.org/T10462> .
+
+<https://example.org/mapeg/topic-assignment/fafda2e00afe> a mapeg:TopicAssignment ;
+    mapeg:score 1e-04 ;
+    mapeg:topic <https://openalex.org/T10996> .
+
+<https://example.org/mapeg/topic-assignment/fb9e6c28ab8e> a mapeg:TopicAssignment ;
+    mapeg:score 1e-04 ;
+    mapeg:topic <https://openalex.org/T10906> .
+
+<https://example.org/mapeg/topic-assignment/fed6fe8f8dcd> a mapeg:TopicAssignment ;
+    mapeg:score 0.8467000126838684 ;
+    mapeg:topic <https://openalex.org/T10571> .
+
+<https://openalex.org/T10064> a mapeg:Topic ;
+    skos:prefLabel "Complex Network Analysis Techniques" .
+
+<https://openalex.org/T10100> a mapeg:Topic ;
+    skos:prefLabel "Metaheuristic Optimization Algorithms Research" .
+
+<https://openalex.org/T10101> a mapeg:Topic ;
+    skos:prefLabel "Cloud Computing and Resource Management" .
+
+<https://openalex.org/T10320> a mapeg:Topic ;
+    skos:prefLabel "Neural Networks and Applications" .
+
+<https://openalex.org/T10481> a mapeg:Topic ;
+    skos:prefLabel "Computer Graphics and Visualization Techniques" .
+
+<https://openalex.org/T10720> a mapeg:Topic ;
+    skos:prefLabel "Complexity and Algorithms in Graphs" .
+
+<https://openalex.org/T10879> a mapeg:Topic ;
+    skos:prefLabel "Robotic Locomotion and Control" .
+
+<https://openalex.org/T10948> a mapeg:Topic ;
+    skos:prefLabel "Advanced Combinatorial Mathematics" .
+
+<https://openalex.org/T10963> a mapeg:Topic ;
+    skos:prefLabel "Advanced Optimization Algorithms Research" .
+
+<https://openalex.org/T11166> a mapeg:Topic ;
+    skos:prefLabel "Analytic Number Theory Research" .
+
+<https://openalex.org/T11273> a mapeg:Topic ;
+    skos:prefLabel "Advanced Graph Neural Networks" .
+
+<https://openalex.org/T11394> a mapeg:Topic ;
+    skos:prefLabel "Dynamics and Control of Mechanical Systems" .
+
+<https://openalex.org/T11428> a mapeg:Topic ;
+    skos:prefLabel "Advanced Mathematical Identities" .
+
+<https://openalex.org/T11596> a mapeg:Topic ;
+    skos:prefLabel "Constraint Satisfaction and Optimization" .
+
+<https://openalex.org/T11798> a mapeg:Topic ;
+    skos:prefLabel "Optimal Experimental Design Methods" .
+
+<https://openalex.org/T11814> a mapeg:Topic ;
+    skos:prefLabel "Advanced Manufacturing and Logistics Optimization" .
+
+<https://openalex.org/T12037> a mapeg:Topic ;
+    skos:prefLabel "Algebraic and Geometric Analysis" .
+
+<https://openalex.org/T12101> a mapeg:Topic ;
+    skos:prefLabel "Advanced Bandit Algorithms Research" .
+
+<https://openalex.org/T12292> a mapeg:Topic ;
+    skos:prefLabel "Graph Theory and Algorithms" .
+
+<https://openalex.org/T12535> a mapeg:Topic ;
+    skos:prefLabel "Machine Learning and Data Classification" .
+
+<https://openalex.org/W1855996840> a mapeg:Work ;
+    skos:prefLabel "Development of multi-arm robots for automobile assembly" ;
+    mapeg:citedBy 24 ;
+    mapeg:field "Engineering" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/28e32252f188>,
+        <https://example.org/mapeg/topic-assignment/a661187c8795>,
+        <https://example.org/mapeg/topic-assignment/fed6fe8f8dcd> ;
+    mapeg:retracted false ;
+    mapeg:venue "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings" ;
+    mapeg:venueId <https://openalex.org/S4210217939> ;
+    mapeg:venueType "conference" ;
+    mapeg:year "2002"^^xsd:gYear .
+
+<https://openalex.org/W1968027100> a mapeg:Work ;
+    skos:prefLabel "Fast oriented bounding box optimization on the rotation group SO (3,ℝ)" ;
+    mapeg:citedBy 62 ;
+    mapeg:field "Computer Science" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/08866995eb10>,
+        <https://example.org/mapeg/topic-assignment/2c80a03bb424>,
+        <https://example.org/mapeg/topic-assignment/3ba6ebc2bf3f> ;
+    mapeg:retracted false ;
+    mapeg:venue "ACM Transactions on Graphics" ;
+    mapeg:venueId <https://openalex.org/S185367456> ;
+    mapeg:venueType "journal" ;
+    mapeg:year "2011"^^xsd:gYear .
+
+<https://openalex.org/W1982346568> a mapeg:Work ;
+    skos:prefLabel "On the Partition of Numbers" ;
+    mapeg:citedBy 182 ;
+    mapeg:field "Mathematics" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/060fd7bab43e>,
+        <https://example.org/mapeg/topic-assignment/0d2933fa3bb4>,
+        <https://example.org/mapeg/topic-assignment/f6cdedcd2df8> ;
+    mapeg:retracted false ;
+    mapeg:venue "Proceedings of the London Mathematical Society" ;
+    mapeg:venueId <https://openalex.org/S2898222998> ;
+    mapeg:venueType "journal" ;
+    mapeg:year "1896"^^xsd:gYear .
+
+<https://openalex.org/W2075299521> a mapeg:Work ;
+    skos:prefLabel "The Nelder-Mead Simplex Procedure for Function Minimization" ;
+    mapeg:citedBy 461 ;
+    mapeg:field "Mathematics" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/563ebafd6a2a>,
+        <https://example.org/mapeg/topic-assignment/69b64cca92c7>,
+        <https://example.org/mapeg/topic-assignment/a743e3e47078> ;
+    mapeg:retracted false ;
+    mapeg:venue "Technometrics" ;
+    mapeg:venueId <https://openalex.org/S985303> ;
+    mapeg:venueType "journal" ;
+    mapeg:year "1975"^^xsd:gYear .
+
+<https://openalex.org/W2111734814> a mapeg:Work ;
+    skos:prefLabel "On the complexity of kinodynamic planning" ;
+    mapeg:citedBy 186 ;
+    mapeg:field "Computer Science" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/016c01ca04a0>,
+        <https://example.org/mapeg/topic-assignment/b15a81925212>,
+        <https://example.org/mapeg/topic-assignment/c4e7e06a6362> ;
+    mapeg:retracted false ;
+    mapeg:venue "Annual Symposium on Foundations of Computer Science" ;
+    mapeg:venueId <https://openalex.org/S4210175768> ;
+    mapeg:venueType "conference" ;
+    mapeg:year "1988"^^xsd:gYear .
+
+<https://openalex.org/W2115578760> a mapeg:Work ;
+    skos:prefLabel "Automated industrial robot path planning for spray painting process: A review" ;
+    mapeg:citedBy 105 ;
+    mapeg:field "Engineering" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/6369b051113a>,
+        <https://example.org/mapeg/topic-assignment/83004e8db82c>,
+        <https://example.org/mapeg/topic-assignment/c7b3bdf4dfe9> ;
+    mapeg:retracted false ;
+    mapeg:venue "IEEE International Conference on Automation Science and Engineering (CASE)" ;
+    mapeg:venueId <https://openalex.org/S4363607892> ;
+    mapeg:venueType "conference" ;
+    mapeg:year "2008"^^xsd:gYear .
+
+<https://openalex.org/W2158782408> a mapeg:Work ;
+    skos:prefLabel "MuJoCo: A physics engine for model-based control" ;
+    mapeg:citedBy 4625 ;
+    mapeg:field "Engineering" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/4898d5773045>,
+        <https://example.org/mapeg/topic-assignment/a89117d597a2>,
+        <https://example.org/mapeg/topic-assignment/ef323656e870> ;
+    mapeg:retracted false ;
+    mapeg:venue "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)" ;
+    mapeg:venueId <https://openalex.org/S4393918188> ;
+    mapeg:venueType "conference" ;
+    mapeg:year "2012"^^xsd:gYear .
+
+<https://openalex.org/W2516854963> a mapeg:Work ;
+    skos:prefLabel "Multi-robot spot-welding cells for car-body assembly: Design and motion planning" ;
+    mapeg:citedBy 92 ;
+    mapeg:field "Engineering" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/2665af08f4f2>,
+        <https://example.org/mapeg/topic-assignment/5aaf4071377e>,
+        <https://example.org/mapeg/topic-assignment/c46a0f3658ff> ;
+    mapeg:retracted false ;
+    mapeg:venue "Robotics and Computer-Integrated Manufacturing" ;
+    mapeg:venueId <https://openalex.org/S118216261> ;
+    mapeg:venueType "journal" ;
+    mapeg:year "2016"^^xsd:gYear .
+
+<https://openalex.org/W2732547613> a mapeg:Work ;
+    skos:prefLabel "Google Vizier" ;
+    mapeg:citedBy 573 ;
+    mapeg:field "Computer Science" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/0d2414f10f53>,
+        <https://example.org/mapeg/topic-assignment/9b574485ca0e>,
+        <https://example.org/mapeg/topic-assignment/c2917efe164d> ;
+    mapeg:retracted false ;
+    mapeg:venue "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)" ;
+    mapeg:venueId <https://openalex.org/S4363608767> ;
+    mapeg:venueType "conference" ;
+    mapeg:year "2017"^^xsd:gYear .
+
+<https://openalex.org/W2766453196> a mapeg:Work ;
+    skos:prefLabel "Graph Attention Networks" ;
+    mapeg:citedBy 12103 ;
+    mapeg:field "Computer Science" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/3bcf88535d12>,
+        <https://example.org/mapeg/topic-assignment/3f9a5f2f6401>,
+        <https://example.org/mapeg/topic-assignment/bfa56db90409> ;
+    mapeg:retracted false ;
+    mapeg:venue "arXiv (Cornell University)" ;
+    mapeg:venueId <https://openalex.org/S4306400194> ;
+    mapeg:venueType "repository" ;
+    mapeg:year "2017"^^xsd:gYear .
+
+<https://openalex.org/W2949924544> a mapeg:Work ;
+    skos:prefLabel "On the Continuity of Rotation Representations in Neural Networks" ;
+    mapeg:citedBy 1256 ;
+    mapeg:field "Engineering" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/0414a7489afa>,
+        <https://example.org/mapeg/topic-assignment/2ee7307b344e>,
+        <https://example.org/mapeg/topic-assignment/831bf28e2186> ;
+    mapeg:retracted false ;
+    mapeg:venue "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings" ;
+    mapeg:venueId <https://openalex.org/S4210176548> ;
+    mapeg:venueType "conference" ;
+    mapeg:year "2019"^^xsd:gYear .
+
+<https://openalex.org/W2998587882> a mapeg:Work ;
+    skos:prefLabel "Task and Motion Planning Is PSPACE-Complete" ;
+    mapeg:citedBy 6 ;
+    mapeg:field "Computer Science" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/7e51dbb0b76c>,
+        <https://example.org/mapeg/topic-assignment/a4b2e1cdd7ac>,
+        <https://example.org/mapeg/topic-assignment/e7feea45d622> ;
+    mapeg:retracted false ;
+    mapeg:venue "Proceedings of the AAAI Conference on Artificial Intelligence" ;
+    mapeg:venueId <https://openalex.org/S4210191458> ;
+    mapeg:venueType "conference" ;
+    mapeg:year "2020"^^xsd:gYear .
+
+<https://openalex.org/W3104753760> a mapeg:Work ;
+    skos:prefLabel "Rapidly-Exploring Random Trees: Progress and Prospects" ;
+    mapeg:citedBy 1146 ;
+    mapeg:field "Computer Science" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/029e58dfb436>,
+        <https://example.org/mapeg/topic-assignment/96c171ccf3c2>,
+        <https://example.org/mapeg/topic-assignment/fb9e6c28ab8e> ;
+    mapeg:retracted false ;
+    mapeg:venue "A K Peters/CRC Press eBooks" ;
+    mapeg:venueId <https://openalex.org/S4306462788> ;
+    mapeg:venueType "ebook platform" ;
+    mapeg:year "2001"^^xsd:gYear .
+
+<https://openalex.org/T10719> a mapeg:Topic ;
+    skos:prefLabel "3D Shape Modeling and Analysis" .
+
+<https://openalex.org/T11159> a mapeg:Topic ;
+    skos:prefLabel "Manufacturing Process and Optimization" .
+
+<https://openalex.org/T11741> a mapeg:Topic ;
+    skos:prefLabel "Flexible and Reconfigurable Manufacturing Systems" .
+
+<https://openalex.org/W1481356306> a mapeg:Work ;
+    skos:prefLabel "Sampling-based algorithms for optimal motion planning" ;
+    mapeg:citedBy 5314 ;
+    mapeg:field "Computer Science" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/2649d2068e2b>,
+        <https://example.org/mapeg/topic-assignment/f837293cd166>,
+        <https://example.org/mapeg/topic-assignment/fafda2e00afe> ;
+    mapeg:retracted false ;
+    mapeg:venue "The International Journal of Robotics Research" ;
+    mapeg:venueId <https://openalex.org/S73484101> ;
+    mapeg:venueType "journal" ;
+    mapeg:year "2011"^^xsd:gYear .
+
+<https://openalex.org/W2585588704> a mapeg:Work ;
+    skos:prefLabel "Closed-Chain Manipulation of Large Objects by Multi-Arm Robotic Systems" ;
+    mapeg:citedBy 67 ;
+    mapeg:field "Engineering" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/2bcbf10f9a53>,
+        <https://example.org/mapeg/topic-assignment/6bb3e4d7fcad>,
+        <https://example.org/mapeg/topic-assignment/a0f2d7c364e2> ;
+    mapeg:retracted false ;
+    mapeg:venue "IEEE Robotics and Automation Letters" ;
+    mapeg:venueId <https://openalex.org/S4210169774> ;
+    mapeg:venueType "journal" ;
+    mapeg:year "2017"^^xsd:gYear .
+
+<https://openalex.org/T10571> a mapeg:Topic ;
+    skos:prefLabel "Robotic Mechanisms and Dynamics" .
+
+<https://openalex.org/T10996> a mapeg:Topic ;
+    skos:prefLabel "Computational Geometry and Mesh Generation" .
+
+<https://openalex.org/W3169676024> a mapeg:Work ;
+    skos:prefLabel "Long-Horizon Multi-Robot Rearrangement Planning for Construction Assembly" ;
+    mapeg:citedBy 104 ;
+    mapeg:field "Engineering" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/1257b1d6cf1c>,
+        <https://example.org/mapeg/topic-assignment/67f8abef334b>,
+        <https://example.org/mapeg/topic-assignment/e13cdf15d87a> ;
+    mapeg:retracted false ;
+    mapeg:venue "IEEE Transactions on Robotics" ;
+    mapeg:venueId <https://openalex.org/S144620930> ;
+    mapeg:venueType "journal" ;
+    mapeg:year "2022"^^xsd:gYear .
+
+<https://openalex.org/W4200398046> a mapeg:Work ;
+    skos:prefLabel "A General Task and Motion Planning Framework For Multiple Manipulators" ;
+    mapeg:citedBy 30 ;
+    mapeg:field "Engineering" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/afc40ade0b2a>,
+        <https://example.org/mapeg/topic-assignment/b3340b662083>,
+        <https://example.org/mapeg/topic-assignment/ca8491420395> ;
+    mapeg:retracted false ;
+    mapeg:venue "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)" ;
+    mapeg:venueId <https://openalex.org/S4393918188> ;
+    mapeg:venueType "conference" ;
+    mapeg:year "2021"^^xsd:gYear .
+
+<https://openalex.org/T10462> a mapeg:Topic ;
+    skos:prefLabel "Reinforcement Learning in Robotics" .
+
+<https://openalex.org/T10653> a mapeg:Topic ;
+    skos:prefLabel "Robot Manipulation and Learning" .
+
+<https://openalex.org/T10906> a mapeg:Topic ;
+    skos:prefLabel "AI-based Problem Solving and Planning" .
+
+<https://openalex.org/W2141664020> a mapeg:Work ;
+    skos:prefLabel "RRT-connect: An efficient approach to single-query path planning" ;
+    mapeg:citedBy 3555 ;
+    mapeg:field "Computer Science" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/18e2ac59b910>,
+        <https://example.org/mapeg/topic-assignment/43898a43df0d>,
+        <https://example.org/mapeg/topic-assignment/b8e5756685d0> ;
+    mapeg:retracted false ;
+    mapeg:venue "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings" ;
+    mapeg:venueId <https://openalex.org/S4210217939> ;
+    mapeg:venueType "conference" ;
+    mapeg:year "2000"^^xsd:gYear .
+
+<https://openalex.org/T10586> a mapeg:Topic ;
+    skos:prefLabel "Robotic Path Planning Algorithms" .
+
+<https://openalex.org/W4413967980> a mapeg:Work ;
+    skos:prefLabel "RoboBallet: Planning for multirobot reaching with graph neural networks and reinforcement learning" ;
+    mapeg:citedBy 21 ;
+    mapeg:field "Computer Science" ;
+    mapeg:hasTopicAssignment <https://example.org/mapeg/topic-assignment/44590d35e958>,
+        <https://example.org/mapeg/topic-assignment/4d5647f78c4c>,
+        <https://example.org/mapeg/topic-assignment/69b3d7acf3b1> ;
+    mapeg:retracted false ;
+    mapeg:venue "Science Robotics" ;
+    mapeg:venueId <https://openalex.org/S4210213233> ;
+    mapeg:venueType "journal" ;
+    mapeg:year "2025"^^xsd:gYear .
+

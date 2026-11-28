@@ -1,0 +1,21 @@
+act_id,anchor,rule_type,llm_type,gold_type,agree_rule_llm,evidence,resolution,work,score
+A01,[1],citesForInformation,citesForInformation,,true,manipulation robotic,resolved,https://openalex.org/W2585588704,2.0
+A02,[2],citesForInformation,citesForInformation,,true,manipulation robotic,resolved,https://openalex.org/W2585588704,2.0
+A03,[3],citesForInformation,citesForInformation,,true,manipulation robotic,resolved,https://openalex.org/W2585588704,2.0
+A04,[4],citesForInformation,citesForInformation,,true,manipulation robotic,resolved,https://openalex.org/W2585588704,2.0
+A05,[5],citesForInformation,citesForInformation,,true,manipulation robotic,resolved,https://openalex.org/W2585588704,2.0
+A06,[6],citesForInformation,citesForInformation,,true,random rapidly trees exploring,resolved,https://openalex.org/W3104753760,4.0
+A07,[7],citesForInformation,citesForInformation,,true,random rapidly trees exploring,resolved,https://openalex.org/W3104753760,4.0
+A08,[8],citesAsAuthority,citesAsAuthority,,true,complexity | sampling-based,ambiguous,,1.0
+A09,[4],citesForInformation,citesAsAuthority,,false,robots,resolved,https://openalex.org/W1855996840,1.0
+A10,[9],citesAsAuthority,citesAsAuthority,,true,pspace complete,resolved,https://openalex.org/W2998587882,2.0
+A11,[10],citesAsAuthority,citesAsAuthority,,true,pspace complete,resolved,https://openalex.org/W2998587882,2.0
+A12,[4],citesForInformation,citesForInformation,,true,,unresolved,,0.0
+A13,[1],citesAsAuthority,citesAsAuthority,,true,,unresolved,,0.0
+A14,[15],usesMethodIn,usesMethodIn,,true,connect rrt-connect,resolved,https://openalex.org/W2141664020,2.0
+A15,[18],citesForInformation,citesForInformation,,true,attention graph,resolved,https://openalex.org/W2766453196,1.5
+A16,[19],citesForInformation,usesMethodIn,,false,robots | graph/neural,ambiguous,,1.0
+A17,[20],usesMethodIn,usesMethodIn,,true,networks,unresolved,,0.333
+A18,[24],citesForInformation,usesMethodIn,,false,rotation,unresolved,,0.5
+A19,[25],citesForInformation,citesForInformation,,true,,unresolved,,0.0
+A20,[27],citesForInformation,usesMethodIn,,false,,unresolved,,0.0

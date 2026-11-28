@@ -4,8 +4,8 @@ A02,[2],citesForInformation,citesForInformation,,true,manipulation robotic,resol
 A03,[3],citesForInformation,citesForInformation,,true,manipulation robotic,resolved,https://openalex.org/W2585588704,2.0
 A04,[4],citesForInformation,citesForInformation,,true,manipulation robotic,resolved,https://openalex.org/W2585588704,2.0
 A05,[5],citesForInformation,citesForInformation,,true,manipulation robotic,resolved,https://openalex.org/W2585588704,2.0
-A06,[6],citesForInformation,citesForInformation,,true,random rapidly trees exploring,resolved,https://openalex.org/W3104753760,4.0
-A07,[7],citesForInformation,citesForInformation,,true,random rapidly trees exploring,resolved,https://openalex.org/W3104753760,4.0
+A06,[6],citesForInformation,citesForInformation,,true,exploring random trees rapidly,resolved,https://openalex.org/W3104753760,4.0
+A07,[7],citesForInformation,citesForInformation,,true,exploring random trees rapidly,resolved,https://openalex.org/W3104753760,4.0
 A08,[8],citesAsAuthority,citesAsAuthority,,true,complexity | sampling-based,ambiguous,,1.0
 A09,[4],citesForInformation,citesAsAuthority,,false,robots,resolved,https://openalex.org/W1855996840,1.0
 A10,[9],citesAsAuthority,citesAsAuthority,,true,pspace complete,resolved,https://openalex.org/W2998587882,2.0

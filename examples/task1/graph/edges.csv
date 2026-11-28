@@ -1,0 +1,24 @@
+citation,citing,cited,overlap,band,shared_topics,cited_label,resolved
+https://example.org/mapeg/citation/d905581b9df3,https://openalex.org/W4413967980,https://openalex.org/W1481356306,0.5158,core,2,Sampling-based algorithms for optimal motion planning,true
+https://example.org/mapeg/citation/48da0ad2cc6f,https://openalex.org/W4413967980,https://openalex.org/W1855996840,0.0199,adjacent,1,Development of multi-arm robots for automobile assembly,true
+https://example.org/mapeg/citation/475849e0a5df,https://openalex.org/W4413967980,https://openalex.org/W1968027100,0.0,borrowed,0,"Fast oriented bounding box optimization on the rotation group SO (3,ℝ)",true
+https://example.org/mapeg/citation/112e5af26bf2,https://openalex.org/W4413967980,https://openalex.org/W1982346568,0.0,borrowed,0,On the Partition of Numbers,true
+https://example.org/mapeg/citation/4317117ed1e2,https://openalex.org/W4413967980,https://openalex.org/W2075299521,0.0,borrowed,0,The Nelder-Mead Simplex Procedure for Function Minimization,true
+https://example.org/mapeg/citation/cbb849b9d4d8,https://openalex.org/W4413967980,https://openalex.org/W2111734814,0.5136,core,1,On the complexity of kinodynamic planning,true
+https://example.org/mapeg/citation/e5903b1181a0,https://openalex.org/W4413967980,https://openalex.org/W2115578760,0.0574,adjacent,1,Automated industrial robot path planning for spray painting process: A review,true
+https://example.org/mapeg/citation/69aa0235bcfc,https://openalex.org/W4413967980,https://openalex.org/W2141664020,0.5158,core,2,RRT-connect: An efficient approach to single-query path planning,true
+https://example.org/mapeg/citation/f08564696af0,https://openalex.org/W4413967980,https://openalex.org/W2158782408,0.0096,adjacent,1,MuJoCo: A physics engine for model-based control,true
+https://example.org/mapeg/citation/9f057dc54fc8,https://openalex.org/W4413967980,https://openalex.org/W2516854963,0.0,borrowed,0,Multi-robot spot-welding cells for car-body assembly: Design and motion planning,true
+https://example.org/mapeg/citation/5b1fbada44be,https://openalex.org/W4413967980,https://openalex.org/W2585588704,0.1621,adjacent,2,Closed-Chain Manipulation of Large Objects by Multi-Arm Robotic Systems,true
+https://example.org/mapeg/citation/7e78b48184dd,https://openalex.org/W4413967980,https://openalex.org/W2732547613,0.0,borrowed,0,Google Vizier,true
+https://example.org/mapeg/citation/225a98a95374,https://openalex.org/W4413967980,https://openalex.org/W2766453196,0.0,borrowed,0,Graph Attention Networks,true
+https://example.org/mapeg/citation/613b1c043d55,https://openalex.org/W4413967980,https://openalex.org/W2949924544,0.0,borrowed,0,On the Continuity of Rotation Representations in Neural Networks,true
+https://example.org/mapeg/citation/f2e8d4dfc033,https://openalex.org/W4413967980,https://openalex.org/W2998587882,0.0458,adjacent,1,Task and Motion Planning Is PSPACE-Complete,true
+https://example.org/mapeg/citation/0a36b6f8dd0d,https://openalex.org/W4413967980,https://openalex.org/W3104753760,0.5153,core,2,Rapidly-Exploring Random Trees: Progress and Prospects,true
+https://example.org/mapeg/citation/612766eee9df,https://openalex.org/W4413967980,https://openalex.org/W3169676024,0.1896,adjacent,2,Long-Horizon Multi-Robot Rearrangement Planning for Construction Assembly,true
+https://example.org/mapeg/citation/70caa2fe22fd,https://openalex.org/W4413967980,https://openalex.org/W4200398046,0.158,adjacent,2,A General Task and Motion Planning Framework For Multiple Manipulators,true
+https://example.org/mapeg/citation/58414b96b86c,https://openalex.org/W1481356306,https://openalex.org/W2141664020,0.999,core,2,RRT-connect: An efficient approach to single-query path planning,true
+https://example.org/mapeg/citation/b8ffb0706f5f,https://openalex.org/W3169676024,https://openalex.org/W2141664020,0.3672,adjacent,2,RRT-connect: An efficient approach to single-query path planning,true
+https://example.org/mapeg/citation/bc57fa43c61d,https://openalex.org/W3169676024,https://openalex.org/W4200398046,0.4413,core,3,A General Task and Motion Planning Framework For Multiple Manipulators,true
+https://example.org/mapeg/citation/141288976990,https://openalex.org/W2585588704,https://openalex.org/W2141664020,0.0051,adjacent,1,RRT-connect: An efficient approach to single-query path planning,true
+https://example.org/mapeg/citation/b7528675a99f,https://openalex.org/W4200398046,https://openalex.org/W2141664020,0.1642,adjacent,2,RRT-connect: An efficient approach to single-query path planning,true

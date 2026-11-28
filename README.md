@@ -22,22 +22,30 @@ held-out acts : 9   the evaluation sample
 READY
 ```
 
-**By asking an assistant.** The pipeline is scriptable, so each part of the work
-can be checked by asking for it and then reading the file it names. Four requests
-are enough, and each one has a right answer that is easy to spot.
+**By asking an assistant.** The five questions the project promised are the five
+things worth asking for. Each one names the file that answers it, and each has a
+right answer that is easy to recognise. Three are answered today, two are partly
+answered and say so.
 
-| say this | it should open | a correct answer |
-|---|---|---|
-| "Run the pipeline and list the seven check results." | `task1/checks/report.md` | seven lines, `C1`–`C7`, all PASS, with the counts next to each |
-| "Which references fall outside the seed's topic set, and how many?" | `task1/results/q1_citation_bands.csv` | 18 rows; four near 0.52, seven at exactly 0.00, seven between |
-| "Trace citation act `112e5af26bf2` back to its source." | `task1/graph/graph.ttl` | one citation node, two work ids, one of them `W1982346568`, which opens at openalex.org |
-| "How well did the extraction do on the held-out sample?" | `task1/out/evaluation.md` | nine acts; baseline 5, change 4, matching 3 correct |
+| # | say this | it should open | a correct answer |
+|---|---|---|---|
+| A1 | "Which references fall outside the seed's own topic set, and is that borrowing or drift?" | `task1/results/q1_citation_bands.csv` | 18 rows: **4** at 0.51–0.52, **7** at exactly 0.00, **7** in between — and the 0.00 seven named as imported machinery, not as error |
+| A2 | "Which cited works carry integrity signals, and how strong is each?" | `task1/graph/stats.json`, `task1/checks/report.md` | **0** retracted, **0** without a venue, **2** without an abstract, lowest in-ring in-degree **1**; a null result stated as a result |
+| A3 | "Are the zero-overlap references typed as tools, or claimed as authority?" | `task1/out/typed_citations.csv`, `task1/out/evaluation.md` | at distance 0, **3 of 4** resolved acts are tool or background and **1** claims authority; hand annotation and the confusions are in `eval/` |
+| A4 | "Does the citing sentence's claim match what the cited work's abstract says?" | `task1/out/evaluation.md`, *Support in the cited text* | lexical support on **3** acts, all supported; the semantic half is stated as open |
+| A5 | "Per seed, what share of the list is core, borrowed and unresolved, and in what order should I read?" | `task1/results/q3_topic_bands.csv` | for the seeds own 18: **4** core, **7** adjacent, **7** borrowed, and 9 of the articles 27 references never arrived; a hand-made reading order is **not** in the repository and is marked open |
+
+Two of the five are deliberately unfinished. A4 needs the full text of the cited
+works for a semantic comparison, and A5 needs a person to write a reading order
+before looking at the output — the deck says that is the metric, so it cannot be
+produced by the same tool that is being measured.
 
 **Signs that something is wrong.** An answer that quotes a number no file
 contains; a claim that all checks pass without naming `C1`–`C7`; a citation
-"traced" to a sentence rather than to a work id. Three numbers are fixed by the
-data and cannot be argued with: 664 triples, 18 of 27 references recorded, and
-five of nine correct on the held-out sample.
+"traced" to a sentence rather than to a work id; both A4 and A5 reported as
+finished. Three numbers are fixed by the data and cannot be argued with: 664
+triples, 18 of 27 references recorded, and five of nine correct on the held-out
+sample.
 
 ```bash
 python run_all.py            # both stages, about one second, no network needed

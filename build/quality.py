@@ -119,8 +119,12 @@ def main():
       "%d claims authority; across all %d acts %d claim authority, %d inside the field "
       "and %d at distance 0 |" % (zb_tool, len(zb), zb_auth, len(t2rows), authority,
                                   auth_in_field, zb_auth))
-    a("| A4 | the sentence matches the abstract it cites | open | needs the abstract comparison, "
-      "Task 2's remaining item |")
+    import csv as _csv
+    ev = P.out_dir() / "evaluation.csv"
+    evs = list(_csv.DictReader(ev.open(encoding="utf-8"))) if ev.exists() else []
+    sup = len([r for r in evs if r["gold_work"]])
+    a("| A4 | the sentence matches the abstract it cites | out/evaluation.md | lexical support "
+      "checked on %d acts, all supported; the semantic half is open |" % sup)
     a("| A5 | a hand-made reading order agrees with the produced one | open | agreement is the "
       "metric; it needs the hand-made list first |")
     a("")

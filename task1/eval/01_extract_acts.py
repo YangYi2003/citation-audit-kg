@@ -38,6 +38,8 @@ def main():
     ap.add_argument("--from", dest="src", required=True)
     ap.add_argument("--out", default=str(HERE / "acts.csv"))
     ap.add_argument("--n", type=int, default=20)
+    ap.add_argument("--skip", type=int, default=0,
+                    help="skip the first N acts, to take a held-out sample")
     a = ap.parse_args()
 
     raw = pathlib.Path(a.src).read_text(encoding="utf-8", errors="replace")
@@ -59,10 +61,12 @@ def main():
             if key in seen:
                 continue
             seen.add(key)
+            if len(seen) <= a.skip:      # the first N candidates are the tuning set
+                continue
             acts.append((s, "[%s]" % n))
-            if len(acts) == a.n:
+            if len(acts) >= a.n:
                 break
-        if len(acts) == a.n:
+        if len(acts) >= a.n:
             break
 
     with open(a.out, "w", newline="", encoding="utf-8") as f:

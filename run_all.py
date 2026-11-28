@@ -81,6 +81,8 @@ def main():
         else:
             run(HERE / "task2" / "build" / "10_type_and_resolve.py", "TASK 2  type and resolve")
             run(HERE / "task2" / "build" / "11_measure.py", "TASK 2  measure")
+            if (P.eval_dir() / "acts_holdout.csv").exists():
+                run(HERE / "task2" / "build" / "13_evaluate.py", "TASK 2  held-out evaluation")
 
     run(HERE / "build" / "quality.py", "QUALITY  what the checks can and cannot certify")
     print("\noutputs under %s" % P.paper_dir())

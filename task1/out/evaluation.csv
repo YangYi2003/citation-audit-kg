@@ -1,0 +1,10 @@
+act_id,anchor,gold_type,base,change,base_ok,change_ok,resolver_status,resolver_work,gold_work,resolver_evidence
+H11,[11],citesForInformation,citesForInformation,citesForInformation,True,True,resolved,https://openalex.org/W1855996840,,robots multi
+H12,[12],citesAsAuthority,citesForInformation,citesForInformation,False,False,ambiguous,,,multi/multi-robot/robot | multi/multi-robot/robot
+H13,[13],citesAsAuthority,citesAsAuthority,citesAsAuthority,True,True,resolved,https://openalex.org/W1855996840,,robots
+H14,[14],citesForInformation,citesForInformation,citesForInformation,True,True,resolved,https://openalex.org/W4413967980,,neural graph networks
+H16,[16],usesMethodIn,usesMethodIn,citesForInformation,True,False,resolved,https://openalex.org/W2732547613,https://openalex.org/W2732547613,google vizier
+H17,[17],usesMethodIn,usesMethodIn,usesMethodIn,True,True,resolved,https://openalex.org/W2732547613,,google vizier
+H21,[21],usesMethodIn,citesForInformation,citesForInformation,False,False,unresolved,,,
+H22,[22],usesMethodIn,citesForInformation,citesForInformation,False,False,resolved,https://openalex.org/W2075299521,https://openalex.org/W1968027100,mead nelder-mead nelder
+H23,[23],usesMethodIn,citesForInformation,citesForInformation,False,False,resolved,https://openalex.org/W1968027100,https://openalex.org/W2075299521,group bounding optimization rotation

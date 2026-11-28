@@ -73,6 +73,15 @@ A3, and its scope is three of seven, not seven of seven.
 
 ![two passes and the typed borrowed references](viz/figures/fig4_task2.png)
 
+## The held-out evaluation
+
+Nine acts that were never touched while the rules were written, scored in
+out/evaluation.md: baseline 5 of 9, the narrowed-window change 4 of 9, matching
+3 of 9 correct with one refusal and one ambiguity. The change made it worse, and
+that is what the file says. Nine is the whole held-out set, because the cached
+article text stops inside the methods section; one act moves the figure by 11
+points.
+
 ## What the numbers do and do not support
 
 `python ../task1/eval/score.py` still reports the human reference as blocked: no

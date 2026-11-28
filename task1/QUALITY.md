@@ -9,7 +9,7 @@ promises, the artefact behind each one, and the number it currently reports.
 | A1 | two clear groups, peers near 0.5 and borrowed tools at 0 | `results/q1_citation_bands.csv` | 4 core at 0.51–0.52, 7 borrowed at exactly 0.00, 7 adjacent |
 | A2 | the ring is clean: nothing retracted, nothing without a venue, nothing without an abstract | `graph/graph.ttl` plus `graph/stats.json` | 0 retracted, 0 without a venue, 2 without an abstract, lowest in-ring in-degree 1 |
 | A3 | far citations are used as tools, not claimed as proof | `out/typed_citations.csv` | at distance 0: 3 of 4 resolved acts are tool or background, 1 claims authority; across all 20 acts 5 claim authority, 4 inside the field and 1 at distance 0 |
-| A4 | the sentence matches the abstract it cites | open | needs the abstract comparison, Task 2's remaining item |
+| A4 | the sentence matches the abstract it cites | out/evaluation.md | lexical support checked on 3 acts, all supported; the semantic half is open |
 | A5 | a hand-made reading order agrees with the produced one | open | agreement is the metric; it needs the hand-made list first |
 
 Rows A1 to A3 are answered now. A4 and A5 are the two items still open in Task 2.

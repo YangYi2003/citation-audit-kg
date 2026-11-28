@@ -10,10 +10,19 @@ python run_all.py --task 1   # stage one only
 python run_all.py --task 2   # stage two only
 ```
 
-It is a limited version: one paper at a time, one ring of references, sentence
-work only when the sentences have been prepared. `INTERFACE.md` fixes the
-contract and the author does not authorise changes to it, because the numbers in
-the reports come from that contract.
+Scope: one paper at a time, one ring of references, and sentence work only when
+the citing sentences have been chosen and stored by hand. A new paper is one
+command away.
+
+```bash
+python run_all.py --paper W2741809807 --fetch
+```
+
+That writes `papers/<id>/` and runs the same stages against it. Two files have to
+come from a person: `data/external/bibliography_counts.json` (the article's own
+reference count, used by check `C6`) and `eval/acts.csv` (the citation sentences
+for stage two). Without them `C6` reports coverage as not annotated and stage two
+is skipped with a message, rather than either number being invented.
 
 Two bilingual guides sit alongside the code:
 
@@ -44,7 +53,7 @@ held-out sample.
 | `out/` inside the paper folder | typed acts, the extended graph, metrics, `evaluation.md` |
 
 Each stage has its own README with the method, the numbers and the limits:
-`task1/README.md`, `task2/README.md`, and the contract in `INTERFACE.md`.
+`task1/README.md` and `task2/README.md`.
 
 ## Requirements
 

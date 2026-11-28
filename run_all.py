@@ -6,8 +6,8 @@
     python run_all.py --paper W2741809807 --fetch  a different paper, from the API
     python run_all.py --task 1                     one stage only
 
-This file is the interface. What it accepts and what it writes is documented in
-INTERFACE.md; the author does not accept changes to that contract.
+This file is the entry point: --paper, --task, --fetch. Every step it runs is a
+script under task1/build or task2/build that can be run on its own.
 """
 import argparse
 import os

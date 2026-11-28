@@ -23,17 +23,17 @@ READY
 ```
 
 **By asking an assistant.** The five questions the project promised are the five
-things worth asking for. Each one names the file that answers it, and each has a
-right answer that is easy to recognise. Three are answered today, two are partly
-answered and say so.
+things worth asking for. Each row names the file and the line that answers it, so
+an answer can be checked without reading the code. Two of the five are partly
+answered, and say so.
 
-| # | say this | it should open | a correct answer |
+| # | say this | it should open | the value found there |
 |---|---|---|---|
-| A1 | "Which references fall outside the seed's own topic set, and is that borrowing or drift?" | `task1/results/q1_citation_bands.csv` | 18 rows: **4** at 0.51–0.52, **7** at exactly 0.00, **7** in between — and the 0.00 seven named as imported machinery, not as error |
-| A2 | "Which cited works carry integrity signals, and how strong is each?" | `task1/graph/stats.json`, `task1/checks/report.md` | **0** retracted, **0** without a venue, **2** without an abstract, lowest in-ring in-degree **1**; a null result stated as a result |
-| A3 | "Are the zero-overlap references typed as tools, or claimed as authority?" | `task1/out/typed_citations.csv`, `task1/out/evaluation.md` | at distance 0, **3 of 4** resolved acts are tool or background and **1** claims authority; hand annotation and the confusions are in `eval/` |
-| A4 | "Does the citing sentence's claim match what the cited work's abstract says?" | `task1/out/evaluation.md`, *Support in the cited text* | lexical support on **3** acts, all supported; the semantic half is stated as open |
-| A5 | "Per seed, what share of the list is core, borrowed and unresolved, and in what order should I read?" | `task1/results/q3_topic_bands.csv` | for the seeds own 18: **4** core, **7** adjacent, **7** borrowed, and 9 of the articles 27 references never arrived; a hand-made reading order is **not** in the repository and is marked open |
+| A1 | "Which references fall outside the seed's own topic set, and is that borrowing or drift?" | `task1/results/q1_citation_bands.csv:2-5` (core), `:6-12` (adjacent), `:13-19` (borrowed) | **4** rows at 0.5136–0.5158, **7** at exactly `0.0`, **7** in between; line 14 is Graph Attention at 0.0, line 19 the mis-filed welding paper |
+| A2 | "Which cited works carry integrity signals, and how strong is each?" | `task1/graph/stats.json:12` (`retracted_works`), `:13` (`no_abstract`), `task1/QUALITY.md:10` | 0 retracted, 0 without a venue, 2 without an abstract, lowest in-ring in-degree 1 |
+| A3 | "Are the zero-overlap references typed as tools, or claimed as authority?" | `task1/eval/acts_holdout.csv:6,9,10` (the three zero-overlap works), `task1/out/evaluation.md:22` | all three carry `gold_type=usesMethodIn` — Vizier, oriented bounding boxes, Nelder–Mead — and the rule reproduces **2 of 5** use-type acts; no zero-overlap act is labelled authority |
+| A4 | "Does the citing sentence's claim match what the cited work's abstract says?" | `task1/out/evaluation.md:34` (section), `:43-45` (rows) | three acts checked lexically, all `supported`; the semantic half is stated open |
+| A5 | "Per seed, what share of the list is core, borrowed and unresolved, and in what order should I read?" | `task1/results/q1_citation_bands.csv:13-19`, `task1/checks/report.md:12` | the seed's own 18 split **4 / 7 / 7**; line 12 of the report gives 18 of the article's 27 references recorded; the reading order is **not** in the repository and is marked open |
 
 Two of the five are deliberately unfinished. A4 needs the full text of the cited
 works for a semantic comparison, and A5 needs a person to write a reading order

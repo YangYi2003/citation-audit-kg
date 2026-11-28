@@ -4,6 +4,41 @@ Two stages, one repository. Stage one builds a graph from structured records and
 answers three questions about it; stage two reads twenty citing sentences,
 attaches a citation type to the acts it can resolve, and measures the extraction.
 
+## Check that it runs
+
+**By hand, two commands.** Nothing else is needed — no database, no GPU, no key.
+
+```bash
+pip install -r requirements.txt
+python run_all.py
+```
+
+The run ends with these lines. If you see them, every stage executed:
+
+```
+C1 … C7   PASS      the seven graph checks
+56 rows written     the three queries
+held-out acts : 9   the evaluation sample
+READY
+```
+
+**By asking an assistant.** The pipeline is scriptable, so each part of the work
+can be checked by asking for it and then reading the file it names. Four requests
+are enough, and each one has a right answer that is easy to spot.
+
+| say this | it should open | a correct answer |
+|---|---|---|
+| "Run the pipeline and list the seven check results." | `task1/checks/report.md` | seven lines, `C1`–`C7`, all PASS, with the counts next to each |
+| "Which references fall outside the seed's topic set, and how many?" | `task1/results/q1_citation_bands.csv` | 18 rows; four near 0.52, seven at exactly 0.00, seven between |
+| "Trace citation act `112e5af26bf2` back to its source." | `task1/graph/graph.ttl` | one citation node, two work ids, one of them `W1982346568`, which opens at openalex.org |
+| "How well did the extraction do on the held-out sample?" | `task1/out/evaluation.md` | nine acts; baseline 5, change 4, matching 3 correct |
+
+**Signs that something is wrong.** An answer that quotes a number no file
+contains; a claim that all checks pass without naming `C1`–`C7`; a citation
+"traced" to a sentence rather than to a work id. Three numbers are fixed by the
+data and cannot be argued with: 664 triples, 18 of 27 references recorded, and
+five of nine correct on the held-out sample.
+
 ```bash
 python run_all.py            # both stages, about one second, no network needed
 python run_all.py --task 1   # stage one only

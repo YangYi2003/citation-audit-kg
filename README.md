@@ -24,12 +24,13 @@ reference count, used by check `C6`) and `eval/acts.csv` (the citation sentences
 for stage two). Without them `C6` reports coverage as not annotated and stage two
 is skipped with a message, rather than either number being invented.
 
-Two bilingual guides sit alongside the code:
+Two bilingual guides sit alongside the code, plus the usage notice:
 
 | file | covers |
 |---|---|
 | `docs/evaluation_bilingual.md` | the evaluation procedure, with the command and the file behind every number |
 | `docs/defense_bilingual.md` | what to show, in which order, for the submission and the defence |
+| `NOTICE.md` | the interface, the example run on another paper, and what is not open to modification |
 
 ## What each stage produces
 

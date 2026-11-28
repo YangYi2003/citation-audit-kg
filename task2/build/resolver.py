@@ -63,6 +63,8 @@ class Gazetteer:
         if len(winners) > 1:
             return {"status": "ambiguous", "work": "", "score": round(best, 3),
                     "evidence": " | ".join("/".join(sorted(scored[w][1])[:3]) for w in winners[:2])}
-        ev = sorted(scored[winners[0]][1], key=lambda t: -self.weight[t])[:4]
+        # tie-break on the token itself: a set has no order, so without this the
+        # evidence string changes between runs and the output stops being byte-stable
+        ev = sorted(scored[winners[0]][1], key=lambda t: (-self.weight[t], t))[:4]
         return {"status": "resolved", "work": winners[0], "score": round(best, 3),
                 "evidence": " ".join(ev)}

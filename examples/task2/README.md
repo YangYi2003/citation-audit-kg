@@ -7,7 +7,7 @@ pipeline never reads from here.
 
 | file | bytes | sha256 |
 |---|---|---|
-| `typed_citations.csv` | 2120 | `104e9214545a26a2` |
+| `typed_citations.csv` | 2120 | `e9f60a7acd3f4aeb` |
 | `graph_task2.ttl` | 37694 | `5113a1ccc7baf4db` |
 | `task2_metrics.csv` | 285 | `bce14f26622227c6` |
 | `evaluation.md` | 3483 | `d7df82247877a4d0` |

@@ -8,7 +8,7 @@ Facts about this sample that must be stated with the numbers:
   * it is nine acts, not the twenty the plan promised. The cached article text
     stops inside the methods section, so only nine citation acts exist that were
     never touched while the rules and the resolver were being written.
-  * the reference labels are this assistant's, recorded in LABELS below, and are
+  * the reference labels were written by the model that produced the run, recorded in
     marked unsigned. The task sheet requires a person to check them; until that
     happens the figures are provisional and are labelled so.
 
@@ -122,6 +122,13 @@ def main():
 
     if a.write:
         dest = P.eval_dir() / "acts_holdout.csv"
+        # a human signature must survive regenerating the file
+        keep = {}
+        if dest.exists():
+            for r in csv.DictReader(dest.open(encoding="utf-8")):
+                keep[r["act_id"]] = {k: r.get(k, "") for k in ("annotator", "date", "signed")}
+        for r in rows:
+            r.update(keep.get(r["act_id"], {"annotator": "", "date": "", "signed": ""}))
         with dest.open("w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
             w.writeheader()

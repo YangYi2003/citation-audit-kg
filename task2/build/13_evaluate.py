@@ -99,7 +99,7 @@ def main():
                "Nine is the whole held-out set: the cached article text stops inside the "
                "methods section, so no more untouched acts exist.")
     out.append("")
-    out.append("The reference labels in `eval/acts_holdout.csv` were produced by the assistant "
+    out.append("The reference labels in `eval/acts_holdout.csv` were produced by the model "
                "and are **unsigned**. The task sheet requires a person to check them, so every "
                "number below is provisional until that happens.")
     out.append("")

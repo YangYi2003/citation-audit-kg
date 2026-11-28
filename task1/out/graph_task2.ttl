@@ -76,7 +76,9 @@
     cito:hasCitedEntity <https://openalex.org/W1855996840> ;
     cito:hasCitingEntity <https://openalex.org/W4413967980> ;
     mapeg:band "adjacent" ;
+    mapeg:citationFunction "citesAsAuthority" ;
     mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
+    mapeg:functionSource "sentence A09" ;
     mapeg:sharedTopics 1 ;
     mapeg:topicOverlap 0.0199 .
 
@@ -98,9 +100,13 @@
     cito:hasCitedEntity <https://openalex.org/W2585588704> ;
     cito:hasCitingEntity <https://openalex.org/W4413967980> ;
     mapeg:band "adjacent" ;
-    mapeg:citationFunction "citesAsAuthority" ;
+    mapeg:citationFunction "citesForInformation" ;
     mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
-    mapeg:functionSource "sentence A09" ;
+    mapeg:functionSource "sentence A01",
+        "sentence A02",
+        "sentence A03",
+        "sentence A04",
+        "sentence A05" ;
     mapeg:sharedTopics 2 ;
     mapeg:topicOverlap 0.1621 .
 
@@ -110,9 +116,7 @@
     cito:hasCitedEntity <https://openalex.org/W3169676024> ;
     cito:hasCitingEntity <https://openalex.org/W4413967980> ;
     mapeg:band "adjacent" ;
-    mapeg:citationFunction "citesForInformation" ;
     mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
-    mapeg:functionSource "sentence A04" ;
     mapeg:sharedTopics 2 ;
     mapeg:topicOverlap 0.1896 .
 
@@ -122,9 +126,7 @@
     cito:hasCitedEntity <https://openalex.org/W2949924544> ;
     cito:hasCitingEntity <https://openalex.org/W4413967980> ;
     mapeg:band "borrowed" ;
-    mapeg:citationFunction "usesMethodIn" ;
     mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
-    mapeg:functionSource "sentence A18" ;
     mapeg:sharedTopics 0 ;
     mapeg:topicOverlap 0.0 .
 
@@ -166,11 +168,7 @@
     cito:hasCitedEntity <https://openalex.org/W2516854963> ;
     cito:hasCitingEntity <https://openalex.org/W4413967980> ;
     mapeg:band "borrowed" ;
-    mapeg:citationFunction "citesAsAuthority",
-        "citesForInformation" ;
     mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
-    mapeg:functionSource "sentence A01",
-        "sentence A13" ;
     mapeg:sharedTopics 0 ;
     mapeg:topicOverlap 0.0 .
 
@@ -214,9 +212,7 @@
     cito:hasCitedEntity <https://openalex.org/W2111734814> ;
     cito:hasCitingEntity <https://openalex.org/W4413967980> ;
     mapeg:band "core" ;
-    mapeg:citationFunction "citesAsAuthority" ;
     mapeg:derivation "max over shared OpenAlex topics of (citing score x cited score); band: >=0.40 core, >0 adjacent, 0 borrowed. 02_graph.py v1.0" ;
-    mapeg:functionSource "sentence A08" ;
     mapeg:sharedTopics 1 ;
     mapeg:topicOverlap 0.5136 .
 
